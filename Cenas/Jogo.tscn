@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dg4xf2doqau86"]
+
+[ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/balas_v.tscn" id="3_wso6v"]
+[ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_vermelho.tscn" id="4_2d0ts"]
+[ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="4_m2elh"]
+[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_azulado.tscn" id="4_oxeok"]
+
+[sub_resource type="Environment" id="Environment_4xowi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a202f"]
+albedo_color = Color(1, 1, 0.57254905, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noarx"]
+albedo_color = Color(1, 0.59607846, 0.5019608, 1)
+
+[node name="Node3D" type="Node3D" unique_id=636184713]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=370477081]
+transform = Transform3D(-0.5683753, -0.82276946, 1.4736843e-08, 0.55495447, -0.38336673, 0.7382788, -0.6074332, 0.4196194, 0.67449576, 0.016707897, 17.946976, 27.171328)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1541434249]
+environment = SubResource("Environment_4xowi")
+
+[node name="Chão" type="CSGBox3D" parent="." unique_id=776219599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, -0.22467041, 0.046936035)
+use_collision = true
+size = Vector3(64, 0.5506592, 64)
+material = SubResource("StandardMaterial3D_a202f")
+
+[node name="Parede_Norte" type="CSGBox3D" parent="." unique_id=2047884879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, -31.437511)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Sul" type="CSGBox3D" parent="." unique_id=829216773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, 31.562489)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Oeste" type="CSGBox3D" parent="." unique_id=12736683]
+transform = Transform3D(-0.001239224, 0, -0.9999992, 0, 1, 0, 0.9999992, 0, -0.001239224, -32.345093, 2.2460632, -0.43751144)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Leste" type="CSGBox3D" parent="." unique_id=742756437]
+transform = Transform3D(-0.013281595, 0, -0.9999118, 0, 1, 0, 0.9999118, 0, -0.013281595, 31.654907, 2.2460632, 0.56248856)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Balas_V" parent="." unique_id=1283989512 instance=ExtResource("3_wso6v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.559536, 46.48686, 25.550861)
+
+[node name="Pintor" parent="." unique_id=143868935 instance=ExtResource("4_m2elh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7729778, 0.050660133, 3.3980112)
+
+[node name="CharacterBody3D" parent="." unique_id=1222600723 instance=ExtResource("4_2d0ts")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2737198, 2.4426284, -21.740252)
+
+[node name="CharacterBody3D2" parent="." unique_id=848674880 instance=ExtResource("4_oxeok")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.813805, 1.0506592, -23.76727)
