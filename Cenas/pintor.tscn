@@ -1,22 +1,19 @@
 [gd_scene format=3 uid="uid://cxkl2wi1x8pnu"]
 
-[ext_resource type="Script" uid="uid://byak8k6oqb86j" path="res://Scripts/Pintor.gd" id="1_vqxyq"]
+[ext_resource type="Script" uid="uid://byak8k6oqb86j" path="res://Scripts/pintor.gd" id="1_vqxyq"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_2j3q7"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tqxan"]
 
-[node name="Pintor" type="Node3D" unique_id=143868935]
-
-[node name="Pintor" type="CharacterBody3D" parent="." unique_id=210426496 groups=["player"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5544788, 0)
+[node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
 script = ExtResource("1_vqxyq")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Pintor" unique_id=1032017804]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1032017804]
 mesh = SubResource("CapsuleMesh_2j3q7")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Pintor" unique_id=1594894522]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1594894522]
 shape = SubResource("CapsuleShape3D_tqxan")
 
-[node name="Camera3D" type="Camera3D" parent="Pintor" unique_id=1206241923]
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1206241923]
 transform = Transform3D(1, 0, 0, 0, 0.5343671, 0.8452525, 0, -0.8452525, 0.5343671, 0, 12.700179, 7.4559107)

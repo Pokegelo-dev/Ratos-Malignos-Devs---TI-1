@@ -1,3 +1,4 @@
+class_name Pintor
 extends CharacterBody3D
 
 

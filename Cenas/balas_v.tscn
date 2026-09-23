@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b6cj8oj0b7yw2"]
 
-[ext_resource type="Script" uid="uid://bkhaj0nhs63uh" path="res://Scripts/balas_v.gd" id="1_q1gl2"]
+[ext_resource type="Script" uid="uid://drxp2uyrqoych" path="res://Scripts/bullet.gd" id="1_q1gl2"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q1gl2"]
 albedo_color = Color(1, 0, 0, 1)

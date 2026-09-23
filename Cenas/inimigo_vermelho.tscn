@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://78fe6543rihd"]
 
-[ext_resource type="Script" uid="uid://pne637vakndq" path="res://Scripts/inimigo_vermelho.gd" id="1_ke00c"]
+[ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="1_erxmv"]
+[ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/balas_v.tscn" id="2_xy88a"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 
@@ -10,8 +11,11 @@ albedo_color = Color(1, 0, 0, 1)
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_ke00c"]
 material = SubResource("StandardMaterial3D_erxmv")
 
-[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1222600723]
-script = ExtResource("1_ke00c")
+[node name="InimigoVermelho" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
+script = ExtResource("1_erxmv")
+muzzle = NodePath("LookPivot/Muzzle")
+look_pivot = NodePath("LookPivot")
+projectile_scene = ExtResource("2_xy88a")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=212609236]
 shape = SubResource("CapsuleShape3D_d8llj")

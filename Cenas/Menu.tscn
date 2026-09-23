@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://byypbxm25f6sh"]
 
-[ext_resource type="Script" uid="uid://djaiwl3xbx1jt" path="res://Scripts/button.gd" id="1_xit3w"]
+[ext_resource type="Script" uid="uid://c7jjmiflg37f5" path="res://Scripts/menu.gd" id="1_pveh2"]
 
 [node name="Control" type="Control" unique_id=1988918400]
 layout_mode = 3
@@ -9,6 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_pveh2")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=347427377]
 layout_mode = 1
@@ -39,6 +40,6 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 34
 text = "Start"
-script = ExtResource("1_xit3w")
 
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
