@@ -1,11 +1,11 @@
 @tool
 extends CharacterBody3D
 
-const SPEED := 3.0
-const PREFERRED_DISTANCE := 15.0
-const BAND := 1.4
-const FIRE_COOLDOWN := 3.0
-const PROJECTILE_SPEED := 10.0
+const SPEED: float = 3.0
+const PREFERRED_DISTANCE: float = 15.0
+const BAND: float = 1.4
+const FIRE_COOLDOWN: float= 3.0
+const PROJECTILE_SPEED: float = 10.0
 
 enum State { NOTHING, FOLLOWING, RUNNING, SHOOTING }
 
@@ -24,7 +24,7 @@ func _ready() -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if Engine.is_editor_hint() || _is_some_required_variable_undefined():
+	if !_should_process():
 		return
 	
 	_process_gravity(delta)
@@ -32,17 +32,20 @@ func _physics_process(delta: float) -> void:
 	_process_behaviour(delta)
 	_process_cooldowns(delta)
 
+func _should_process() -> bool:
+	return !Engine.is_editor_hint() && !_is_some_required_variable_undefined()
+
 func _is_some_required_variable_undefined() -> bool:
 	return muzzle == null || look_pivot == null || projectile_scene == null || pintor == null
 
 func _process_gravity(delta: float) -> void:
 	if not is_on_floor():
-		velocity.y -= gravity * delta
+		velocity += get_gravity() * delta
 
 func _process_state() -> void:
-	var to_player := pintor.global_position - global_position
+	var to_player: Vector3 = pintor.global_position - global_position
 	to_player.y = 0.0
-	var distance := to_player.length()
+	var distance: float = to_player.length()
 
 	if distance < PREFERRED_DISTANCE - BAND:
 		current_state = State.RUNNING
@@ -52,13 +55,13 @@ func _process_state() -> void:
 		current_state = State.SHOOTING
 
 func _process_behaviour(_delta: float) -> void:
-	var to_player := pintor.global_position - global_position
+	var to_player: Vector3 = pintor.global_position - global_position
 	to_player.y = 0.0
-	var distance := to_player.length()
-	var dir := to_player.normalized() if distance > 0.05 else Vector3.FORWARD
+	var distance: float = to_player.length()
+	var dir: Vector3 = to_player.normalized() if distance > 0.05 else Vector3.FORWARD
 
 	if distance > 0.05:
-		var face := pintor.global_position
+		var face: Vector3 = pintor.global_position
 		face.y = look_pivot.global_position.y
 		look_pivot.look_at(face, Vector3.UP)
 
@@ -87,7 +90,7 @@ func _try_shoot() -> void:
 	_position_bullet(bullet)
 
 func _get_configuration_warnings() -> PackedStringArray:
-	var warnings := PackedStringArray()
+	var warnings: PackedStringArray = PackedStringArray()
 	if muzzle == null:
 		warnings.append("The muzzle is not defined")
 	if look_pivot == null:

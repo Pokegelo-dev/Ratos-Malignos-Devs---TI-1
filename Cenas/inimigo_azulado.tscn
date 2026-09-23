@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="1_bkqqa"]
 [ext_resource type="PackedScene" uid="uid://drvyihqwcvekh" path="res://Cenas/balas_a.tscn" id="2_gliiw"]
+[ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="3_wrorf"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 
@@ -27,3 +28,7 @@ mesh = SubResource("CapsuleMesh_ke00c")
 
 [node name="Muzzle" type="Marker3D" parent="LookPivot" unique_id=693359797]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12406492, 0.7373984)
+
+[node name="HealthComponent" type="Node" parent="." unique_id=517034327]
+script = ExtResource("3_wrorf")
+metadata/_custom_type_script = "uid://b8pgtrpw4w81s"

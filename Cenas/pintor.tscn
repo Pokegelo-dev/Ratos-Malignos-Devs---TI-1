@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://cxkl2wi1x8pnu"]
 
 [ext_resource type="Script" uid="uid://byak8k6oqb86j" path="res://Scripts/pintor.gd" id="1_vqxyq"]
+[ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="2_2j3q7"]
+[ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="3_tqxan"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_2j3q7"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tqxan"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q6n7r"]
+size = Vector3(1, 1.9899902, 1)
 
 [node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
 script = ExtResource("1_vqxyq")
@@ -17,3 +22,19 @@ shape = SubResource("CapsuleShape3D_tqxan")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1206241923]
 transform = Transform3D(1, 0, 0, 0, 0.5343671, 0.8452525, 0, -0.8452525, 0.5343671, 0, 12.700179, 7.4559107)
+
+[node name="HealthComponent" type="Node" parent="." unique_id=1382548883]
+script = ExtResource("2_2j3q7")
+metadata/_custom_type_script = "uid://b8pgtrpw4w81s"
+
+[node name="HurtBox" type="Area3D" parent="." unique_id=1441490074]
+collision_layer = 16
+collision_mask = 2
+monitorable = false
+script = ExtResource("3_tqxan")
+metadata/_custom_type_script = "uid://bkaax71n3lxy1"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=190723227]
+shape = SubResource("BoxShape3D_q6n7r")
+
+[connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]

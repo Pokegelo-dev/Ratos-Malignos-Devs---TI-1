@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [debug]
 
 gdscript/warnings/untyped_declaration=1
+gdscript/warnings/inferred_declaration=1
 
 [dotnet]
 
@@ -26,6 +27,13 @@ project/assembly_name="Trabalho_TI_Arte"
 [global_group]
 
 player=""
+
+[layer_names]
+
+3d_physics/layer_2="EnemyHurtbox"
+3d_physics/layer_3="PlayerHurtbox"
+3d_physics/layer_4="EnemyHitbox"
+3d_physics/layer_5="PlayerHitbox"
 
 [physics]
 

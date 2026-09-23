@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://drvyihqwcvekh"]
 
 [ext_resource type="Script" uid="uid://drxp2uyrqoych" path="res://Scripts/bullet.gd" id="1_exndh"]
+[ext_resource type="Script" uid="uid://bpa146emvh28k" path="res://Scripts/hitbox.gd" id="2_fnqo1"]
+[ext_resource type="Script" uid="uid://ch7utnwrj5tip" path="res://Scripts/damage_source.gd" id="3_ib54l"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_exndh"]
 albedo_color = Color(0, 0, 1, 1)
@@ -11,7 +13,15 @@ material = SubResource("StandardMaterial3D_exndh")
 [sub_resource type="BoxShape3D" id="BoxShape3D_ib54l"]
 size = Vector3(6.6, 1, 1)
 
-[node name="Node3D" type="Area3D" unique_id=1211108907]
+[sub_resource type="Resource" id="Resource_ib54l"]
+script = ExtResource("3_ib54l")
+damage = 1.0
+metadata/_custom_type_script = "uid://ch7utnwrj5tip"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q6n7r"]
+size = Vector3(1.8779297, 0.19555664, 0.26586914)
+
+[node name="BalaA" type="Area3D" unique_id=1211108907]
 script = ExtResource("1_exndh")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=743654641]
@@ -21,5 +31,16 @@ mesh = SubResource("BoxMesh_fnqo1")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1700520914]
 transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 2.9802322e-08, 0, 0)
 shape = SubResource("BoxShape3D_ib54l")
+
+[node name="HurtBox" type="Area3D" parent="." unique_id=63523300]
+collision_layer = 2
+collision_mask = 16
+monitoring = false
+script = ExtResource("2_fnqo1")
+damage_source = SubResource("Resource_ib54l")
+metadata/_custom_type_script = "uid://bpa146emvh28k"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=2009916111]
+shape = SubResource("BoxShape3D_q6n7r")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
