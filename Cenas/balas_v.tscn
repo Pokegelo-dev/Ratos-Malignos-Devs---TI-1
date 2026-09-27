@@ -15,6 +15,7 @@ material = SubResource("StandardMaterial3D_q1gl2")
 [sub_resource type="Resource" id="Resource_q6n7r"]
 script = ExtResource("3_2hyh4")
 damage = 2.0
+damage_type = 1
 metadata/_custom_type_script = "uid://ch7utnwrj5tip"
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_q6n7r"]
@@ -34,7 +35,7 @@ shape = SubResource("SphereShape3D_2a5o0")
 [node name="Hitbox" type="Area3D" parent="." unique_id=509437204]
 collision_layer = 2
 collision_mask = 16
-monitoring = false
+monitorable = false
 script = ExtResource("2_spjyw")
 damage_source = SubResource("Resource_q6n7r")
 metadata/_custom_type_script = "uid://bpa146emvh28k"
