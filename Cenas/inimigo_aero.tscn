@@ -1,22 +1,23 @@
-[gd_scene format=3 uid="uid://78fe6543rihd"]
+[gd_scene format=3 uid="uid://bhcu0hqsyb3ka"]
 
-[ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="1_erxmv"]
-[ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/balas_v.tscn" id="2_xy88a"]
-[ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="3_g8rwb"]
+[ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="1_1smvs"]
+[ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/bala_aero.tscn" id="2_1smvs"]
+[ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="3_x0cor"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_erxmv"]
-albedo_color = Color(1, 0, 0, 1)
+albedo_color = Color(0, 0, 0.5058824, 1)
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_ke00c"]
 material = SubResource("StandardMaterial3D_erxmv")
 
-[node name="InimigoVermelho" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
-script = ExtResource("1_erxmv")
+[node name="InimigoAzulado" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
+script = ExtResource("1_1smvs")
+fire_cooldown = 1.0
 muzzle = NodePath("LookPivot/Muzzle")
 look_pivot = NodePath("LookPivot")
-projectile_scene = ExtResource("2_xy88a")
+projectile_scene = ExtResource("2_1smvs")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=212609236]
 shape = SubResource("CapsuleShape3D_d8llj")
@@ -29,6 +30,6 @@ mesh = SubResource("CapsuleMesh_ke00c")
 [node name="Muzzle" type="Marker3D" parent="LookPivot" unique_id=693359797]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12406492, 0.7373984)
 
-[node name="HealthComponent" type="Node" parent="." unique_id=417689457]
-script = ExtResource("3_g8rwb")
+[node name="HealthComponent" type="Node" parent="." unique_id=517034327]
+script = ExtResource("3_x0cor")
 metadata/_custom_type_script = "uid://b8pgtrpw4w81s"

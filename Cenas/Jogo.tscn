@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dg4xf2doqau86"]
 
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="2_ovbra"]
-[ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_vermelho.tscn" id="3_reiul"]
-[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_azulado.tscn" id="4_xmmbr"]
+[ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="3_reiul"]
+[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="4_xmmbr"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 

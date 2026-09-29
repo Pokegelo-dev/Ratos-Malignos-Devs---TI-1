@@ -1,11 +1,11 @@
 @tool
 extends CharacterBody3D
 
-const SPEED: float = 3.0
-const PREFERRED_DISTANCE: float = 15.0
-const BAND: float = 1.4
-const FIRE_COOLDOWN: float= 3.0
-const PROJECTILE_SPEED: float = 10.0
+@export var speed: float = 3.0
+@export var prefered_distance: float = 15.0
+@export var band: float = 1.4
+@export var fire_cooldown: float= 3.0
+@export var projectile_speed: float = 10.0
 
 enum State { NOTHING, FOLLOWING, RUNNING, SHOOTING }
 
@@ -47,9 +47,9 @@ func _process_state() -> void:
 	to_player.y = 0.0
 	var distance: float = to_player.length()
 
-	if distance < PREFERRED_DISTANCE - BAND:
+	if distance < prefered_distance - band:
 		current_state = State.RUNNING
-	elif distance > PREFERRED_DISTANCE + BAND:
+	elif distance > prefered_distance + band:
 		current_state = State.FOLLOWING
 	else:
 		current_state = State.SHOOTING
@@ -66,11 +66,11 @@ func _process_behaviour(_delta: float) -> void:
 		look_pivot.look_at(face, Vector3.UP)
 
 	if current_state == State.FOLLOWING:
-		velocity.x = dir.x * SPEED
-		velocity.z = dir.z * SPEED
+		velocity.x = dir.x * speed
+		velocity.z = dir.z * speed
 	elif current_state == State.RUNNING:
-		velocity.x = -dir.x * SPEED
-		velocity.z = -dir.z * SPEED
+		velocity.x = -dir.x * speed
+		velocity.z = -dir.z * speed
 	elif current_state == State.SHOOTING:
 		velocity.x = 0.0
 		velocity.z = 0.0
@@ -85,7 +85,7 @@ func _try_shoot() -> void:
 	if fire_cd > 0.0:
 		return
 	
-	fire_cd = FIRE_COOLDOWN
+	fire_cd = fire_cooldown
 	var bullet: Bullet = _create_bullet()
 	_position_bullet(bullet)
 
