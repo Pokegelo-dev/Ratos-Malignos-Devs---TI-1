@@ -1,6 +1,7 @@
 class_name Pintor
 extends CharacterBody3D
 
+@onready var _player_health_component: PlayerHealthComponent = %PlayerHealthComponent
 const SPEED: float = 5.0
 
 func _physics_process(delta: float) -> void:
@@ -23,3 +24,4 @@ func _process_gravity(_delta: float) -> void:
 
 func _on_hurt_box_damage_received(source: DamageSource) -> void:
 	print("Damage received: %f" % source.damage)
+	_player_health_component.overload(source)

@@ -1,9 +1,20 @@
+@tool
 class_name PlayerHealthComponent
 extends HealthComponent
 
 signal overload_changed(type: DamageSource.DamageType, ammount: float)
 
-var overloads: Dictionary[DamageSource.DamageType, float] = {}
+@export var overloads: Dictionary[DamageSource.DamageType, float] = {}: set = set_overloads
+
+func _validate_property(property: Dictionary) -> void:
+	if property.name == "health":
+		property.usage = PROPERTY_USAGE_NONE
+
+func set_overloads(value: Dictionary[DamageSource.DamageType, float]) -> void:
+	overloads = value
+	for type: DamageSource.DamageType in overloads:
+		overload_changed.emit(type, overloads[type])
+	_check_depleted()
 
 func set_health(_value: float) -> void:
 	push_error("setting the health is not supported for PlayerHealthComponent")

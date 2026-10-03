@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://cxkl2wi1x8pnu"]
 
-[ext_resource type="Script" uid="uid://byak8k6oqb86j" path="res://Scripts/pintor.gd" id="1_vqxyq"]
-[ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="2_2j3q7"]
+[ext_resource type="Script" uid="uid://byak8k6oqb86j" path="res://Scripts/Pintor.gd" id="1_vqxyq"]
+[ext_resource type="Script" uid="uid://bkylajj3lkbdi" path="res://Scripts/player_health_component.gd" id="2_ln866"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="3_tqxan"]
+[ext_resource type="Script" uid="uid://ca584c6sfcj8q" path="res://Scripts/player_health_bar.gd" id="4_g0xss"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_2j3q7"]
 
@@ -14,6 +15,11 @@ size = Vector3(1, 1.9899902, 1)
 [node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
 script = ExtResource("1_vqxyq")
 
+[node name="PlayerHealthComponent" type="Node" parent="." unique_id=1905895788]
+unique_name_in_owner = true
+script = ExtResource("2_ln866")
+max_health = 20.0
+
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1032017804]
 mesh = SubResource("CapsuleMesh_2j3q7")
 
@@ -23,18 +29,24 @@ shape = SubResource("CapsuleShape3D_tqxan")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1206241923]
 transform = Transform3D(1, 0, 0, 0, 0.5343671, 0.8452525, 0, -0.8452525, 0.5343671, 0, 12.700179, 7.4559107)
 
-[node name="HealthComponent" type="Node" parent="." unique_id=1382548883]
-script = ExtResource("2_2j3q7")
-metadata/_custom_type_script = "uid://b8pgtrpw4w81s"
-
 [node name="HurtBox" type="Area3D" parent="." unique_id=1441490074]
 collision_layer = 16
 collision_mask = 2
-monitorable = false
+monitoring = false
 script = ExtResource("3_tqxan")
 metadata/_custom_type_script = "uid://bkaax71n3lxy1"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=190723227]
 shape = SubResource("BoxShape3D_q6n7r")
+
+[node name="PlayerHealthBar" type="Control" parent="." unique_id=417620307 node_paths=PackedStringArray("health_component")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 495.0
+offset_bottom = 94.0
+script = ExtResource("4_g0xss")
+health_component = NodePath("../PlayerHealthComponent")
+background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
+metadata/_custom_type_script = "uid://ca584c6sfcj8q"
 
 [connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]
