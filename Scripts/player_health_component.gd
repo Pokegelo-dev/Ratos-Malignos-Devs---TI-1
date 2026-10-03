@@ -1,0 +1,40 @@
+class_name PlayerHealthComponent
+extends HealthComponent
+
+signal overload_changed(type: DamageSource.DamageType, ammount: float)
+
+var overloads: Dictionary[DamageSource.DamageType, float] = {}
+
+func set_health(_value: float) -> void:
+	push_error("setting the health is not supported for PlayerHealthComponent")
+
+func get_health() -> float:
+	return max(max_health - get_total_overload(), 0.0)
+
+func set_max_health(value: float) -> void:
+	max_health = value
+	_check_depleted()
+
+func get_max_health() -> float:
+	return max_health
+
+func overload(source: DamageSource) -> void:
+	overload_paint(source.damage_type, source.damage)
+
+func overload_paint(type: DamageSource.DamageType, ammount: float) -> void:
+	overloads[type] = get_overload(type) + ammount
+	overload_changed.emit(type, overloads[type])
+	_check_depleted()
+
+func get_overload(type: DamageSource.DamageType) -> float:
+	return overloads.get(type, 0.0)
+
+func get_total_overload() -> float:
+	var total: float = 0.0
+	for ammount: float in overloads.values():
+		total += ammount
+	return total
+
+func _check_depleted() -> void:
+	if get_health() == 0:
+		health_depleted.emit()

@@ -12,7 +12,7 @@ albedo_color = Color(1, 1, 0.57254905, 1)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noarx"]
 albedo_color = Color(1, 0.59607846, 0.5019608, 1)
 
-[node name="Jogo" type="Node3D" unique_id=636184713]
+[node name="Jogo" type="Node" unique_id=49560712]
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.851715, -8.829172, -24.093864)
@@ -58,8 +58,10 @@ material = SubResource("StandardMaterial3D_noarx")
 [node name="Pintor" parent="." unique_id=143868935 instance=ExtResource("2_ovbra")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7729778, 2.2619877, 3.3980112)
 
-[node name="CharacterBody3D" parent="." unique_id=1222600723 instance=ExtResource("3_reiul")]
+[node name="BrutalEnemy" parent="." unique_id=1222600723 instance=ExtResource("3_reiul")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2737198, 2.4426284, -21.740252)
 
-[node name="CharacterBody3D2" parent="." unique_id=848674880 instance=ExtResource("4_xmmbr")]
+[node name="AeroEnemy" parent="." unique_id=848674880 instance=ExtResource("4_xmmbr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.813805, 1.0506592, -23.76727)
+
+[node name="World2" type="Node3D" parent="." unique_id=163888080]

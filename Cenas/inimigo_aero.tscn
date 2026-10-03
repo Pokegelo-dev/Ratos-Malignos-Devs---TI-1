@@ -12,7 +12,7 @@ albedo_color = Color(0, 0, 0.5058824, 1)
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_ke00c"]
 material = SubResource("StandardMaterial3D_erxmv")
 
-[node name="InimigoAzulado" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
+[node name="AeroEnemy" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
 script = ExtResource("1_1smvs")
 fire_cooldown = 1.0
 muzzle = NodePath("LookPivot/Muzzle")

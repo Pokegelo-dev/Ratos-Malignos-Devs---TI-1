@@ -3,5 +3,18 @@ extends Resource
 
 enum DamageType {PAINT_BLUE, PAINT_RED, EGIPCIAN_MAGIC, NONE}
 
+const DAMAGE_COLORS: Dictionary[DamageType, Color] = {
+	DamageType.PAINT_BLUE: Color(0, 0, 1, 1),
+	DamageType.PAINT_RED: Color(1, 0, 0, 1),
+	DamageType.EGIPCIAN_MAGIC: Color(1, 0.84, 0, 1),
+	DamageType.NONE: Color(1, 1, 1, 1),
+}
+
 @export var damage: float
 @export var damage_type: DamageType = DamageType.NONE
+
+static func get_damage_color(type: DamageType) -> Color:
+	return DAMAGE_COLORS.get(type, DAMAGE_COLORS[DamageType.NONE])
+
+func get_color() -> Color:
+	return get_damage_color(damage_type)
