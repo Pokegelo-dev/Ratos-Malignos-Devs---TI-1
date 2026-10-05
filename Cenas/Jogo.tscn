@@ -14,6 +14,28 @@ albedo_color = Color(1, 0.59607846, 0.5019608, 1)
 
 [node name="Jogo" type="Node" unique_id=49560712]
 
+[node name="Control" type="Control" parent="." unique_id=1186842667]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VirtualJoystick" type="VirtualJoystick" parent="Control" unique_id=71386882]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -274.0
+offset_right = 274.0
+grow_vertical = 0
+joystick_size = 207.0
+action_left = &"move_left"
+action_right = &"move_right"
+action_up = &"move_up"
+action_down = &"move_down"
+
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.851715, -8.829172, -24.093864)
 

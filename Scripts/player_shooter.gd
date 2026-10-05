@@ -11,6 +11,7 @@ var _shoot_cooldown: float = 0.0
 
 func _physics_process(delta: float) -> void:
 	_process_cooldowns(delta)
+	rotation.y = _get_aim_direction().y
 	if Input.is_action_pressed("shoot"):
 		_try_shoot()
 
