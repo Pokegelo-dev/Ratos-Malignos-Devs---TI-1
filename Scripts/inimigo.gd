@@ -10,7 +10,7 @@ extends CharacterBody3D
 enum State { NOTHING, FOLLOWING, RUNNING, SHOOTING }
 
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
-var fire_cd: float = 0.6
+var fire_current_cooldown: float = 0.6
 var pintor: Pintor
 
 var current_state: State = State.NOTHING
@@ -79,14 +79,14 @@ func _process_behaviour(_delta: float) -> void:
 	move_and_slide()
 
 func _process_cooldowns(delta: float) -> void:
-	fire_cd -= delta
+	fire_current_cooldown -= delta
 
 func _try_shoot() -> void:
-	if fire_cd > 0.0:
+	if fire_current_cooldown > 0.0:
 		return
 	
-	fire_cd = fire_cooldown
-	var bullet: Bullet = _create_bullet()
+	fire_current_cooldown = fire_cooldown
+	var bullet: Bullet = Factory.create_bullet(projectile_scene)
 	_position_bullet(bullet)
 
 func _get_configuration_warnings() -> PackedStringArray:
@@ -99,11 +99,11 @@ func _get_configuration_warnings() -> PackedStringArray:
 		warnings.append("The projectile is not defined")
 	return warnings
 
+func _on_hurt_box_damage_received(_source: DamageSource) -> void:
+	queue_free()
+
 func _get_player() -> Pintor:
 	return get_tree().get_first_node_in_group("player") as Pintor
-
-func _create_bullet() -> Bullet:
-	return projectile_scene.instantiate() as Bullet
 
 func _position_bullet(bullet: Bullet) -> void:
 	get_parent().add_child(bullet)

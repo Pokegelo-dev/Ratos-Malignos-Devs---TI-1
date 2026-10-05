@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://bkylajj3lkbdi" path="res://Scripts/player_health_component.gd" id="2_ln866"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="3_tqxan"]
 [ext_resource type="Script" uid="uid://ca584c6sfcj8q" path="res://Scripts/player_health_bar.gd" id="4_g0xss"]
+[ext_resource type="Script" uid="uid://35w0vw4yhktf" path="res://Scripts/player_shooter.gd" id="5_sh00t"]
+[ext_resource type="PackedScene" uid="uid://cw6br4nc4b4l4" path="res://Cenas/bala_branca.tscn" id="6_b4l4b"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_2j3q7"]
 
@@ -42,11 +44,17 @@ shape = SubResource("BoxShape3D_q6n7r")
 [node name="PlayerHealthBar" type="Control" parent="." unique_id=417620307 node_paths=PackedStringArray("health_component")]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 495.0
-offset_bottom = 94.0
+offset_right = 234.0
+offset_bottom = 72.0
 script = ExtResource("4_g0xss")
 health_component = NodePath("../PlayerHealthComponent")
 background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
 metadata/_custom_type_script = "uid://ca584c6sfcj8q"
 
+[node name="PlayerShooter" type="Node3D" parent="." unique_id=1786420953 node_paths=PackedStringArray("health_component")]
+script = ExtResource("5_sh00t")
+health_component = NodePath("../PlayerHealthComponent")
+bullet_scene = ExtResource("6_b4l4b")
+
+[connection signal="health_depleted" from="PlayerHealthComponent" to="." method="_on_player_health_depleted"]
 [connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]

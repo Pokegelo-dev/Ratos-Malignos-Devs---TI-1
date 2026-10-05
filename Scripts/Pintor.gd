@@ -25,3 +25,7 @@ func _process_gravity(_delta: float) -> void:
 func _on_hurt_box_damage_received(source: DamageSource) -> void:
 	print("Damage received: %f" % source.damage)
 	_player_health_component.overload(source)
+
+
+func _on_player_health_depleted() -> void:
+	queue_free()

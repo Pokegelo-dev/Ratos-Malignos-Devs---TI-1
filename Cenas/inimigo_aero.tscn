@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="1_1smvs"]
 [ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/bala_aero.tscn" id="2_1smvs"]
 [ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="3_x0cor"]
+[ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="4_hurtx0"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 
@@ -33,3 +34,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12406492, 0.7373984)
 [node name="HealthComponent" type="Node" parent="." unique_id=517034327]
 script = ExtResource("3_x0cor")
 metadata/_custom_type_script = "uid://b8pgtrpw4w81s"
+
+[node name="HurtBox" type="Area3D" parent="." unique_id=1468203571]
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("4_hurtx0")
+metadata/_custom_type_script = "uid://bkaax71n3lxy1"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=903715264]
+shape = SubResource("CapsuleShape3D_d8llj")
+
+[connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]
