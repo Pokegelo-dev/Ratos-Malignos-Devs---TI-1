@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="2_ovbra"]
 [ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="3_reiul"]
 [ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="4_xmmbr"]
+[ext_resource type="Script" uid="uid://dbhq212kubbxr" path="res://Scripts/touch_controls.gd" id="5_t0uch"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
@@ -15,13 +16,15 @@ albedo_color = Color(1, 0.59607846, 0.5019608, 1)
 
 [node name="Jogo" type="Node" unique_id=49560712]
 
-[node name="Control" type="Control" parent="." unique_id=1186842667]
+[node name="Control" type="Control" parent="." unique_id=1186842667 node_paths=PackedStringArray("player_input")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("5_t0uch")
+player_input = NodePath("../Pintor/PlayerInput")
 
 [node name="MovementJoystick" type="VirtualJoystick" parent="Control" unique_id=71386882]
 layout_mode = 1
@@ -49,6 +52,10 @@ offset_top = -274.0
 grow_horizontal = 0
 grow_vertical = 0
 joystick_size = 207.0
+action_left = &"aim_left"
+action_right = &"aim_right"
+action_up = &"aim_up"
+action_down = &"aim_down"
 
 [node name="ShootButton" type="Button" parent="Control" unique_id=159333117]
 layout_mode = 0

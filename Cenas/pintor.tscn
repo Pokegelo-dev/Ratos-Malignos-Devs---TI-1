@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://ca584c6sfcj8q" path="res://Scripts/player_health_bar.gd" id="4_g0xss"]
 [ext_resource type="Script" uid="uid://35w0vw4yhktf" path="res://Scripts/player_shooter.gd" id="5_sh00t"]
 [ext_resource type="PackedScene" uid="uid://cw6br4nc4b4l4" path="res://Cenas/bala_branca.tscn" id="6_b4l4b"]
+[ext_resource type="Script" uid="uid://qt3xj2ujcaxq" path="res://Scripts/player_input.gd" id="7_pl1np"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_2j3q7"]
 
@@ -20,9 +21,15 @@ albedo_color = Color(1, 0, 0, 1)
 [sub_resource type="CylinderMesh" id="CylinderMesh_vnsb3"]
 material = SubResource("StandardMaterial3D_svfwi")
 top_radius = 0.0
+bottom_radius = 0.061
 
 [node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
 script = ExtResource("1_vqxyq")
+
+[node name="PlayerInput" type="Node" parent="." unique_id=1499520488 node_paths=PackedStringArray("aim_origin")]
+unique_name_in_owner = true
+script = ExtResource("7_pl1np")
+aim_origin = NodePath("..")
 
 [node name="PlayerHealthComponent" type="Node" parent="." unique_id=1905895788]
 unique_name_in_owner = true
@@ -36,7 +43,9 @@ mesh = SubResource("CapsuleMesh_2j3q7")
 shape = SubResource("CapsuleShape3D_tqxan")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1206241923]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 0.5343671, 0.8452525, 0, -0.8452525, 0.5343671, 0, 12.700179, 7.4559107)
+top_level = true
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=1441490074]
 collision_layer = 16
@@ -59,12 +68,13 @@ background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
 metadata/_custom_type_script = "uid://ca584c6sfcj8q"
 
 [node name="PlayerShooter" type="Node3D" parent="." unique_id=1786420953 node_paths=PackedStringArray("health_component")]
+unique_name_in_owner = true
 script = ExtResource("5_sh00t")
 health_component = NodePath("../PlayerHealthComponent")
 bullet_scene = ExtResource("6_b4l4b")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=2037298419]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 1.1204392)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, -1.1204392)
 mesh = SubResource("CylinderMesh_vnsb3")
 
 [connection signal="health_depleted" from="PlayerHealthComponent" to="." method="_on_player_health_depleted"]

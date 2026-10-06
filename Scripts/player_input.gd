@@ -1,0 +1,118 @@
+class_name PlayerInput
+extends Node
+
+signal input_method_changed()
+
+enum InputMethod { KEYBOARD_MOUSE, CONTROLLER, TOUCH, UNKNOWN }
+
+@export var aim_origin: Node3D
+var _aim_vector: Vector2 = Vector2.ZERO
+var _cached_aim_rotation: float = 0.0
+var input_method: InputMethod = _get_default_input_method(): set = _set_input_method
+
+
+func _process(_delta: float) -> void:
+	_process_aim()
+
+func _input(event: InputEvent) -> void:
+	input_method = _get_input_method_from_event(event)
+
+func _get_input_method_from_event(event: InputEvent) -> InputMethod:
+	if _is_touch_event(event):
+		return InputMethod.TOUCH
+	elif _is_keyboard_mouse_event(event):
+		return InputMethod.KEYBOARD_MOUSE
+	elif _is_controller_event(event):
+		return InputMethod.CONTROLLER
+	else:
+		return InputMethod.UNKNOWN
+
+func _process_aim() -> void:
+	var new_aim: Vector2 = _calculate_mouse_aim() if _is_using_mouse() else _get_aim_from_joystick()
+	var is_mouse_aim_invalid: bool = _is_using_mouse() && not _is_direction_valid(new_aim)
+	if is_mouse_aim_invalid:
+		return
+	_set_aim(new_aim)
+
+func get_movement() -> Vector2:
+	return Input.get_vector("move_left", "move_right", "move_up", "move_down")
+
+func get_aim() -> Vector2:
+	return _aim_vector
+
+func get_aim_rotation() -> float:
+	return _cached_aim_rotation
+
+func is_shooting() -> bool:
+	return Input.is_action_pressed("shoot")
+
+func _set_aim(new_aim: Vector2) -> void:
+	_aim_vector = new_aim
+
+	if _is_direction_valid(new_aim):
+		_cached_aim_rotation = _get_rotation_from_direction(new_aim)
+
+func _get_aim_from_joystick() -> Vector2:
+	return Input.get_vector("aim_left", "aim_right", "aim_up", "aim_down").normalized()
+
+func _calculate_mouse_aim() -> Vector2:
+	var camera: Camera3D = get_viewport().get_camera_3d()
+	if camera == null || aim_origin == null:
+		return Vector2.ZERO
+
+	var origin: Vector3 = aim_origin.global_position
+	var mouse_position: Vector2 = get_viewport().get_mouse_position()
+	var aim_plane: Plane = Plane(Vector3.UP, origin)
+	var mouse_point_on_plane: Variant = aim_plane.intersects_ray(camera.project_ray_origin(mouse_position), camera.project_ray_normal(mouse_position))
+	var is_mouse_outside_plane: bool = mouse_point_on_plane == null
+	if is_mouse_outside_plane:
+		return Vector2.ZERO
+
+	var offset_from_origin: Vector3 = (mouse_point_on_plane as Vector3) - origin
+	return Vector2(offset_from_origin.x, offset_from_origin.z).normalized()
+
+func _is_using_mouse() -> bool:
+	return input_method == InputMethod.KEYBOARD_MOUSE
+
+func _is_direction_valid(direction: Vector2) -> bool:
+	return direction.is_finite() && !direction.is_zero_approx()
+
+func _get_rotation_from_direction(direction: Vector2) -> float:
+	return atan2(-direction.x, -direction.y)
+
+func _is_touch_event(event: InputEvent) -> bool:
+	return event is InputEventScreenTouch || event is InputEventScreenDrag
+
+func _is_keyboard_mouse_event(event: InputEvent) -> bool:
+	if event is InputEventKey || event is InputEventMouseButton:
+		return true
+	if event is InputEventMouseMotion:
+		return (event as InputEventMouseMotion).relative.length() > 0
+	return false
+
+func _is_controller_event(event: InputEvent) -> bool:
+	if event is InputEventJoypadButton:
+		return true
+	if event is InputEventJoypadMotion:
+		return abs((event as InputEventJoypadMotion).axis_value) >= 0
+	return false
+
+func _set_input_method(value: InputMethod) -> void:
+	if value == input_method:
+		return
+
+	input_method = value
+	input_method_changed.emit()
+
+func _get_default_input_method() -> InputMethod:
+	if _is_running_on_mobile():
+		return InputMethod.TOUCH
+	if _has_connected_controller():
+		return InputMethod.CONTROLLER
+	return InputMethod.KEYBOARD_MOUSE
+
+func _is_running_on_mobile() -> bool:
+	return OS.has_feature("mobile") || OS.has_feature("web_android") || OS.has_feature("web_ios")
+
+func _has_connected_controller() -> bool:
+	return Input.get_connected_joypads().size() > 0
