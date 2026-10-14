@@ -4,13 +4,13 @@ extends CharacterBody3D
 @export var speed: float = 3.0
 @export var prefered_distance: float = 15.0
 @export var band: float = 1.4
-@export var fire_cooldown: float= 3.0
+@export var fire_cooldown: float = 3.0
 @export var projectile_speed: float = 10.0
 
-enum State { NOTHING, FOLLOWING, RUNNING, SHOOTING }
+enum State {NOTHING, FOLLOWING, RUNNING, SHOOTING}
 
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
-var fire_cd: float = 0.6
+var fire_current_cooldown: float = 0.6
 var pintor: Pintor
 
 var current_state: State = State.NOTHING
@@ -21,22 +21,19 @@ var current_state: State = State.NOTHING
 
 func _ready() -> void:
 	pintor = _get_player()
-
+	set_physics_process(_should_process())
 
 func _physics_process(delta: float) -> void:
-	if !_should_process():
-		return
-	
 	_process_gravity(delta)
 	_process_state()
 	_process_behaviour(delta)
 	_process_cooldowns(delta)
 
 func _should_process() -> bool:
-	return !Engine.is_editor_hint() && !_is_some_required_variable_undefined()
+	return !Engine.is_editor_hint() && _all_required_variable_are_defined()
 
-func _is_some_required_variable_undefined() -> bool:
-	return muzzle == null || look_pivot == null || projectile_scene == null || pintor == null
+func _all_required_variable_are_defined() -> bool:
+	return muzzle != null && look_pivot != null && projectile_scene != null && pintor != null
 
 func _process_gravity(delta: float) -> void:
 	if not is_on_floor():
@@ -69,8 +66,8 @@ func _process_behaviour(_delta: float) -> void:
 		velocity.x = dir.x * speed
 		velocity.z = dir.z * speed
 	elif current_state == State.RUNNING:
-		velocity.x = -dir.x * speed
-		velocity.z = -dir.z * speed
+		velocity.x = - dir.x * speed
+		velocity.z = - dir.z * speed
 	elif current_state == State.SHOOTING:
 		velocity.x = 0.0
 		velocity.z = 0.0
@@ -79,14 +76,14 @@ func _process_behaviour(_delta: float) -> void:
 	move_and_slide()
 
 func _process_cooldowns(delta: float) -> void:
-	fire_cd -= delta
+	fire_current_cooldown -= delta
 
 func _try_shoot() -> void:
-	if fire_cd > 0.0:
+	if fire_current_cooldown > 0.0:
 		return
 	
-	fire_cd = fire_cooldown
-	var bullet: Bullet = _create_bullet()
+	fire_current_cooldown = fire_cooldown
+	var bullet: Bullet = Factory.create_bullet(projectile_scene)
 	_position_bullet(bullet)
 
 func _get_configuration_warnings() -> PackedStringArray:
@@ -99,11 +96,11 @@ func _get_configuration_warnings() -> PackedStringArray:
 		warnings.append("The projectile is not defined")
 	return warnings
 
+func _on_hurt_box_damage_received(_source: DamageSource) -> void:
+	queue_free()
+
 func _get_player() -> Pintor:
 	return get_tree().get_first_node_in_group("player") as Pintor
-
-func _create_bullet() -> Bullet:
-	return projectile_scene.instantiate() as Bullet
 
 func _position_bullet(bullet: Bullet) -> void:
 	get_parent().add_child(bullet)
