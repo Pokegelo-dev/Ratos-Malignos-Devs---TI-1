@@ -3,10 +3,10 @@ extends Node
 @export var points: int
 
 func reload_points_label() -> void:
-	$Points.text = "Pontos:" + str(points)
+	$UI/Points.text = "Pontos:" + str(points)
 
 func _ready() -> void:
-	points = 0
+	points = 9
 	reload_points_label()
 
 func add_point() -> void:
@@ -17,6 +17,12 @@ func add_point() -> void:
 
 func unlock_next_level_door() -> void:
 	$World/doorNextLevel.unlock()
+	$UI/Label.visible = true
+
 
 func next_level() -> void:
 	get_tree().change_scene_to_file("res://Cenas/fase_2.tscn")
+
+
+func _on_door_next_level_player_entered() -> void:
+	next_level()

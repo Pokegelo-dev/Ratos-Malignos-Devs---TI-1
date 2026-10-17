@@ -2,12 +2,16 @@
 
 [ext_resource type="Script" uid="uid://dbhq212kubbxr" path="res://Scripts/touch_controls.gd" id="1_ahbfq"]
 [ext_resource type="Script" uid="uid://dauo7pvgdeqqh" path="res://Scripts/fase.gd" id="1_k6662"]
+[ext_resource type="Script" uid="uid://bd0gdo7e1v6hx" path="res://Cenas/label.gd" id="2_65ygv"]
 [ext_resource type="Script" uid="uid://ujhik7rnus0w" path="res://Scripts/shoot_button.gd" id="2_k6662"]
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="3_65ygv"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="4_e3ho8"]
 [ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="5_kagu5"]
 [ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="6_wddeb"]
 [ext_resource type="PackedScene" uid="uid://dw70q7avshsxg" path="res://Cenas/enemy_3.tscn" id="7_gegaf"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jpixk"]
+font_size = 30
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
@@ -20,16 +24,38 @@ albedo_color = Color(1, 0.59607846, 0.5019608, 1)
 [node name="Fase1" type="Node" unique_id=49560712]
 script = ExtResource("1_k6662")
 
-[node name="Points" type="Label" parent="." unique_id=1682062285]
+[node name="UI" type="Control" parent="." unique_id=1113448165]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Points" type="Label" parent="UI" unique_id=1682062285]
+layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -237.0
-offset_right = -2.0
+offset_left = 875.0
+offset_right = 1110.0
 offset_bottom = 70.0
 grow_horizontal = 0
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Label" type="Label" parent="UI" unique_id=1223947525]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 28.674002
+anchor_bottom = 16.263
+offset_left = 359.0
+offset_top = 482.0
+offset_right = -356.96008
+offset_bottom = -30.52002
+text = "Vá Para a Porta!"
+label_settings = SubResource("LabelSettings_jpixk")
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_65ygv")
 
 [node name="Control" type="Control" parent="." unique_id=1186842667 node_paths=PackedStringArray("player_input")]
 layout_mode = 3
@@ -138,3 +164,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.813805, 1.0506592, -23.7672
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.53043, 1.2722888, -10.893062)
 
 [node name="World2" type="Node3D" parent="." unique_id=163888080]
+
+[connection signal="player_entered" from="World/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
