@@ -6,9 +6,8 @@
 [ext_resource type="Script" uid="uid://ujhik7rnus0w" path="res://Scripts/shoot_button.gd" id="2_k6662"]
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="3_65ygv"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="4_e3ho8"]
-[ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="5_kagu5"]
 [ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="6_wddeb"]
-[ext_resource type="PackedScene" uid="uid://dw70q7avshsxg" path="res://Cenas/enemy_3.tscn" id="7_gegaf"]
+[ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://enemy_spawner.tscn" id="7_ahbfq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jpixk"]
 font_size = 30
@@ -154,15 +153,13 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0
 [node name="Pintor" parent="." unique_id=143868935 instance=ExtResource("4_e3ho8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7729778, 1.114337, 3.3980112)
 
-[node name="BrutalEnemy" parent="." unique_id=1222600723 instance=ExtResource("5_kagu5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2737198, 1.408278, -21.740252)
-
-[node name="AeroEnemy" parent="." unique_id=848674880 instance=ExtResource("6_wddeb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.813805, 1.0506592, -23.76727)
-
-[node name="Enemy3" parent="." unique_id=317124735 instance=ExtResource("7_gegaf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.53043, 1.2722888, -10.893062)
-
 [node name="World2" type="Node3D" parent="." unique_id=163888080]
+
+[node name="enemy_spawner" parent="." unique_id=456815071 instance=ExtResource("7_ahbfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.204298, 0.18638611, -24.79089)
+
+[node name="enemy_spawner2" parent="." unique_id=1440125119 instance=ExtResource("7_ahbfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.910076, 0.31182837, -24.144878)
+enemy = ExtResource("6_wddeb")
 
 [connection signal="player_entered" from="World/doorNextLevel" to="." method="_on_door_next_level_player_entered"]

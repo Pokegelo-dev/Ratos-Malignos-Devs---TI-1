@@ -8,7 +8,7 @@
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jpixk"]
-albedo_color = Color(1, 0.3203222, 0.6383422, 1)
+albedo_color = Color(0.81361324, 0.6698488, 0, 1)
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_x060g"]
 material = SubResource("StandardMaterial3D_jpixk")

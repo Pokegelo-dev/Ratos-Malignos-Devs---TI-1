@@ -7,8 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="4_o7qfa"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="5_41b7u"]
 [ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="6_csihj"]
-[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="7_ymtww"]
-[ext_resource type="PackedScene" uid="uid://dw70q7avshsxg" path="res://Cenas/enemy_3.tscn" id="8_i0tsi"]
+[ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://enemy_spawner.tscn" id="7_0v05o"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jpixk"]
 font_size = 30
@@ -21,7 +20,7 @@ albedo_color = Color(1, 1, 0.57254905, 1)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noarx"]
 albedo_color = Color(1, 0.59607846, 0.5019608, 1)
 
-[node name="Fase" type="Node" unique_id=49560712]
+[node name="Fase2" type="Node" unique_id=49560712]
 script = ExtResource("1_ev8p6")
 
 [node name="UI" type="Control" parent="." unique_id=1113448165]
@@ -154,15 +153,14 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0
 [node name="Pintor" parent="." unique_id=143868935 instance=ExtResource("5_41b7u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7729778, 1.114337, 3.3980112)
 
-[node name="BrutalEnemy" parent="." unique_id=1222600723 instance=ExtResource("6_csihj")]
+[node name="World2" type="Node3D" parent="." unique_id=163888080]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2737198, 1.408278, -21.740252)
 
-[node name="AeroEnemy" parent="." unique_id=848674880 instance=ExtResource("7_ymtww")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.813805, 1.0506592, -23.76727)
+[node name="enemy_spawner" parent="." unique_id=456815071 instance=ExtResource("7_0v05o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.279541, 0.07440281, -6.71344)
+enemy = ExtResource("6_csihj")
 
-[node name="Enemy3" parent="." unique_id=317124735 instance=ExtResource("8_i0tsi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.53043, 1.2722888, -10.893062)
-
-[node name="World2" type="Node3D" parent="." unique_id=163888080]
+[node name="enemy_spawner2" parent="." unique_id=811433255 instance=ExtResource("7_0v05o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.522583, 0.14880562, -8.045166)
 
 [connection signal="player_entered" from="World/doorNextLevel" to="." method="_on_door_next_level_player_entered"]

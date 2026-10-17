@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://chpkxhjhudh5t"]
+
+[ext_resource type="Script" uid="uid://hs4fi8q557mi" path="res://enemy_spawner.gd" id="1_ewhtn"]
+[ext_resource type="PackedScene" uid="uid://dw70q7avshsxg" path="res://Cenas/enemy_3.tscn" id="2_00s5r"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_x060g"]
+size = Vector3(1, 0.35668945, 1)
+
+[node name="enemy_spawner" type="Node3D" unique_id=456815071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07440281, 0)
+script = ExtResource("1_ewhtn")
+time = 5.0
+enemy = ExtResource("2_00s5r")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1281380321]
+transform = Transform3D(1.9418728, 0, 0, 0, 1, 0, 0, 0, 1.9825695, 0, 0.0003736019, 0)
+mesh = SubResource("BoxMesh_x060g")
