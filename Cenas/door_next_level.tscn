@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://67tus53l57yx"]
+
+[ext_resource type="Script" uid="uid://breyctu7wma7i" path="res://Scripts/door_next_level.gd" id="1_6nvkg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jpixk"]
+albedo_color = Color(0.36926672, 0.09770457, 0.05179576, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x060g"]
+material = SubResource("StandardMaterial3D_jpixk")
+size = Vector3(1, 2.925171, 1.0302734)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x060g"]
+size = Vector3(0.3874817, 4.1518555, 2.739931)
+
+[node name="doorNextLevel" type="Area3D" unique_id=1402081829]
+script = ExtResource("1_6nvkg")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=342035140]
+transform = Transform3D(0.29914522, 0, 0, 0, 1.4006408, 0, 0, 0, 2.624678, 0, 0.96258545, -0.015136719)
+mesh = SubResource("BoxMesh_x060g")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1854876948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0058135986, 0.9616699, -0.008435249)
+shape = SubResource("BoxShape3D_x060g")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

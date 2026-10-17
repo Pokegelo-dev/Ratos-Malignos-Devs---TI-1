@@ -32,7 +32,7 @@ mesh = SubResource("SphereMesh_q1gl2")
 transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
 shape = SubResource("SphereShape3D_2a5o0")
 
-[node name="Hitbox" type="Area3D" parent="." unique_id=509437204]
+[node name="HurtBox" type="Area3D" parent="." unique_id=509437204]
 collision_layer = 2
 collision_mask = 16
 monitorable = false
@@ -40,7 +40,7 @@ script = ExtResource("2_g0ohd")
 damage_source = SubResource("Resource_q6n7r")
 metadata/_custom_type_script = "uid://bpa146emvh28k"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" unique_id=177973073]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=177973073]
 shape = SubResource("SphereShape3D_q6n7r")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

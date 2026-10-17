@@ -3,7 +3,7 @@ class_name PlayerHealthBar
 extends Control
 
 @export var health_component: PlayerHealthComponent: set = set_health_component
-@export var health_color: Color = Color(0.2, 0.8, 0.2, 1): set = set_health_color
+@export var health_color: Color = Color(1.0, 1.0, 1.0, 1.0): set = set_health_color
 @export var background_color: Color = Color(0.1, 0.1, 0.1, 1): set = set_background_color
 @export var border_color: Color = Color(0, 0, 0, 1): set = set_border_color
 @export var border_width: float = 2.0: set = set_border_width

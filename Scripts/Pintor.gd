@@ -53,3 +53,4 @@ func _on_hurt_box_damage_received(source: DamageSource) -> void:
 
 func _on_player_health_depleted() -> void:
 	queue_free()
+	get_tree().change_scene_to_file("res://game_over.tscn")

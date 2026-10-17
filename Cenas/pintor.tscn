@@ -73,7 +73,7 @@ script = ExtResource("5_sh00t")
 health_component = NodePath("../PlayerHealthComponent")
 bullet_scene = ExtResource("6_b4l4b")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=2037298419]
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="PlayerShooter" unique_id=2037298419]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, -1.1204392)
 mesh = SubResource("CylinderMesh_vnsb3")
 

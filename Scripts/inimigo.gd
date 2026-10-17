@@ -4,7 +4,7 @@ extends CharacterBody3D
 @export var speed: float = 3.0
 @export var prefered_distance: float = 15.0
 @export var band: float = 1.4
-@export var fire_cooldown: float = 3.0
+@export var fire_cooldown: float = 2.0
 @export var projectile_speed: float = 10.0
 
 enum State {NOTHING, FOLLOWING, RUNNING, SHOOTING}
@@ -40,40 +40,43 @@ func _process_gravity(delta: float) -> void:
 		velocity += get_gravity() * delta
 
 func _process_state() -> void:
-	var to_player: Vector3 = pintor.global_position - global_position
-	to_player.y = 0.0
-	var distance: float = to_player.length()
+	if(is_instance_valid(pintor)):
+		var to_player: Vector3 = pintor.global_position - global_position
+		to_player.y = 0.0
+		var distance: float = to_player.length()
 
-	if distance < prefered_distance - band:
-		current_state = State.RUNNING
-	elif distance > prefered_distance + band:
-		current_state = State.FOLLOWING
-	else:
-		current_state = State.SHOOTING
+		if distance < prefered_distance - band:
+			current_state = State.RUNNING
+		elif distance > prefered_distance + band:
+			current_state = State.FOLLOWING
+		else:
+			current_state = State.SHOOTING
 
 func _process_behaviour(_delta: float) -> void:
-	var to_player: Vector3 = pintor.global_position - global_position
-	to_player.y = 0.0
-	var distance: float = to_player.length()
-	var dir: Vector3 = to_player.normalized() if distance > 0.05 else Vector3.FORWARD
+	if(is_instance_valid(pintor)):
+		var to_player: Vector3 = pintor.global_position - global_position
+		to_player.y = 0.0
+		var distance: float = to_player.length()
+		var dir: Vector3 = to_player.normalized() if distance > 0.05 else Vector3.FORWARD
 
-	if distance > 0.05:
-		var face: Vector3 = pintor.global_position
-		face.y = look_pivot.global_position.y
-		look_pivot.look_at(face, Vector3.UP)
+		if distance > 0.05:
+			var face: Vector3 = pintor.global_position
+			face.y = look_pivot.global_position.y
+			look_pivot.look_at(face, Vector3.UP)
 
-	if current_state == State.FOLLOWING:
-		velocity.x = dir.x * speed
-		velocity.z = dir.z * speed
-	elif current_state == State.RUNNING:
-		velocity.x = - dir.x * speed
-		velocity.z = - dir.z * speed
-	elif current_state == State.SHOOTING:
-		velocity.x = 0.0
-		velocity.z = 0.0
-		_try_shoot()
+		if current_state == State.FOLLOWING:
+			velocity.x = dir.x * speed
+			velocity.z = dir.z * speed
+			_try_shoot()
+		elif current_state == State.RUNNING:
+			velocity.x = - dir.x * speed
+			velocity.z = - dir.z * speed
+		elif current_state == State.SHOOTING:
+			velocity.x = 0.0
+			velocity.z = 0.0
+			_try_shoot()
 	
-	move_and_slide()
+		move_and_slide()
 
 func _process_cooldowns(delta: float) -> void:
 	fire_current_cooldown -= delta
@@ -96,8 +99,6 @@ func _get_configuration_warnings() -> PackedStringArray:
 		warnings.append("The projectile is not defined")
 	return warnings
 
-func _on_hurt_box_damage_received(_source: DamageSource) -> void:
-	queue_free()
 
 func _get_player() -> Pintor:
 	return get_tree().get_first_node_in_group("player") as Pintor
@@ -106,3 +107,13 @@ func _position_bullet(bullet: Bullet) -> void:
 	get_parent().add_child(bullet)
 	bullet.global_position = muzzle.global_position
 	bullet.global_rotation = muzzle.global_rotation
+
+func _on_hurt_box_damage_received(_source: DamageSource) -> void:
+	var projectile = projectile_scene.instantiate()
+	var projectile_hurtbox = projectile.get_node("HurtBox")
+	
+	if(projectile_hurtbox.damage_source.get_color() != _source.get_color()):
+		get_parent().add_point()
+		queue_free()
+	
+	projectile.queue_free()

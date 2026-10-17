@@ -17,6 +17,7 @@ func _process_cooldowns(delta: float) -> void:
 
 func try_shoot() -> void:
 	var type: DamageSource.DamageType = health_component.get_most_overloaded_type()
+	##tipo de bala sendo determinado aqui (mudar)
 	if _is_in_cool_down() or not _is_overloaded(type):
 		return
 

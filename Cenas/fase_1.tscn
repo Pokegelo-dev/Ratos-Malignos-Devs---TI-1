@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://dg4xf2doqau86"]
+
+[ext_resource type="Script" uid="uid://dbhq212kubbxr" path="res://Scripts/touch_controls.gd" id="1_ahbfq"]
+[ext_resource type="Script" uid="uid://dauo7pvgdeqqh" path="res://Scripts/fase.gd" id="1_k6662"]
+[ext_resource type="Script" uid="uid://ujhik7rnus0w" path="res://Scripts/shoot_button.gd" id="2_k6662"]
+[ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="3_65ygv"]
+[ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="4_e3ho8"]
+[ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="5_kagu5"]
+[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="6_wddeb"]
+[ext_resource type="PackedScene" uid="uid://dw70q7avshsxg" path="res://Cenas/enemy_3.tscn" id="7_gegaf"]
+
+[sub_resource type="Environment" id="Environment_4xowi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a202f"]
+albedo_color = Color(1, 1, 0.57254905, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noarx"]
+albedo_color = Color(1, 0.59607846, 0.5019608, 1)
+
+[node name="Fase1" type="Node" unique_id=49560712]
+script = ExtResource("1_k6662")
+
+[node name="Points" type="Label" parent="." unique_id=1682062285]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -237.0
+offset_right = -2.0
+offset_bottom = 70.0
+grow_horizontal = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="." unique_id=1186842667 node_paths=PackedStringArray("player_input")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ahbfq")
+player_input = NodePath("../Pintor/PlayerInput")
+
+[node name="MovementJoystick" type="VirtualJoystick" parent="Control" unique_id=71386882]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -274.0
+offset_right = 274.0
+grow_vertical = 0
+joystick_size = 207.0
+action_left = &"move_left"
+action_right = &"move_right"
+action_up = &"move_up"
+action_down = &"move_down"
+
+[node name="AimJoystick" type="VirtualJoystick" parent="Control" unique_id=1473661500]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -274.0
+offset_top = -274.0
+grow_horizontal = 0
+grow_vertical = 0
+joystick_size = 207.0
+action_left = &"aim_left"
+action_right = &"aim_right"
+action_up = &"aim_up"
+action_down = &"aim_down"
+
+[node name="ShootButton" type="Button" parent="Control" unique_id=159333117]
+layout_mode = 0
+offset_left = 1037.0
+offset_top = 340.0
+offset_right = 1111.0
+offset_bottom = 396.0
+text = "Shoot"
+script = ExtResource("2_k6662")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.851715, -8.829172, -24.093864)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Node3D" unique_id=370477081]
+transform = Transform3D(-0.5683753, -0.82276946, -9.783598e-09, 0.55495447, -0.3833667, 0.7382788, -0.6074332, 0.41961938, 0.67449576, 15.868423, 26.776148, 51.26519)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Node3D" unique_id=1541434249]
+environment = SubResource("Environment_4xowi")
+
+[node name="World" type="Node3D" parent="." unique_id=1858358646]
+
+[node name="Chão" type="CSGBox3D" parent="World" unique_id=776219599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, -0.22467041, 0.046936035)
+use_collision = true
+size = Vector3(64, 0.5506592, 64)
+material = SubResource("StandardMaterial3D_a202f")
+
+[node name="Parede_Norte" type="CSGBox3D" parent="World" unique_id=2047884879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, -31.437511)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Sul" type="CSGBox3D" parent="World" unique_id=829216773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, 31.562489)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Oeste" type="CSGBox3D" parent="World" unique_id=12736683]
+transform = Transform3D(-0.001239224, 0, -0.9999992, 0, 1, 0, 0.9999992, 0, -0.001239224, -32.345093, 2.2460632, -0.43751144)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Leste" type="CSGBox3D" parent="World" unique_id=742756437]
+transform = Transform3D(-0.013281595, 0, -0.9999118, 0, 1, 0, 0.9999118, 0, -0.013281595, 31.654907, 2.2460632, 0.56248856)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="doorNextLevel" parent="World" unique_id=1402081829 instance=ExtResource("3_65ygv")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.96661377, -30.731304)
+
+[node name="Pintor" parent="." unique_id=143868935 instance=ExtResource("4_e3ho8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7729778, 1.114337, 3.3980112)
+
+[node name="BrutalEnemy" parent="." unique_id=1222600723 instance=ExtResource("5_kagu5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2737198, 1.408278, -21.740252)
+
+[node name="AeroEnemy" parent="." unique_id=848674880 instance=ExtResource("6_wddeb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.813805, 1.0506592, -23.76727)
+
+[node name="Enemy3" parent="." unique_id=317124735 instance=ExtResource("7_gegaf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.53043, 1.2722888, -10.893062)
+
+[node name="World2" type="Node3D" parent="." unique_id=163888080]
