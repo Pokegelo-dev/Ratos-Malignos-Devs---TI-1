@@ -3,6 +3,7 @@ class_name PlayerHealthComponent
 extends HealthComponent
 
 signal overload_changed(type: DamageSource.DamageType, ammount: float)
+signal choosing_color
 
 @export var overloads: Dictionary[DamageSource.DamageType, float] = {}: set = set_overloads
 

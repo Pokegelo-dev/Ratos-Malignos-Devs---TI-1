@@ -7,11 +7,11 @@
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jpixk"]
-albedo_color = Color(0.81361324, 0.6698488, 0, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7siq"]
+albedo_color = Color(0.7139003, 0.5720778, 0, 1)
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_x060g"]
-material = SubResource("StandardMaterial3D_jpixk")
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_mvsrr"]
+material = SubResource("StandardMaterial3D_f7siq")
 
 [node name="Enemy3" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
 script = ExtResource("1_v15ab")
@@ -27,7 +27,7 @@ shape = SubResource("CapsuleShape3D_d8llj")
 [node name="LookPivot" type="Node3D" parent="." unique_id=1736000083]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="LookPivot" unique_id=305638797]
-mesh = SubResource("CapsuleMesh_x060g")
+mesh = SubResource("CapsuleMesh_mvsrr")
 
 [node name="Muzzle" type="Marker3D" parent="LookPivot" unique_id=693359797]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12406492, 0.7373984)

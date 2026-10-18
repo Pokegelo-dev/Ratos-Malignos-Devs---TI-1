@@ -2,12 +2,13 @@
 class_name DamageSource
 extends Resource
 
-enum DamageType {PAINT_BLUE, PAINT_RED, EGIPCIAN_MAGIC, NONE}
+enum DamageType {PAINT_BLUE, PAINT_RED,PAINT_PURPLE, EGIPCIAN_MAGIC, NONE}
 
 const DAMAGE_COLORS: Dictionary[DamageType, Color] = {
 	DamageType.PAINT_BLUE: Color(0, 0, 1, 1),
 	DamageType.PAINT_RED: Color(1, 0, 0, 1),
 	DamageType.EGIPCIAN_MAGIC: Color(1, 0.84, 0, 1),
+	DamageType.PAINT_PURPLE: Color(0.7, 0.0, 0.6, 1.0),
 	DamageType.NONE: Color(1, 1, 1, 1),
 }
 

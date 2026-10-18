@@ -8,6 +8,8 @@ extends Control
 @export var border_color: Color = Color(0, 0, 0, 1): set = set_border_color
 @export var border_width: float = 2.0: set = set_border_width
 
+@onready var player_shooter: PlayerShooter = get_parent().get_node("PlayerShooter")
+
 func _ready() -> void:
 	resized.connect(queue_redraw)
 	set_process(Engine.is_editor_hint())
@@ -69,8 +71,20 @@ func _draw_health(x: float) -> float:
 	return _draw_segment(x, _get_ratio(health_component.get_health()), health_color)
 
 func _draw_overloads(x: float) -> float:
-	for type: DamageSource.DamageType in DamageSource.DamageType.values():
+	if player_shooter == null:
+		return x
+
+	var types = DamageSource.DamageType.values()
+	var selected_index = types.find(player_shooter.selected_paint)
+
+	if selected_index != -1:
+		var selected_type = types[selected_index]
+		types.remove_at(selected_index)
+		types.append(selected_type)
+
+	for type: DamageSource.DamageType in types:
 		x = _draw_overload(x, type)
+
 	return x
 
 func _draw_overload(x: float, type: DamageSource.DamageType) -> float:

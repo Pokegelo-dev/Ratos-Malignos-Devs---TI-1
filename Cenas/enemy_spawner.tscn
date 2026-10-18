@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://chpkxhjhudh5t"]
 
-[ext_resource type="Script" uid="uid://hs4fi8q557mi" path="res://enemy_spawner.gd" id="1_ewhtn"]
+[ext_resource type="Script" uid="uid://hs4fi8q557mi" path="res://Scripts/enemy_spawner.gd" id="1_ewhtn"]
 [ext_resource type="PackedScene" uid="uid://dw70q7avshsxg" path="res://Cenas/enemy_3.tscn" id="2_00s5r"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_x060g"]

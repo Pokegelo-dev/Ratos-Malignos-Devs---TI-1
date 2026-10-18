@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cxkl2wi1x8pnu"]
+
+[ext_resource type="Script" uid="uid://byak8k6oqb86j" path="res://Scripts/Pintor.gd" id="1_vqxyq"]
+[ext_resource type="Script" uid="uid://bkylajj3lkbdi" path="res://Scripts/player_health_component.gd" id="2_ln866"]
+[ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="3_tqxan"]
+[ext_resource type="Script" uid="uid://ca584c6sfcj8q" path="res://Scripts/player_health_bar.gd" id="4_g0xss"]
+[ext_resource type="Script" uid="uid://35w0vw4yhktf" path="res://Scripts/player_shooter.gd" id="5_sh00t"]
+[ext_resource type="PackedScene" uid="uid://cw6br4nc4b4l4" path="res://Cenas/bala_branca.tscn" id="6_b4l4b"]
+[ext_resource type="Script" uid="uid://qt3xj2ujcaxq" path="res://Scripts/player_input.gd" id="7_pl1np"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_2j3q7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tqxan"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q6n7r"]
+size = Vector3(1, 1.9899902, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_svfwi"]
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vnsb3"]
+material = SubResource("StandardMaterial3D_svfwi")
+top_radius = 0.0
+bottom_radius = 0.061
+
+[node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
+script = ExtResource("1_vqxyq")
+
+[node name="PlayerInput" type="Node" parent="." unique_id=1499520488 node_paths=PackedStringArray("aim_origin")]
+unique_name_in_owner = true
+script = ExtResource("7_pl1np")
+aim_origin = NodePath("..")
+
+[node name="PlayerHealthComponent" type="Node" parent="." unique_id=1905895788]
+unique_name_in_owner = true
+script = ExtResource("2_ln866")
+max_health = 20.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1032017804]
+mesh = SubResource("CapsuleMesh_2j3q7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1594894522]
+shape = SubResource("CapsuleShape3D_tqxan")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1206241923]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 0.5343671, 0.8452525, 0, -0.8452525, 0.5343671, 0, 12.700179, 7.4559107)
+top_level = true
+
+[node name="HurtBox" type="Area3D" parent="." unique_id=1441490074]
+collision_layer = 16
+collision_mask = 2
+monitoring = false
+script = ExtResource("3_tqxan")
+metadata/_custom_type_script = "uid://bkaax71n3lxy1"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=190723227]
+shape = SubResource("BoxShape3D_q6n7r")
+
+[node name="PlayerHealthBar" type="Control" parent="." unique_id=417620307 node_paths=PackedStringArray("health_component")]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 234.0
+offset_bottom = 72.0
+script = ExtResource("4_g0xss")
+health_component = NodePath("../PlayerHealthComponent")
+background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
+metadata/_custom_type_script = "uid://ca584c6sfcj8q"
+
+[node name="PlayerShooter" type="Node3D" parent="." unique_id=1786420953 node_paths=PackedStringArray("health_component")]
+unique_name_in_owner = true
+script = ExtResource("5_sh00t")
+selected_paint = 4
+health_component = NodePath("../PlayerHealthComponent")
+bullet_scene = ExtResource("6_b4l4b")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="PlayerShooter" unique_id=2037298419]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, -1.1204392)
+mesh = SubResource("CylinderMesh_vnsb3")
+
+[connection signal="health_depleted" from="PlayerHealthComponent" to="." method="_on_player_health_depleted"]
+[connection signal="overload_changed" from="PlayerHealthComponent" to="PlayerShooter" method="_on_player_health_component_overload_changed"]
+[connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]

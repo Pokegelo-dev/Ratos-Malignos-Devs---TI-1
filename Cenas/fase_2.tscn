@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://bpm44u6fwild5"]
 
-[ext_resource type="Script" uid="uid://dauo7pvgdeqqh" path="res://Scripts/fase.gd" id="1_ev8p6"]
-[ext_resource type="Script" uid="uid://bd0gdo7e1v6hx" path="res://Cenas/label.gd" id="2_f7siq"]
+[ext_resource type="Script" uid="uid://dtpkcalv6jkmm" path="res://Cenas/fase_2.gd" id="1_ev8p6"]
+[ext_resource type="Script" uid="uid://bd0gdo7e1v6hx" path="res://Scripts/label.gd" id="2_f7siq"]
 [ext_resource type="Script" uid="uid://dbhq212kubbxr" path="res://Scripts/touch_controls.gd" id="2_mvsrr"]
 [ext_resource type="Script" uid="uid://ujhik7rnus0w" path="res://Scripts/shoot_button.gd" id="3_f7siq"]
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="4_o7qfa"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="5_41b7u"]
 [ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="6_csihj"]
-[ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://enemy_spawner.tscn" id="7_0v05o"]
+[ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="7_0v05o"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jpixk"]
 font_size = 30
@@ -157,7 +157,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7729778, 1.114337, 3.398011
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2737198, 1.408278, -21.740252)
 
 [node name="enemy_spawner" parent="." unique_id=456815071 instance=ExtResource("7_0v05o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.279541, 0.07440281, -6.71344)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.072495, 0.07440281, -6.71344)
 enemy = ExtResource("6_csihj")
 
 [node name="enemy_spawner2" parent="." unique_id=811433255 instance=ExtResource("7_0v05o")]

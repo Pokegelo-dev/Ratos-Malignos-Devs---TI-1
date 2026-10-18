@@ -23,6 +23,9 @@ material = SubResource("StandardMaterial3D_svfwi")
 top_radius = 0.0
 bottom_radius = 0.061
 
+[sub_resource type="LabelSettings" id="LabelSettings_k0wnp"]
+font_size = 22
+
 [node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
 script = ExtResource("1_vqxyq")
 
@@ -70,6 +73,7 @@ metadata/_custom_type_script = "uid://ca584c6sfcj8q"
 [node name="PlayerShooter" type="Node3D" parent="." unique_id=1786420953 node_paths=PackedStringArray("health_component")]
 unique_name_in_owner = true
 script = ExtResource("5_sh00t")
+selected_paint = 4
 health_component = NodePath("../PlayerHealthComponent")
 bullet_scene = ExtResource("6_b4l4b")
 
@@ -77,5 +81,16 @@ bullet_scene = ExtResource("6_b4l4b")
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, -1.1204392)
 mesh = SubResource("CylinderMesh_vnsb3")
 
+[node name="Label" type="Label" parent="." unique_id=1804673278]
+offset_left = 5.0
+offset_top = 189.0
+offset_right = 254.0
+offset_bottom = 271.0
+text = "Selected:"
+label_settings = SubResource("LabelSettings_k0wnp")
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [connection signal="health_depleted" from="PlayerHealthComponent" to="." method="_on_player_health_depleted"]
+[connection signal="overload_changed" from="PlayerHealthComponent" to="PlayerShooter" method="_on_player_health_component_overload_changed"]
 [connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://c5pe7yb2dqof"]
+
+[ext_resource type="Script" uid="uid://cvqdoc6dwpr6o" path="res://Scripts/paint_bullet.gd" id="1_gcak0"]
+[ext_resource type="Script" uid="uid://bpa146emvh28k" path="res://Scripts/hitbox.gd" id="2_5mkq5"]
+[ext_resource type="Script" uid="uid://ch7utnwrj5tip" path="res://Scripts/damage_source.gd" id="3_ncb02"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4jkto"]
+albedo_color = Color(0.7587947, 0.017259687, 0.8085845, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_8mk1u"]
+material = SubResource("StandardMaterial3D_4jkto")
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_2a5o0"]
+
+[sub_resource type="Resource" id="Resource_4jkto"]
+script = ExtResource("3_ncb02")
+damage = 7.0
+damage_type = 2
+metadata/_custom_type_script = "uid://ch7utnwrj5tip"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_q6n7r"]
+radius = 0.13715865
+
+[node name="BalaRoxa" type="Area3D" unique_id=1527390418 node_paths=PackedStringArray("mesh", "hitbox")]
+script = ExtResource("1_gcak0")
+mesh = NodePath("MeshInstance3D")
+hitbox = NodePath("HurtBox")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=884213067]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
+mesh = SubResource("SphereMesh_8mk1u")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1361827705]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
+shape = SubResource("SphereShape3D_2a5o0")
+
+[node name="HurtBox" type="Area3D" parent="." unique_id=1094726358]
+collision_layer = 16
+collision_mask = 2
+monitorable = false
+script = ExtResource("2_5mkq5")
+damage_source = SubResource("Resource_4jkto")
+metadata/_custom_type_script = "uid://bpa146emvh28k"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=650184237]
+shape = SubResource("SphereShape3D_q6n7r")

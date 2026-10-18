@@ -1,13 +1,23 @@
 class_name PlayerShooter
 extends Node3D
 
+@export var selected_paint: DamageSource.DamageType
 @export var health_component: PlayerHealthComponent
 @export var bullet_scene: PackedScene
 @export var overload_required: float = 5.0
 @export var overload_cost: float = 1.0
 @export var fire_cooldown: float = 0.3
 
+@export var avaliable_paints: Array[DamageSource.DamageType] = []
+var selected_index: int
 var _shoot_cooldown: float = 0.0
+
+func _ready() -> void:
+	avaliable_paints.append(DamageSource.DamageType.NONE)
+	selected_paint = DamageSource.DamageType.NONE
+	selected_index = 0
+	$"../Label".text = "Selecionado: " + str(selected_paint)
+
 
 func _physics_process(delta: float) -> void:
 	_process_cooldowns(delta)
@@ -16,8 +26,8 @@ func _process_cooldowns(delta: float) -> void:
 	_shoot_cooldown -= delta
 
 func try_shoot() -> void:
-	var type: DamageSource.DamageType = health_component.get_most_overloaded_type()
-	##tipo de bala sendo determinado aqui (mudar)
+	var type: DamageSource.DamageType = selected_paint
+	
 	if _is_in_cool_down() or not _is_overloaded(type):
 		return
 
@@ -39,3 +49,33 @@ func _spawn_bullet(type: DamageSource.DamageType) -> void:
 	bullet.global_basis = global_basis
 	
 	bullet.paint(type)
+
+
+
+func _process(delta: float) -> void:
+	if(Input.is_action_just_pressed("scroll_up")):
+		select_paint_up()
+	elif(Input.is_action_just_pressed("scroll_down")):
+		select_paint_down()
+
+func select_paint_up() -> void:
+	if(!avaliable_paints.is_empty()):
+		selected_index = (selected_index + 1) % avaliable_paints.size()
+		selected_paint = avaliable_paints[selected_index]
+	$"../Label".text = "Selecionado: " + str(selected_paint)
+	$"../PlayerHealthBar".queue_redraw()
+func select_paint_down() -> void:
+	if(!avaliable_paints.is_empty()):
+		selected_index = (selected_index - 1 + avaliable_paints.size()) % avaliable_paints.size()
+		selected_paint = avaliable_paints[selected_index]
+	$"../Label".text = "Selecionado: " + str(selected_paint)
+	$"../PlayerHealthBar".queue_redraw()
+
+func reload_avaliable_paints() -> void:
+	avaliable_paints.clear()
+	for type in health_component.overloads:
+		if(health_component.get_overload(type) > overload_required):
+			avaliable_paints.append(type)
+
+func _on_player_health_component_overload_changed(type: DamageSource.DamageType, ammount: float) -> void:
+	reload_avaliable_paints()
