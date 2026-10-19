@@ -16,8 +16,6 @@ func _ready() -> void:
 	avaliable_paints.append(DamageSource.DamageType.NONE)
 	selected_paint = DamageSource.DamageType.NONE
 	selected_index = 0
-	$"../Label".text = "Selecionado: " + str(selected_paint)
-
 
 func _physics_process(delta: float) -> void:
 	_process_cooldowns(delta)
@@ -50,8 +48,6 @@ func _spawn_bullet(type: DamageSource.DamageType) -> void:
 	
 	bullet.paint(type)
 
-
-
 func _process(delta: float) -> void:
 	if(Input.is_action_just_pressed("scroll_up")):
 		select_paint_up()
@@ -62,20 +58,27 @@ func select_paint_up() -> void:
 	if(!avaliable_paints.is_empty()):
 		selected_index = (selected_index + 1) % avaliable_paints.size()
 		selected_paint = avaliable_paints[selected_index]
-	$"../Label".text = "Selecionado: " + str(selected_paint)
 	$"../PlayerHealthBar".queue_redraw()
+	$"../tintaSelecionada".text = "Selecionado: " + DamageSource.get_color_name(avaliable_paints[selected_index])
+
 func select_paint_down() -> void:
 	if(!avaliable_paints.is_empty()):
 		selected_index = (selected_index - 1 + avaliable_paints.size()) % avaliable_paints.size()
 		selected_paint = avaliable_paints[selected_index]
-	$"../Label".text = "Selecionado: " + str(selected_paint)
 	$"../PlayerHealthBar".queue_redraw()
+	$"../tintaSelecionada".text = "Selecionado: " + DamageSource.get_color_name(avaliable_paints[selected_index])
 
 func reload_avaliable_paints() -> void:
 	avaliable_paints.clear()
 	for type in health_component.overloads:
-		if(health_component.get_overload(type) > overload_required):
+		if health_component.get_overload(type) > overload_required:
 			avaliable_paints.append(type)
+
+	if (selected_paint == DamageSource.DamageType.NONE && !avaliable_paints.is_empty()):
+		selected_index = 0
+		selected_paint = avaliable_paints[selected_index]
+		$"../PlayerHealthBar".queue_redraw()
+		$"../tintaSelecionada".text = "Selecionado: " + DamageSource.get_color_name(avaliable_paints[selected_index])
 
 func _on_player_health_component_overload_changed(type: DamageSource.DamageType, ammount: float) -> void:
 	reload_avaliable_paints()

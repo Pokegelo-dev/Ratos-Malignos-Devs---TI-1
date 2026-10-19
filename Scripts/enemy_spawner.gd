@@ -7,8 +7,10 @@ class_name spawner
 
 func wait() -> SceneTreeTimer:
 	return get_tree().create_timer(time)
-	
-var should_spawn = true
+
+var should_spawn
+func _ready() -> void:
+	should_spawn = true
 
 func start_spawning() -> void:
 	while(get_parent().points <= 10 && should_spawn):

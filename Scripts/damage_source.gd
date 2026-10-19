@@ -20,3 +20,14 @@ static func get_damage_color(type: DamageType) -> Color:
 
 func get_color() -> Color:
 	return get_damage_color(damage_type)
+
+static func get_color_name(type: DamageSource.DamageType) -> String:
+	if(type == DamageType.PAINT_BLUE):
+		return "Azul"
+	elif(type == DamageType.PAINT_RED):
+		return "Vermelho"
+	elif(type == DamageType.PAINT_PURPLE):
+		return "Roxo"
+	elif(type == DamageType.EGIPCIAN_MAGIC):
+		return "Amarelo"
+	else: return "Nenhum"

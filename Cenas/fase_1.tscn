@@ -106,6 +106,28 @@ offset_bottom = 396.0
 text = "Shoot"
 script = ExtResource("2_k6662")
 
+[node name="PaintSelectUp" type="Button" parent="Control" unique_id=760910654]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.347
+anchor_bottom = 0.347
+offset_left = 71.0
+offset_top = -35.856003
+offset_right = 148.0
+offset_bottom = 36.143997
+text = "/\\"
+
+[node name="PaintSelectDown" type="Button" parent="Control" unique_id=71345924]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.505
+anchor_bottom = 0.505
+offset_left = 71.0
+offset_top = -49.23999
+offset_right = 148.0
+offset_bottom = 22.76001
+text = "\\/"
+
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.851715, -8.829172, -24.093864)
 
@@ -164,4 +186,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.910076, 0.31182837, -24.1
 time = 7.0
 enemy = ExtResource("6_wddeb")
 
+[connection signal="pressed" from="Control/PaintSelectUp" to="." method="_on_paint_select_up_pressed"]
+[connection signal="pressed" from="Control/PaintSelectUp" to="Control" method="_on_paint_select_up_pressed"]
+[connection signal="pressed" from="Control/PaintSelectDown" to="Control" method="_on_paint_select_down_pressed"]
 [connection signal="player_entered" from="World/doorNextLevel" to="." method="_on_door_next_level_player_entered"]

@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="5_41b7u"]
 [ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="6_csihj"]
 [ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="7_0v05o"]
+[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="8_mvsrr"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jpixk"]
 font_size = 30
@@ -106,6 +107,28 @@ offset_bottom = 396.0
 text = "Shoot"
 script = ExtResource("3_f7siq")
 
+[node name="PaintSelectUp" type="Button" parent="Control" unique_id=760910654]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.347
+anchor_bottom = 0.347
+offset_left = 71.0
+offset_top = -35.856003
+offset_right = 148.0
+offset_bottom = 36.143997
+text = "/\\"
+
+[node name="PaintSelectDown" type="Button" parent="Control" unique_id=71345924]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.505
+anchor_bottom = 0.505
+offset_left = 71.0
+offset_top = -49.23999
+offset_right = 148.0
+offset_bottom = 22.76001
+text = "\\/"
+
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.851715, -8.829172, -24.093864)
 
@@ -154,13 +177,22 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7729778, 1.114337, 3.3980112)
 
 [node name="World2" type="Node3D" parent="." unique_id=163888080]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2737198, 1.408278, -21.740252)
 
 [node name="enemy_spawner" parent="." unique_id=456815071 instance=ExtResource("7_0v05o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.072495, 0.07440281, -6.71344)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.613537, 0.18638611, -15.981808)
+time = 7.0
+
+[node name="enemy_spawner2" parent="." unique_id=1440125119 instance=ExtResource("7_0v05o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.857876, 0.31182837, -15.446148)
+time = 7.0
+enemy = ExtResource("8_mvsrr")
+
+[node name="enemy_spawner3" parent="." unique_id=1341598808 instance=ExtResource("7_0v05o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38537788, 0.31182837, -20.446148)
+time = 7.0
 enemy = ExtResource("6_csihj")
 
-[node name="enemy_spawner2" parent="." unique_id=811433255 instance=ExtResource("7_0v05o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.522583, 0.14880562, -8.045166)
-
+[connection signal="pressed" from="Control/PaintSelectUp" to="." method="_on_paint_select_up_pressed"]
+[connection signal="pressed" from="Control/PaintSelectUp" to="Control" method="_on_paint_select_up_pressed"]
+[connection signal="pressed" from="Control/PaintSelectDown" to="Control" method="_on_paint_select_down_pressed"]
 [connection signal="player_entered" from="World/doorNextLevel" to="." method="_on_door_next_level_player_entered"]

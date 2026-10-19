@@ -23,8 +23,7 @@ material = SubResource("StandardMaterial3D_svfwi")
 top_radius = 0.0
 bottom_radius = 0.061
 
-[sub_resource type="LabelSettings" id="LabelSettings_k0wnp"]
-font_size = 22
+[sub_resource type="LabelSettings" id="LabelSettings_v1k6j"]
 
 [node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
 script = ExtResource("1_vqxyq")
@@ -81,13 +80,13 @@ bullet_scene = ExtResource("6_b4l4b")
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, -1.1204392)
 mesh = SubResource("CylinderMesh_vnsb3")
 
-[node name="Label" type="Label" parent="." unique_id=1804673278]
-offset_left = 5.0
-offset_top = 189.0
-offset_right = 254.0
-offset_bottom = 271.0
-text = "Selected:"
-label_settings = SubResource("LabelSettings_k0wnp")
+[node name="tintaSelecionada" type="Label" parent="." unique_id=659706883]
+offset_left = 6.0
+offset_top = 84.0
+offset_right = 224.0
+offset_bottom = 135.0
+text = "Selecionado: Nenhum"
+label_settings = SubResource("LabelSettings_v1k6j")
 horizontal_alignment = 1
 vertical_alignment = 1
 
