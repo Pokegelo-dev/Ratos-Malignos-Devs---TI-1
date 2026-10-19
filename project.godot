@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Trabalho_TI_Arte"
-run/main_scene="uid://dg4xf2doqau86"
+run/main_scene="uid://byypbxm25f6sh"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

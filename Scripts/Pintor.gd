@@ -52,6 +52,6 @@ func _on_hurt_box_damage_received(source: DamageSource) -> void:
 	_player_health_component.overload(source)
 
 func _on_player_health_depleted() -> void:
-	##queue_free()
-	##get_tree().change_scene_to_file("res://Cenas/game_over.tscn")
+	queue_free()
+	get_tree().change_scene_to_file("res://Cenas/game_over.tscn")
 	pass

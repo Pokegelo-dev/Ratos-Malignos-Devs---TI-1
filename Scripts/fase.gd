@@ -6,7 +6,7 @@ func reload_points_label() -> void:
 	$UI/Points.text = "Pontos:" + str(points)
 
 func _ready() -> void:
-	points = 9
+	points = 10
 	reload_points_label()
 	$enemy_spawner.start_spawning()
 	$enemy_spawner2.start_spawning()
