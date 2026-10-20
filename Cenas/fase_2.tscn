@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bpm44u6fwild5"]
 
-[ext_resource type="Script" uid="uid://dtpkcalv6jkmm" path="res://Cenas/fase_2.gd" id="1_ev8p6"]
+[ext_resource type="Script" uid="uid://dtpkcalv6jkmm" path="res://Scripts/fase_2.gd" id="1_ev8p6"]
 [ext_resource type="Script" uid="uid://bd0gdo7e1v6hx" path="res://Scripts/label.gd" id="2_f7siq"]
 [ext_resource type="Script" uid="uid://dbhq212kubbxr" path="res://Scripts/touch_controls.gd" id="2_mvsrr"]
 [ext_resource type="Script" uid="uid://ujhik7rnus0w" path="res://Scripts/shoot_button.gd" id="3_f7siq"]
