@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="3_65ygv"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="4_e3ho8"]
 [ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="6_wddeb"]
+[ext_resource type="PackedScene" uid="uid://dcm4gu0h5hbwt" path="res://Cenas/bala_3.tscn" id="7_65ygv"]
 [ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="7_ahbfq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jpixk"]
@@ -64,7 +65,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ahbfq")
-player_input = NodePath("../Pintor/PlayerInput")
+player_input = NodePath("../Node3D/Pintor/PlayerInput")
 
 [node name="MovementJoystick" type="VirtualJoystick" parent="Control" unique_id=71386882]
 layout_mode = 1
@@ -98,34 +99,47 @@ action_up = &"aim_up"
 action_down = &"aim_down"
 
 [node name="ShootButton" type="Button" parent="Control" unique_id=159333117]
-layout_mode = 0
-offset_left = 1037.0
-offset_top = 340.0
-offset_right = 1111.0
-offset_bottom = 396.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -115.0
+offset_top = -308.0
+offset_right = -41.0
+offset_bottom = -252.0
 text = "Shoot"
 script = ExtResource("2_k6662")
 
 [node name="PaintSelectUp" type="Button" parent="Control" unique_id=760910654]
 layout_mode = 1
-anchors_preset = -1
-anchor_top = 0.347
-anchor_bottom = 0.347
-offset_left = 71.0
-offset_top = -35.856003
-offset_right = 148.0
-offset_bottom = 36.143997
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -115.0
+offset_top = -434.0
+offset_right = -38.0
+offset_bottom = -385.0
+grow_horizontal = 0
+grow_vertical = 0
 text = "/\\"
 
 [node name="PaintSelectDown" type="Button" parent="Control" unique_id=71345924]
 layout_mode = 1
-anchors_preset = -1
-anchor_top = 0.505
-anchor_bottom = 0.505
-offset_left = 71.0
-offset_top = -49.23999
-offset_right = 148.0
-offset_bottom = 22.76001
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -115.0
+offset_top = -373.0
+offset_right = -38.0
+offset_bottom = -322.0
+grow_horizontal = 0
+grow_vertical = 0
 text = "\\/"
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
@@ -137,56 +151,61 @@ transform = Transform3D(-0.5683753, -0.82276946, -9.783598e-09, 0.55495447, -0.3
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Node3D" unique_id=1541434249]
 environment = SubResource("Environment_4xowi")
 
-[node name="World" type="Node3D" parent="." unique_id=1858358646]
+[node name="Camera3D" type="Camera3D" parent="Node3D" unique_id=1518281763]
+transform = Transform3D(-0.18827151, -0.282494, -0.9406121, 0.1727004, 0.93329287, -0.3148633, 0.9668136, -0.22172388, -0.12692559, 17, 26.343, 32.69)
+fov = 50.0
 
-[node name="Chão" type="CSGBox3D" parent="World" unique_id=776219599]
+[node name="World" type="Node3D" parent="Node3D" unique_id=1858358646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.851715, 8.829172, 24.093864)
+
+[node name="Chão" type="CSGBox3D" parent="Node3D/World" unique_id=776219599]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, -0.22467041, 0.046936035)
 use_collision = true
 size = Vector3(64, 0.5506592, 64)
 material = SubResource("StandardMaterial3D_a202f")
 
-[node name="Parede_Norte" type="CSGBox3D" parent="World" unique_id=2047884879]
+[node name="Parede_Norte" type="CSGBox3D" parent="Node3D/World" unique_id=2047884879]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, -31.437511)
 use_collision = true
 size = Vector3(64, 5.4921265, 1.1362305)
 material = SubResource("StandardMaterial3D_noarx")
 
-[node name="Parede_Sul" type="CSGBox3D" parent="World" unique_id=829216773]
+[node name="Parede_Sul" type="CSGBox3D" parent="Node3D/World" unique_id=829216773]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, 31.562489)
 use_collision = true
 size = Vector3(64, 5.4921265, 1.1362305)
 material = SubResource("StandardMaterial3D_noarx")
 
-[node name="Parede_Oeste" type="CSGBox3D" parent="World" unique_id=12736683]
+[node name="Parede_Oeste" type="CSGBox3D" parent="Node3D/World" unique_id=12736683]
 transform = Transform3D(-0.001239224, 0, -0.9999992, 0, 1, 0, 0.9999992, 0, -0.001239224, -32.345093, 2.2460632, -0.43751144)
 use_collision = true
 size = Vector3(64, 5.4921265, 1.1362305)
 material = SubResource("StandardMaterial3D_noarx")
 
-[node name="Parede_Leste" type="CSGBox3D" parent="World" unique_id=742756437]
+[node name="Parede_Leste" type="CSGBox3D" parent="Node3D/World" unique_id=742756437]
 transform = Transform3D(-0.013281595, 0, -0.9999118, 0, 1, 0, 0.9999118, 0, -0.013281595, 31.654907, 2.2460632, 0.56248856)
 use_collision = true
 size = Vector3(64, 5.4921265, 1.1362305)
 material = SubResource("StandardMaterial3D_noarx")
 
-[node name="doorNextLevel" parent="World" unique_id=1402081829 instance=ExtResource("3_65ygv")]
+[node name="doorNextLevel" parent="Node3D/World" unique_id=1402081829 instance=ExtResource("3_65ygv")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.96661377, -30.731304)
 
-[node name="Pintor" parent="." unique_id=143868935 instance=ExtResource("4_e3ho8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7729778, 1.114337, 3.3980112)
+[node name="Pintor" parent="Node3D" unique_id=143868935 instance=ExtResource("4_e3ho8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 9.944, 27.492)
 
-[node name="World2" type="Node3D" parent="." unique_id=163888080]
+[node name="Bala3" parent="Node3D" unique_id=1211108907 instance=ExtResource("7_65ygv")]
+transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 17, 10.2379875, 22.37478)
 
-[node name="enemy_spawner" parent="." unique_id=456815071 instance=ExtResource("7_ahbfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.204298, 0.18638611, -24.79089)
-time = 7.0
-
-[node name="enemy_spawner2" parent="." unique_id=1440125119 instance=ExtResource("7_ahbfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.910076, 0.31182837, -24.144878)
+[node name="enemy_spawner2" parent="Node3D" unique_id=1440125119 instance=ExtResource("7_ahbfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94163895, 9.141001, -0.051013947)
 time = 7.0
 enemy = ExtResource("6_wddeb")
 
-[connection signal="pressed" from="Control/PaintSelectUp" to="." method="_on_paint_select_up_pressed"]
+[node name="enemy_spawner" parent="Node3D" unique_id=456815071 instance=ExtResource("7_ahbfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.056013, 9.015558, -0.6970253)
+time = 7.0
+
 [connection signal="pressed" from="Control/PaintSelectUp" to="Control" method="_on_paint_select_up_pressed"]
 [connection signal="pressed" from="Control/PaintSelectDown" to="Control" method="_on_paint_select_down_pressed"]
-[connection signal="player_entered" from="World/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
+[connection signal="player_entered" from="Node3D/World/doorNextLevel" to="." method="_on_door_next_level_player_entered"]

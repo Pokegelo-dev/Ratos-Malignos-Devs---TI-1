@@ -2,22 +2,18 @@ class_name Pintor
 extends CharacterBody3D
 
 @onready var _player_health_component: PlayerHealthComponent = %PlayerHealthComponent
-@onready var _camera: Camera3D = %Camera3D
 @onready var _player_input: PlayerInput = %PlayerInput
 @onready var _player_shooter: PlayerShooter = %PlayerShooter
 const SPEED: float = 5.0
 
-var _camera_offset: Vector3
-
 func _ready() -> void:
-	_camera_offset = _camera.global_position - global_position
+	pass
 
 func _physics_process(delta: float) -> void:
 	_process_gravity(delta)
 	_process_aim()
 	_process_movement(delta)
 	_process_shoot()
-	_camera.global_position = global_position + _camera_offset
 
 func _process_gravity(_delta: float) -> void:
 	if not is_on_floor():

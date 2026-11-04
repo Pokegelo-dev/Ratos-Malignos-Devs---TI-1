@@ -3,15 +3,10 @@
 [ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="1_s8stg"]
 [ext_resource type="PackedScene" uid="uid://drvyihqwcvekh" path="res://Cenas/bala_bruta.tscn" id="2_s8stg"]
 [ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="3_ogw17"]
+[ext_resource type="PackedScene" uid="uid://cwlutqv4400o4" path="res://MuriloRezende_925980.glb" id="3_po23s"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="4_hurtog"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_erxmv"]
-albedo_color = Color(1, 0, 0, 1)
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_ke00c"]
-material = SubResource("StandardMaterial3D_erxmv")
 
 [node name="BrutalEnemy" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
 script = ExtResource("1_s8stg")
@@ -25,11 +20,11 @@ shape = SubResource("CapsuleShape3D_d8llj")
 
 [node name="LookPivot" type="Node3D" parent="." unique_id=1736000083]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="LookPivot" unique_id=305638797]
-mesh = SubResource("CapsuleMesh_ke00c")
-
 [node name="Muzzle" type="Marker3D" parent="LookPivot" unique_id=693359797]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12406492, 0.7373984)
+
+[node name="MuriloRezende_925980" parent="LookPivot" unique_id=534622652 instance=ExtResource("3_po23s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0050325394, -4.7683716e-07, 0.00069475174)
 
 [node name="HealthComponent" type="Node" parent="." unique_id=417689457]
 script = ExtResource("3_ogw17")

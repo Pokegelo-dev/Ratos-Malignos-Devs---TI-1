@@ -5,7 +5,8 @@
 
 [sub_resource type="LabelSettings" id="LabelSettings_x060g"]
 font_size = 25
-font_color = Color(0, 0, 0, 1)
+outline_size = 7
+outline_color = Color(0, 0, 0, 1)
 
 [node name="Tutori_Image" type="Control" unique_id=224429039]
 layout_mode = 3
@@ -27,11 +28,13 @@ texture = ExtResource("2_kx3yt")
 expand_mode = 1
 
 [node name="Label" type="Label" parent="." unique_id=1375801124]
-layout_mode = 0
-offset_left = 5.0
-offset_top = 568.0
-offset_right = 504.0
-offset_bottom = 649.0
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -81.0
+offset_right = 499.0
+grow_vertical = 0
 text = "Clique em qualquer lugar para continuar!"
 label_settings = SubResource("LabelSettings_x060g")
 horizontal_alignment = 1
