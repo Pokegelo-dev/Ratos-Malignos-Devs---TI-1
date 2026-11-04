@@ -1,45 +1,368 @@
-[gd_scene format=3 uid="uid://byypbxm25f6sh"]
+[gd_scene format=3 uid="uid://hag8lxtnne42"]
 
-[ext_resource type="Script" uid="uid://c7jjmiflg37f5" path="res://Scripts/menu.gd" id="1_pveh2"]
+[ext_resource type="Script" uid="uid://uk3gl3ltn25g" path="res://Scripts/menu.gd" id="1_pveh2"]
+[ext_resource type="Script" uid="uid://dscdwarytsxqf" path="res://Scripts/menu_rotation.gd" id="1_qif5a"]
+[ext_resource type="Script" uid="uid://c7hwouqooushh" path="res://Scripts/camera_menu.gd" id="2_c1dlh"]
+[ext_resource type="PackedScene" uid="uid://csvt7n2rp0866" path="res://Cenas/menu_ui.tscn" id="3_hkrx7"]
 
-[node name="Control" type="Control" unique_id=1988918400]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_noarx"]
+sky_material = SubResource("ProceduralSkyMaterial_a202f")
+
+[sub_resource type="Environment" id="Environment_a0tk4"]
+background_mode = 2
+sky = SubResource("Sky_noarx")
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ayasy"]
+height = 22.789612
+
+[sub_resource type="Animation" id="Animation_noarx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_a0tk4"]
+resource_name = "anime1"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 2.0943952, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 9.511719, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_r3fl7"]
+resource_name = "anime2"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 2.0943952, 0), Vector3(0, 4.1887903, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 9.511719, 0), Vector3(0, 5.682373, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_jka67"]
+resource_name = "anime3"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 4.1887903, 0), Vector3(0, 6.2831855, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 5.682373, 0), Vector3(0, 1.8529663, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_i5arm"]
+resource_name = "anime4"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, -2.0943952, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 1.8529663, 0), Vector3(0, 5.6824036, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_wc5p8"]
+resource_name = "anime5"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, -2.0943952, 0), Vector3(0, -4.1887903, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 5.6824036, 0), Vector3(0, 8.647064, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_jsk3o"]
+resource_name = "anime6"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, -4.1887903, 0), Vector3(0, -6.2831855, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 8.647064, 0), Vector3(0, 1.3587952, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_i5arm"]
+_data = {
+&"RESET": SubResource("Animation_noarx"),
+&"anime1": SubResource("Animation_a0tk4"),
+&"anime2": SubResource("Animation_r3fl7"),
+&"anime3": SubResource("Animation_jka67"),
+&"anime4": SubResource("Animation_i5arm"),
+&"anime5": SubResource("Animation_wc5p8"),
+&"anime6": SubResource("Animation_jsk3o")
+}
+
+[sub_resource type="BoxMesh" id="BoxMesh_ayasy"]
+size = Vector3(6.171875, 1.4628906, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_knh8x"]
+size = Vector3(6.1472607, 1.4378662, 1.1651611)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_0xyuf"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_knh8x"]
+viewport_path = NodePath("Sprite3D2/SubViewport")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_kyaff"]
+viewport_path = NodePath("Sprite3D3/SubViewport")
+
+[node name="Menu" type="Node3D" unique_id=268829818]
+script = ExtResource("1_qif5a")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1055001284]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=323567086]
+environment = SubResource("Environment_a0tk4")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=402532910]
+transform = Transform3D(0.99999976, 0, 0, 0, 1, 0, 0, 0, 0.99999976, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_ayasy")
+
+[node name="Camera3D" type="Camera3D" parent="MeshInstance3D3" unique_id=2021161098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.5, 20.051)
+script = ExtResource("2_c1dlh")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="MeshInstance3D3" unique_id=800933453]
+libraries/ = SubResource("AnimationLibrary_i5arm")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=921849564]
+
+[node name="Control" parent="CanvasLayer" unique_id=45175881 instance=ExtResource("3_hkrx7")]
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1285876571]
 script = ExtResource("1_pveh2")
 
-[node name="PanelContainer" type="PanelContainer" parent="." unique_id=347427377]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.33900002
-anchor_top = 0.113000005
-anchor_right = 0.661
-anchor_bottom = 0.887
-offset_left = -0.52801514
-offset_top = 0.27599335
-offset_right = 0.5279541
-offset_bottom = -0.27600098
-grow_horizontal = 2
-grow_vertical = 2
+[node name="start" type="StaticBody3D" parent="." unique_id=362878436]
 
-[node name="Button" type="Button" parent="." unique_id=729930191]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.39800003
-anchor_top = 0.44300002
-anchor_right = 0.60800004
-anchor_bottom = 0.55700004
-offset_left = 0.5039673
-offset_top = -0.06402588
-offset_right = -0.41601563
-offset_bottom = 0.063964844
+[node name="MeshInstance3D" type="MeshInstance3D" parent="start" unique_id=1430671241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.013, 4.5, 8.309)
+mesh = SubResource("BoxMesh_ayasy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="start" unique_id=1468579713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.013, 4.5, 8.309)
+shape = SubResource("BoxShape3D_knh8x")
+
+[node name="credits" type="StaticBody3D" parent="." unique_id=2133391003]
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="credits" unique_id=1873676513]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, 7.189, 12.5, -4.166)
+mesh = SubResource("BoxMesh_ayasy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="credits" unique_id=1323712651]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, 7.189, 12.5, -4.166)
+shape = SubResource("BoxShape3D_knh8x")
+
+[node name="exit" type="StaticBody3D" parent="." unique_id=349250573]
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="exit" unique_id=755809579]
+transform = Transform3D(-0.4999999, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, -0.4999999, -7.202, 9, -4.143)
+mesh = SubResource("BoxMesh_ayasy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="exit" unique_id=1311454469]
+transform = Transform3D(-0.49999985, 0, -0.8660255, 0, 1, 0, 0.8660255, 0, -0.49999985, -7.202, 9, -4.143)
+shape = SubResource("BoxShape3D_knh8x")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=2087315258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.4824533, 8.857795)
+texture = SubResource("ViewportTexture_0xyuf")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=1987139122]
+size = Vector2i(614, 142)
+
+[node name="Label" type="Label" parent="Sprite3D/SubViewport" unique_id=1871844375]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 34
+theme_override_font_sizes/font_size = 150
 text = "Start"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[node name="Sprite3D2" type="Sprite3D" parent="." unique_id=696524419]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, 7.706485, 12.5, -4.42401)
+texture = SubResource("ViewportTexture_knh8x")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D2" unique_id=2108856871]
+size = Vector2i(614, 142)
+
+[node name="Label" type="Label" parent="Sprite3D2/SubViewport" unique_id=246651523]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 150
+text = "Credits"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sprite3D3" type="Sprite3D" parent="." unique_id=1553047229]
+transform = Transform3D(-0.50000006, 0, -0.8660254, 0, 1, 0, 0.8660254, 0, -0.50000006, -7.7057524, 8.999999, -4.459208)
+texture = SubResource("ViewportTexture_kyaff")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D3" unique_id=397191572]
+size = Vector2i(614, 142)
+
+[node name="Label" type="Label" parent="Sprite3D3/SubViewport" unique_id=1029299988]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 150
+text = "Exit"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[editable path="CanvasLayer/Control"]

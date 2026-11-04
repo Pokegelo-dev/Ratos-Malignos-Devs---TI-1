@@ -1,5 +1,24 @@
-extends Control
+extends Node3D
 
-func _on_button_pressed() -> void:
-	const TUTORIAL_SCENE: String = "uid://dfxrvi47p5780"
-	get_tree().change_scene_to_file(TUTORIAL_SCENE)
+
+func _process(delta: float) -> void:
+	if Input.is_action_just_pressed("shoot"):
+		var cam: Camera3D = get_viewport().get_camera_3d()
+		var mouse_pos: Vector2 = get_viewport().get_mouse_position()
+
+		var ray_origin: Vector3 = cam.project_ray_origin(mouse_pos)
+		var ray_end: Vector3 = ray_origin + cam.project_ray_normal(mouse_pos) * 15
+
+		var query = PhysicsRayQueryParameters3D.create(ray_origin, ray_end)
+		var space_state = get_world_3d().direct_space_state
+		var result = space_state.intersect_ray(query)
+
+		if result:
+			const TUTORIAL_SCENE: String = "uid://dfxrvi47p5780"
+			var collider = result.collider
+			if collider == $"../start":
+				get_tree().change_scene_to_file(TUTORIAL_SCENE)
+			elif collider == $"../credits":
+				pass
+			elif collider == $"../exit":
+				get_tree().quit()
