@@ -6,10 +6,12 @@ func reload_points_label() -> void:
 	$UI/Points.text = "Pontos:" + str(points)
 
 func _ready() -> void:
+	print($Node3D/Pintor.global_position)
+	print($Node3D/Camera3D.global_position)
 	points = 0
 	reload_points_label()
-	$enemy_spawner.start_spawning()
-	$enemy_spawner2.start_spawning()
+	$Node3D/enemy_spawner.start_spawning()
+	$Node3D/enemy_spawner2.start_spawning()
 
 func add_point() -> void:
 	points +=1

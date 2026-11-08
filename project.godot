@@ -27,6 +27,7 @@ project/assembly_name="Trabalho_TI_Arte"
 [global_group]
 
 player=""
+bullet=""
 
 [input]
 

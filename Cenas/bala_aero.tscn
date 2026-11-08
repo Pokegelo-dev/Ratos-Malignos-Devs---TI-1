@@ -14,7 +14,7 @@ material = SubResource("StandardMaterial3D_q1gl2")
 
 [sub_resource type="Resource" id="Resource_q6n7r"]
 script = ExtResource("3_4q5hi")
-damage = 1.0
+damage = 2.0
 damage_type = 0
 metadata/_custom_type_script = "uid://ch7utnwrj5tip"
 
@@ -28,7 +28,7 @@ script = ExtResource("1_a1ocj")
 transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
 mesh = SubResource("SphereMesh_q1gl2")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1700520914]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1700520914 groups=["bullet"]]
 transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
 shape = SubResource("SphereShape3D_2a5o0")
 

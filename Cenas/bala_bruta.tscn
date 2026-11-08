@@ -22,7 +22,7 @@ metadata/_custom_type_script = "uid://ch7utnwrj5tip"
 [sub_resource type="BoxShape3D" id="BoxShape3D_q6n7r"]
 size = Vector3(1.8779297, 0.19555664, 0.26586914)
 
-[node name="BalaA" type="Area3D" unique_id=1211108907]
+[node name="BalaBruta" type="Area3D" unique_id=1211108907 groups=["bullet"]]
 script = ExtResource("1_10mpv")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=743654641]

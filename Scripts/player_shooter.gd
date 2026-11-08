@@ -41,7 +41,7 @@ func _is_overloaded(type: DamageSource.DamageType) -> bool:
 
 func _spawn_bullet(type: DamageSource.DamageType) -> void:
 	var bullet: PaintBullet = Factory.create_paint_bullet(bullet_scene)
-	
+	bullet.hitbox.bullet_owner = get_parent()
 	get_tree().current_scene.add_child(bullet)
 	bullet.global_position = global_position
 	bullet.global_basis = global_basis

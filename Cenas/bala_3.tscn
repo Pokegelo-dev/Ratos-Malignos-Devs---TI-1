@@ -22,7 +22,7 @@ metadata/_custom_type_script = "uid://ch7utnwrj5tip"
 [sub_resource type="SphereShape3D" id="SphereShape3D_5xgpq"]
 radius = 0.22525515
 
-[node name="Bala3" type="Area3D" unique_id=1211108907]
+[node name="Bala3" type="Area3D" unique_id=1211108907 groups=["bullet"]]
 script = ExtResource("1_pjsoy")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=743654641]
