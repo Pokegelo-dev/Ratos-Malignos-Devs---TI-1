@@ -8,7 +8,6 @@ func reload_points_label() -> void:
 func _ready() -> void:
 	print($Node3D/Pintor.global_position)
 	print($Node3D/Camera3D.global_position)
-	points = 0
 	reload_points_label()
 	$Node3D/enemy_spawner.start_spawning()
 	$Node3D/enemy_spawner2.start_spawning()
@@ -20,7 +19,7 @@ func add_point() -> void:
 		unlock_next_level_door()
 
 func unlock_next_level_door() -> void:
-	$World/doorNextLevel.unlock()
+	$Node3D/World/doorNextLevel.unlock()
 	$UI/Label.visible = true
 
 func next_level() -> void:

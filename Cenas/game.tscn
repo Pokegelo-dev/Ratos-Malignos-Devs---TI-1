@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://dg4xf2doqau86"]
 
-[ext_resource type="Script" uid="uid://dbhq212kubbxr" path="res://Scripts/touch_controls.gd" id="1_ahbfq"]
-[ext_resource type="Script" uid="uid://dauo7pvgdeqqh" path="res://Scripts/fase.gd" id="1_k6662"]
-[ext_resource type="Script" uid="uid://bd0gdo7e1v6hx" path="res://Scripts/label.gd" id="2_65ygv"]
-[ext_resource type="Script" uid="uid://ujhik7rnus0w" path="res://Scripts/shoot_button.gd" id="2_k6662"]
-[ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="3_65ygv"]
-[ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="4_e3ho8"]
-[ext_resource type="Script" uid="uid://2c00lrpptgh" path="res://Cenas/camera_3d.gd" id="5_e3ho8"]
-[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="6_wddeb"]
-[ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="7_ahbfq"]
+[ext_resource type="Script" uid="uid://dauo7pvgdeqqh" path="res://Scripts/fase.gd" id="1_1br2i"]
+[ext_resource type="Script" uid="uid://bd0gdo7e1v6hx" path="res://Scripts/label.gd" id="2_8pqqy"]
+[ext_resource type="Script" uid="uid://dbhq212kubbxr" path="res://Scripts/touch_controls.gd" id="3_38nei"]
+[ext_resource type="Script" uid="uid://ujhik7rnus0w" path="res://Scripts/shoot_button.gd" id="4_ynfdp"]
+[ext_resource type="PackedScene" uid="uid://b32pmhyhe8rdl" path="res://Cenas/camera.tscn" id="5_ps8qp"]
+[ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="6_ygj5j"]
+[ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="7_egmxt"]
+[ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="8_ofqp6"]
+[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="9_uwbrq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jpixk"]
 font_size = 30
@@ -21,8 +21,9 @@ albedo_color = Color(1, 1, 0.57254905, 1)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noarx"]
 albedo_color = Color(1, 0.59607846, 0.5019608, 1)
 
-[node name="Fase1" type="Node" unique_id=49560712]
-script = ExtResource("1_k6662")
+[node name="Game" type="Node" unique_id=49560712]
+script = ExtResource("1_1br2i")
+points = 9
 
 [node name="UI" type="Control" parent="." unique_id=1113448165]
 layout_mode = 3
@@ -55,7 +56,7 @@ text = "Vá Para a Porta!"
 label_settings = SubResource("LabelSettings_jpixk")
 horizontal_alignment = 1
 vertical_alignment = 1
-script = ExtResource("2_65ygv")
+script = ExtResource("2_8pqqy")
 
 [node name="Control" type="Control" parent="." unique_id=1186842667 node_paths=PackedStringArray("player_input")]
 layout_mode = 3
@@ -64,7 +65,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_ahbfq")
+script = ExtResource("3_38nei")
 player_input = NodePath("../Node3D/Pintor/PlayerInput")
 
 [node name="MovementJoystick" type="VirtualJoystick" parent="Control" unique_id=71386882]
@@ -110,7 +111,7 @@ offset_top = -308.0
 offset_right = -41.0
 offset_bottom = -252.0
 text = "Shoot"
-script = ExtResource("2_k6662")
+script = ExtResource("4_ynfdp")
 
 [node name="PaintSelectUp" type="Button" parent="Control" unique_id=760910654]
 layout_mode = 1
@@ -144,12 +145,8 @@ text = "\\/"
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 
-[node name="Camera3D" type="Camera3D" parent="Node3D" unique_id=1518281763]
+[node name="Camera3D" parent="Node3D" unique_id=1577347782 instance=ExtResource("5_ps8qp")]
 transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 17, 4)
-top_level = true
-fov = 50.0
-script = ExtResource("5_e3ho8")
-offset = Vector3(0, 17, 4)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Node3D" unique_id=370477081]
 transform = Transform3D(-0.5683753, -0.82276946, -9.783598e-09, 0.55495447, -0.3833667, 0.7382788, -0.6074332, 0.41961938, 0.67449576, 0, 30, 0)
@@ -189,17 +186,17 @@ use_collision = true
 size = Vector3(64, 5.4921265, 1.1362305)
 material = SubResource("StandardMaterial3D_noarx")
 
-[node name="doorNextLevel" parent="Node3D/World" unique_id=1402081829 instance=ExtResource("3_65ygv")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.96661377, -30.731304)
+[node name="doorNextLevel" parent="Node3D/World" unique_id=1402081829 instance=ExtResource("6_ygj5j")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.03338623, -30.731304)
 
-[node name="Pintor" parent="Node3D" unique_id=143868935 instance=ExtResource("4_e3ho8")]
+[node name="Pintor" parent="Node3D" unique_id=143868935 instance=ExtResource("7_egmxt")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
-[node name="enemy_spawner2" parent="Node3D" unique_id=1440125119 instance=ExtResource("7_ahbfq")]
+[node name="enemy_spawner2" parent="Node3D" unique_id=1440125119 instance=ExtResource("8_ofqp6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -15)
-enemy = ExtResource("6_wddeb")
+enemy = ExtResource("9_uwbrq")
 
-[node name="enemy_spawner" parent="Node3D" unique_id=456815071 instance=ExtResource("7_ahbfq")]
+[node name="enemy_spawner" parent="Node3D" unique_id=456815071 instance=ExtResource("8_ofqp6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -15)
 
 [connection signal="pressed" from="Control/PaintSelectUp" to="Control" method="_on_paint_select_up_pressed"]
