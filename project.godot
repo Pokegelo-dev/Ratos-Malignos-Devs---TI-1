@@ -28,6 +28,7 @@ project/assembly_name="Trabalho_TI_Arte"
 
 player=""
 bullet=""
+spawner=""
 
 [input]
 

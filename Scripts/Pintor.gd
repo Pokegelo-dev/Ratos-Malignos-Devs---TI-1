@@ -1,6 +1,8 @@
 class_name Pintor
 extends CharacterBody3D
 
+@export var GameOverScene: String
+
 @onready var _player_health_component: PlayerHealthComponent = %PlayerHealthComponent
 @onready var _player_input: PlayerInput = %PlayerInput
 @onready var _player_shooter: PlayerShooter = %PlayerShooter
@@ -44,8 +46,7 @@ func look_towards(direction: Vector2) -> void:
 	rotation.y = atan2(-direction.x, -direction.y)
 
 func _on_hurt_box_damage_received(source: DamageSource) -> void:
-	print("Damage received: %f" % source.damage)
 	_player_health_component.overload(source)
 
 func _on_player_health_depleted() -> void:
-	get_tree().change_scene_to_file("res://Cenas/game_over.tscn")
+	get_tree().change_scene_to_file(GameOverScene)
