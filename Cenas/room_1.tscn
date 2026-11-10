@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="1_uy4n3"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a202f"]
-albedo_color = Color(1, 1, 0.57254905, 1)
+albedo_color = Color(0.34825733, 0.40920192, 0.3918533, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noarx"]
 albedo_color = Color(1, 0.59607846, 0.5019608, 1)

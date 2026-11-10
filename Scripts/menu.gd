@@ -1,6 +1,5 @@
 extends Node3D
 
-
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("shoot"):
 		var cam: Camera3D = get_viewport().get_camera_3d()

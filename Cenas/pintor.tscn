@@ -24,6 +24,8 @@ top_radius = 0.0
 bottom_radius = 0.061
 
 [sub_resource type="LabelSettings" id="LabelSettings_v1k6j"]
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
 
 [node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
 collision_layer = 3
