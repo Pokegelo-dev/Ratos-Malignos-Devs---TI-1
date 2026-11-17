@@ -12,10 +12,3 @@ func _on_input_method_changed() -> void:
 
 func _update_visibility(method: PlayerInput.InputMethod) -> void:
 	visible = method == PlayerInput.InputMethod.TOUCH
-
-
-func _on_paint_select_up_pressed() -> void:
-	$"../Pintor".PlayerShooter.select_paint_up()
-
-func _on_paint_select_down_pressed() -> void:
-	$"../Pintor".PlayerShooter.select_paint_down()

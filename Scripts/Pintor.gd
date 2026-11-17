@@ -45,8 +45,10 @@ func look_towards(direction: Vector2) -> void:
 		return
 	rotation.y = atan2(-direction.x, -direction.y)
 
+##tomou dano
 func _on_hurt_box_damage_received(source: DamageSource) -> void:
 	_player_health_component.overload(source)
 
+##morreu
 func _on_player_health_depleted() -> void:
 	get_tree().change_scene_to_file(GameOverScene)
