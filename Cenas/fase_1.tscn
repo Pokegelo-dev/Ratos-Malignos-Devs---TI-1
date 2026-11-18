@@ -43,10 +43,10 @@ environment = SubResource("Environment_4xowi")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="enemy_spawner" parent="Node3D" unique_id=456815071 groups=["spawner"] instance=ExtResource("6_gegaf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -42.018703)
 
 [node name="enemy_spawner2" parent="Node3D" unique_id=1440125119 groups=["spawner"] instance=ExtResource("6_gegaf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -15)
+transform = Transform3D(0.99681497, 0.0014540594, -0.07973573, -0.001456089, 0.9999989, 3.2691518e-05, 0.079735704, 8.351531e-05, 0.99681604, -15, 0, -44)
 enemy = ExtResource("7_i08y3")
 
 [node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("8_hhpk5")]

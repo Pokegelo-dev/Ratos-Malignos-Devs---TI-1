@@ -3,15 +3,11 @@
 [ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="1_s8stg"]
 [ext_resource type="PackedScene" uid="uid://drvyihqwcvekh" path="res://Cenas/bala_bruta.tscn" id="2_s8stg"]
 [ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="3_ogw17"]
+[ext_resource type="ArrayMesh" uid="uid://be8c8b4y6uqyi" path="res://Assets/InimigoVermelho.res" id="3_po23s"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="4_hurtog"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jpixk"]
-albedo_color = Color(1, 0, 0, 1)
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_x060g"]
-material = SubResource("StandardMaterial3D_jpixk")
+height = 1.1030884
 
 [node name="BrutalEnemy" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
 script = ExtResource("1_s8stg")
@@ -21,21 +17,25 @@ look_pivot = NodePath("LookPivot")
 projectile_scene = ExtResource("2_s8stg")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=212609236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0072637796, 0.5112728, 0)
 shape = SubResource("CapsuleShape3D_d8llj")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=592212593]
-mesh = SubResource("CapsuleMesh_x060g")
+transform = Transform3D(1.0869918, 0, 0, 0, 1.1780133, 0, 0, 0, 1, 0, 0.0546664, 0)
+mesh = ExtResource("3_po23s")
 
 [node name="LookPivot" type="Node3D" parent="." unique_id=1736000083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="Muzzle" type="Marker3D" parent="LookPivot" unique_id=693359797]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12406492, 0.7373984)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12406492, 0.4762988)
 
 [node name="HealthComponent" type="Node" parent="." unique_id=417689457]
 script = ExtResource("3_ogw17")
 metadata/_custom_type_script = "uid://b8pgtrpw4w81s"
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=1468203571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 collision_layer = 2
 collision_mask = 0
 monitoring = false
@@ -43,6 +43,7 @@ script = ExtResource("4_hurtog")
 metadata/_custom_type_script = "uid://bkaax71n3lxy1"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=903715264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4312439, 0)
 shape = SubResource("CapsuleShape3D_d8llj")
 
 [connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]
