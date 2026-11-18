@@ -10,7 +10,6 @@ const SPEED: float = 5.0
 
 func _ready() -> void:
 	pass
-
 func _physics_process(delta: float) -> void:
 	_process_gravity(delta)
 	_process_aim()
@@ -48,6 +47,7 @@ func look_towards(direction: Vector2) -> void:
 ##tomou dano
 func _on_hurt_box_damage_received(source: DamageSource) -> void:
 	_player_health_component.overload(source)
+	$MeshInstance3D.damage_animation()
 
 ##morreu
 func _on_player_health_depleted() -> void:

@@ -101,7 +101,7 @@ func _set_input_method(value: InputMethod) -> void:
 	if value == input_method:
 		return
 
-	input_method = InputMethod.TOUCH
+	input_method = value
 	input_method_changed.emit()
 
 

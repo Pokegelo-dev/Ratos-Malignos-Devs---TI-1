@@ -111,9 +111,12 @@ func _position_bullet(bullet: Bullet) -> void:
 func _on_hurt_box_damage_received(_source: DamageSource) -> void:
 	var projectile = projectile_scene.instantiate()
 	var projectile_hurtbox = projectile.get_node("HurtBox")
-	
 	if(projectile_hurtbox.damage_source.get_color() != _source.get_color()):
-		get_parent().add_point()
-		queue_free()
-	
+		die()
 	projectile.queue_free()
+
+func die() -> void:
+	get_parent().add_point()
+	var tween = get_tree().create_tween()
+	tween.tween_property(self,"scale",Vector3(0,0,0),0.3)
+	tween.tween_callback(self.queue_free)
