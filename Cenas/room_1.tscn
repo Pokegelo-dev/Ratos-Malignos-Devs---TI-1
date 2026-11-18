@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://c1b28j05amf6a"]
+
+[ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="1_uy4n3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a202f"]
+albedo_color = Color(0.34825733, 0.40920192, 0.3918533, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noarx"]
+albedo_color = Color(1, 0.59607846, 0.5019608, 1)
+
+[node name="room_1" type="Node3D" unique_id=263881644]
+
+[node name="Chão" type="CSGBox3D" parent="." unique_id=1228230026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, -0.22467041, 0.046936035)
+use_collision = true
+size = Vector3(64, 0.5506592, 64)
+material = SubResource("StandardMaterial3D_a202f")
+
+[node name="Parede_Norte" type="CSGBox3D" parent="." unique_id=1516925408]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, -31.437511)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Sul" type="CSGBox3D" parent="." unique_id=891566432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, 31.562489)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Oeste" type="CSGBox3D" parent="." unique_id=1756308266]
+transform = Transform3D(-0.001239224, 0, -0.9999992, 0, 1, 0, 0.9999992, 0, -0.001239224, -32.345093, 2.2460632, -0.43751144)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="Parede_Leste" type="CSGBox3D" parent="." unique_id=27650585]
+transform = Transform3D(-0.013281595, 0, -0.9999118, 0, 1, 0, 0.9999118, 0, -0.013281595, 31.654907, 2.2460632, 0.56248856)
+use_collision = true
+size = Vector3(64, 5.4921265, 1.1362305)
+material = SubResource("StandardMaterial3D_noarx")
+
+[node name="doorNextLevel" parent="." unique_id=1402081829 instance=ExtResource("1_uy4n3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.03338623, -30.731304)

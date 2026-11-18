@@ -30,19 +30,35 @@ label_settings = SubResource("LabelSettings_x060g")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button" type="Button" parent="." unique_id=1395827055]
+[node name="VoltarTitulo" type="Button" parent="." unique_id=1395827055]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.39200002
-anchor_top = 0.5
+anchor_top = 0.711
 anchor_right = 0.62100005
-anchor_bottom = 0.647
+anchor_bottom = 0.86
 offset_left = 0.4159851
-offset_top = -1.0
+offset_top = 0.27197266
 offset_right = -0.39208984
-offset_bottom = -0.25601196
+offset_bottom = -0.2800293
 grow_horizontal = 2
 grow_vertical = 2
 text = "Voltar ao menu"
 
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[node name="JogarNovamente" type="Button" parent="." unique_id=1891270230]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.39200002
+anchor_top = 0.50200003
+anchor_right = 0.62100005
+anchor_bottom = 0.65000004
+offset_left = 0.4159851
+offset_top = -0.2960205
+offset_right = -0.39208984
+offset_bottom = -0.2000122
+grow_horizontal = 2
+grow_vertical = 2
+text = "Jogar Novamente"
+
+[connection signal="pressed" from="VoltarTitulo" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="JogarNovamente" to="." method="_on_jogar_novamente_pressed"]

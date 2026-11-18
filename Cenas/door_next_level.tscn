@@ -16,11 +16,11 @@ size = Vector3(0.3874817, 4.1518555, 2.739931)
 script = ExtResource("1_6nvkg")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=342035140]
-transform = Transform3D(0.29914522, 0, 0, 0, 1.4006408, 0, 0, 0, 2.624678, 0, 0.96258545, -0.015136719)
+transform = Transform3D(0.29914522, 0, 0, 0, 1.4006408, 0, 0, 0, 2.624678, 0, 2, -1.2)
 mesh = SubResource("BoxMesh_x060g")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1854876948]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0058135986, 0.9616699, -0.008435249)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006, 2, -1.2)
 shape = SubResource("BoxShape3D_x060g")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

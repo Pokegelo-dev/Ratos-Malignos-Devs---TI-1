@@ -1,15 +1,17 @@
 extends Node
 
 @export var points: int
+@export var NEXT_LEVEL: String
+var spawners = []
+
+func _ready() -> void:
+	spawners = get_tree().get_nodes_in_group("spawner")
+	reload_points_label()
+	for spawner in spawners:
+		spawner.start_spawning()
 
 func reload_points_label() -> void:
 	$UI/Points.text = "Pontos:" + str(points)
-
-func _ready() -> void:
-	points = 0
-	reload_points_label()
-	$enemy_spawner.start_spawning()
-	$enemy_spawner2.start_spawning()
 
 func add_point() -> void:
 	points +=1
@@ -18,12 +20,11 @@ func add_point() -> void:
 		unlock_next_level_door()
 
 func unlock_next_level_door() -> void:
-	$World/doorNextLevel.unlock()
+	$Node3D/room_1/doorNextLevel.unlock()
 	$UI/Label.visible = true
 
 func next_level() -> void:
-	get_tree().change_scene_to_file("res://Cenas/fase_2.tscn")
-	points = 0
+	get_tree().change_scene_to_file(NEXT_LEVEL)
 
 func _on_door_next_level_player_entered() -> void:
 	next_level()

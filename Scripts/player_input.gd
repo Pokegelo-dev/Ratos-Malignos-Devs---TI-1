@@ -10,7 +10,6 @@ var _aim_vector: Vector2 = Vector2.ZERO
 var _cached_aim_rotation: float = 0.0
 var input_method: InputMethod = _get_default_input_method(): set = _set_input_method
 
-
 func _process(_delta: float) -> void:
 	_process_aim()
 
@@ -98,13 +97,16 @@ func _is_controller_event(event: InputEvent) -> bool:
 	return false
 
 func _set_input_method(value: InputMethod) -> void:
+	
 	if value == input_method:
 		return
 
 	input_method = value
 	input_method_changed.emit()
 
+
 func _get_default_input_method() -> InputMethod:
+	##return InputMethod.TOUCH
 	if _is_running_on_mobile():
 		return InputMethod.TOUCH
 	if _has_connected_controller():
