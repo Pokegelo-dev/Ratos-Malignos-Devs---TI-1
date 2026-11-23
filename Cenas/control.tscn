@@ -2,8 +2,26 @@
 
 [ext_resource type="Script" uid="uid://dbhq212kubbxr" path="res://Scripts/touch_controls.gd" id="1_crttf"]
 [ext_resource type="Script" uid="uid://ujhik7rnus0w" path="res://Scripts/shoot_button.gd" id="2_40h0n"]
+[ext_resource type="Texture2D" uid="uid://c5426e3egcsdt" path="res://Images/UI_assets/MovementButtonBackground.png" id="2_iijyc"]
+[ext_resource type="Texture2D" uid="uid://5ljhafdofbqi" path="res://Images/UI_assets/MiddleMovementButton.png" id="3_5d1di"]
+[ext_resource type="Texture2D" uid="uid://ctcmo728dn4uw" path="res://Images/UI_assets/ShootButttonBackground.png" id="4_up77i"]
+[ext_resource type="Texture2D" uid="uid://bd8swh81uurfo" path="res://Images/UI_assets/MiddleShootButtonNoColor.png" id="5_kjhie"]
+[ext_resource type="Texture2D" uid="uid://b4brigr1knodq" path="res://Images/UI_assets/MiddleShootButton.png" id="6_ukyxu"]
+[ext_resource type="Texture2D" uid="uid://b7vmyfyvg3hwx" path="res://Images/UI_assets/ChangeButtonColorful.png" id="8_cxj8x"]
 
-[node name="Control" type="Control" unique_id=404384454 node_paths=PackedStringArray("player_input")]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gmcjs"]
+texture = ExtResource("2_iijyc")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ieikb"]
+texture = ExtResource("3_5d1di")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l4oow"]
+texture = ExtResource("4_up77i")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g5u8i"]
+texture = ExtResource("5_kjhie")
+
+[node name="Control" type="Control" unique_id=404384454]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +29,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_crttf")
-player_input = NodePath("")
 
 [node name="MovementJoystick" type="VirtualJoystick" parent="." unique_id=1082526912]
 layout_mode = 1
@@ -21,7 +38,10 @@ anchor_bottom = 1.0
 offset_top = -274.0
 offset_right = 274.0
 grow_vertical = 0
+theme_override_styles/normal_joystick = SubResource("StyleBoxTexture_gmcjs")
+theme_override_styles/normal_tip = SubResource("StyleBoxTexture_ieikb")
 joystick_size = 207.0
+tip_size = 136.0
 action_left = &"move_left"
 action_right = &"move_right"
 action_up = &"move_up"
@@ -38,7 +58,10 @@ offset_left = -274.0
 offset_top = -274.0
 grow_horizontal = 0
 grow_vertical = 0
+theme_override_styles/normal_joystick = SubResource("StyleBoxTexture_l4oow")
+theme_override_styles/normal_tip = SubResource("StyleBoxTexture_g5u8i")
 joystick_size = 207.0
+tip_size = 151.0
 action_left = &"aim_left"
 action_right = &"aim_right"
 action_up = &"aim_up"
@@ -51,11 +74,14 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -115.0
-offset_top = -308.0
-offset_right = -41.0
-offset_bottom = -252.0
-text = "Shoot"
+offset_left = -125.0
+offset_top = -334.0
+offset_right = -6.0
+offset_bottom = -215.0
+icon = ExtResource("6_ukyxu")
+flat = true
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_40h0n")
 
 [node name="PaintSelectUp" type="Button" parent="." unique_id=2067764675]
@@ -65,28 +91,15 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -115.0
-offset_top = -434.0
-offset_right = -38.0
-offset_bottom = -385.0
+offset_left = -269.0
+offset_top = -331.0
+offset_right = -159.0
+offset_bottom = -221.0
 grow_horizontal = 0
 grow_vertical = 0
-text = "/\\"
-
-[node name="PaintSelectDown" type="Button" parent="." unique_id=1671330634]
-layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -115.0
-offset_top = -373.0
-offset_right = -38.0
-offset_bottom = -322.0
-grow_horizontal = 0
-grow_vertical = 0
-text = "\\/"
+icon = ExtResource("8_cxj8x")
+flat = true
+icon_alignment = 1
+expand_icon = true
 
 [connection signal="pressed" from="PaintSelectUp" to="." method="_on_paint_select_up_pressed"]
-[connection signal="pressed" from="PaintSelectDown" to="." method="_on_paint_select_down_pressed"]
