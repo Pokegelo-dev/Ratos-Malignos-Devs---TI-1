@@ -15,10 +15,17 @@ func _ready() -> void:
 func start_spawning() -> void:
 	while(get_parent().get_parent().points <= 10 && should_spawn):
 		var inimigo = enemy.instantiate()
-		var position = Vector3(global_position.x,global_position.y +1, global_position.z)
-		inimigo.position = position
+		inimigo.global_position = pick_random_position()
 		get_tree().current_scene.add_child(inimigo)
-		await wait().timeout
+		var timer = get_tree().create_timer(time)
+		await timer.timeout
+		print("timeout")
+
+func pick_random_position() -> Vector3:
+	var x = randf_range(-27,27)
+	var z = randf_range(-27,27)
+	var position = Vector3(x,global_position.y+1,z)
+	return position
 
 func stop_spawning() -> void:
 	should_spawn = false

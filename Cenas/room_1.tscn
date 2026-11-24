@@ -1,44 +1,68 @@
 [gd_scene format=3 uid="uid://c1b28j05amf6a"]
 
+[ext_resource type="ArrayMesh" uid="uid://dfxvhg27lmxc3" path="res://Assets/Parede1.res" id="1_tglcs"]
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="1_uy4n3"]
+[ext_resource type="ArrayMesh" uid="uid://b3clycx2jhand" path="res://Assets/PisoMadeira.res" id="3_bwcd5"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a202f"]
-albedo_color = Color(0.34825733, 0.40920192, 0.3918533, 1)
+[sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
+size = Vector3(58, 4.2147827, 2.0932617)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noarx"]
-albedo_color = Color(1, 0.59607846, 0.5019608, 1)
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
 
 [node name="room_1" type="Node3D" unique_id=263881644]
 
-[node name="Chão" type="CSGBox3D" parent="." unique_id=1228230026]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, -0.22467041, 0.046936035)
-use_collision = true
-size = Vector3(64, 0.5506592, 64)
-material = SubResource("StandardMaterial3D_a202f")
+[node name="Parede_Norte" type="StaticBody3D" parent="." unique_id=40166534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -29)
 
-[node name="Parede_Norte" type="CSGBox3D" parent="." unique_id=1516925408]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, -31.437511)
-use_collision = true
-size = Vector3(64, 5.4921265, 1.1362305)
-material = SubResource("StandardMaterial3D_noarx")
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Parede_Norte" unique_id=1519965011]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("1_tglcs")
 
-[node name="Parede_Sul" type="CSGBox3D" parent="." unique_id=891566432]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34509277, 2.2460632, 31.562489)
-use_collision = true
-size = Vector3(64, 5.4921265, 1.1362305)
-material = SubResource("StandardMaterial3D_noarx")
-
-[node name="Parede_Oeste" type="CSGBox3D" parent="." unique_id=1756308266]
-transform = Transform3D(-0.001239224, 0, -0.9999992, 0, 1, 0, 0.9999992, 0, -0.001239224, -32.345093, 2.2460632, -0.43751144)
-use_collision = true
-size = Vector3(64, 5.4921265, 1.1362305)
-material = SubResource("StandardMaterial3D_noarx")
-
-[node name="Parede_Leste" type="CSGBox3D" parent="." unique_id=27650585]
-transform = Transform3D(-0.013281595, 0, -0.9999118, 0, 1, 0, 0.9999118, 0, -0.013281595, 31.654907, 2.2460632, 0.56248856)
-use_collision = true
-size = Vector3(64, 5.4921265, 1.1362305)
-material = SubResource("StandardMaterial3D_noarx")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Norte" unique_id=166587958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
+shape = SubResource("BoxShape3D_gjufb")
 
 [node name="doorNextLevel" parent="." unique_id=1402081829 instance=ExtResource("1_uy4n3")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.03338623, -30.731304)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -28.064642)
+
+[node name="floor" type="StaticBody3D" parent="." unique_id=1851105963]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=1333082427]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
+mesh = ExtResource("3_bwcd5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=235273085]
+shape = SubResource("WorldBoundaryShape3D_jpixk")
+
+[node name="Parede_Sul" type="StaticBody3D" parent="." unique_id=1226619474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 29)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Parede_Sul" unique_id=425868923]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("1_tglcs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Sul" unique_id=930277798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="Parede_Leste" type="StaticBody3D" parent="." unique_id=1932845014]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 29, 0, -1.5)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Parede_Leste" unique_id=2024070178]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("1_tglcs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Leste" unique_id=409479253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="Parede_Leste2" type="StaticBody3D" parent="." unique_id=1141982420]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -29, 0, -1.5)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Parede_Leste2" unique_id=84817793]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("1_tglcs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Leste2" unique_id=761916347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
+shape = SubResource("BoxShape3D_gjufb")

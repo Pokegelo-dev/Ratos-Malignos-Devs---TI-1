@@ -36,10 +36,75 @@ animation/trimming=false
 animation/remove_immutable_tracks=true
 animation/import_rest_as_RESET=false
 import_script/path=""
-materials/extract=0
+materials/extract=1
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"materials": {
+"Parede.001": {
+"use_external/enabled": false,
+"use_external/fallback_path": "",
+"use_external/path": "uid://dfxvhg27lmxc3"
+},
+"ParedeArte": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/ParedeArte.tres",
+"use_external/path": "uid://dvgclkmgox6xa"
+},
+"PisoMadeira": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/PisoMadeira.tres",
+"use_external/path": "uid://cvp70srorc3fk"
+}
+},
+"meshes": {
+"Paredes e Pisos_ParedeArte": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Parede1.res",
+"save_to_file/path": "uid://dfxvhg27lmxc3"
+},
+"Paredes e Pisos_ParedeFru": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Parede2.res",
+"save_to_file/path": "uid://bt0mff5jqbhjx"
+},
+"Paredes e Pisos_PisoMadeira": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/PisoMadeira.res",
+"save_to_file/path": "uid://b3clycx2jhand"
+},
+"Paredes e Pisos_PispAzul": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/PisoAzul.res",
+"save_to_file/path": "uid://cfohdk2lcgc46"
+},
+"Paredes e Pisos_TiroAzul": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Bala.res",
+"save_to_file/path": "uid://bfupms16cahl1"
+}
+}
+}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
 gltf/texture_map_mode=1
