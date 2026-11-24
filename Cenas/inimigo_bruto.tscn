@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="3_ogw17"]
 [ext_resource type="ArrayMesh" uid="uid://be8c8b4y6uqyi" path="res://Assets/InimigoVermelho.res" id="3_po23s"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="4_hurtog"]
+[ext_resource type="ArrayMesh" uid="uid://cq8wr2ied85li" path="res://Assets/ProtecaoVermelha.res" id="6_po23s"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 height = 1.1030884
@@ -20,7 +21,7 @@ projectile_scene = ExtResource("2_s8stg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0072637796, 0.5112728, 0)
 shape = SubResource("CapsuleShape3D_d8llj")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=592212593]
+[node name="PorDentro" type="MeshInstance3D" parent="." unique_id=592212593]
 transform = Transform3D(1.0869918, 0, 0, 0, 1.1780133, 0, 0, 0, 1, 0, 0.0546664, 0)
 mesh = ExtResource("3_po23s")
 
@@ -45,5 +46,9 @@ metadata/_custom_type_script = "uid://bkaax71n3lxy1"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=903715264]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4312439, 0)
 shape = SubResource("CapsuleShape3D_d8llj")
+
+[node name="PorFora" type="MeshInstance3D" parent="." unique_id=219547478]
+transform = Transform3D(1.163689, 0, 0, 0, 1.0888834, 0, 0, 0, 1, 0, 0.12640274, 0)
+mesh = ExtResource("6_po23s")
 
 [connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]
