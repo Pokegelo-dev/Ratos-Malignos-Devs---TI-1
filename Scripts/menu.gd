@@ -20,4 +20,4 @@ func _process(delta: float) -> void:
 			elif collider == $"../credits":
 				pass
 			elif collider == $"../exit":
-				get_tree().quit()
+				get_tree().change_scene_to_file(TUTORIAL_SCENE)
