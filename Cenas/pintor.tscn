@@ -636,13 +636,6 @@ shape = SubResource("BoxShape3D_q6n7r")
 
 [node name="PlayerHealthBar" type="Control" parent="." unique_id=417620307 node_paths=PackedStringArray("health_component")]
 layout_mode = 3
-<<<<<<< Updated upstream
-anchors_preset = 0
-offset_left = 90.00001
-offset_top = 79.0
-offset_right = 435.0
-offset_bottom = 161.0
-=======
 anchors_preset = 9
 anchor_bottom = 1.0
 offset_left = 90.00001
@@ -650,7 +643,6 @@ offset_top = 79.0
 offset_right = 435.0
 offset_bottom = -487.0
 grow_vertical = 2
->>>>>>> Stashed changes
 rotation = 1.5707964
 scale = Vector2(0.87490475, 0.87490475)
 script = ExtResource("4_g0xss")
@@ -677,12 +669,6 @@ health_component = NodePath("../PlayerHealthComponent")
 bullet_scene = ExtResource("6_b4l4b")
 
 [node name="tintaSelecionada" type="Label" parent="." unique_id=659706883]
-<<<<<<< Updated upstream
-offset_left = -1.0
-offset_top = 5.0
-offset_right = 217.0
-offset_bottom = 56.0
-=======
 anchors_preset = -1
 anchor_bottom = 0.086
 offset_left = -1.0
@@ -690,7 +676,6 @@ offset_top = 5.0
 offset_right = 217.0
 offset_bottom = 0.27199936
 grow_vertical = 2
->>>>>>> Stashed changes
 text = "Selecionado: Nenhum"
 label_settings = SubResource("LabelSettings_v1k6j")
 horizontal_alignment = 1
