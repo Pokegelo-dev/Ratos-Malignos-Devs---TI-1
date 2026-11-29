@@ -1,8 +1,10 @@
 [gd_scene format=4 uid="uid://c8iath8nrb2c4"]
 
+[ext_resource type="Material" uid="uid://bfhgc5rjpj66u" path="res://PisoMadeira.tres" id="1_rh87u"]
 [ext_resource type="ArrayMesh" uid="uid://b3clycx2jhand" path="res://Assets/PisoMadeira.res" id="1_uctmp"]
 [ext_resource type="ArrayMesh" uid="uid://dfxvhg27lmxc3" path="res://Assets/Parede1.res" id="2_xabq1"]
 [ext_resource type="PackedScene" uid="uid://03pmoidvm8tc" path="res://Cenas/you_won.tscn" id="3_rh87u"]
+[ext_resource type="PackedScene" uid="uid://bwyqw5skncxtv" path="res://Cenas/painting_frames.tscn" id="4_xabq1"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w33ff"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -137,6 +139,7 @@ shadow_enabled = true
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=1333082427]
 transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
+material_override = ExtResource("1_rh87u")
 mesh = ExtResource("1_uctmp")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=235273085]
@@ -167,3 +170,68 @@ mesh = SubResource("ArrayMesh_nau8i")
 
 [node name="Camera3D2" type="Camera3D" parent="." unique_id=637743474]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -24.063166, 2.0705476, 9.874126)
+
+[node name="PaintingFrames" parent="." unique_id=362503988 instance=ExtResource("4_xabq1")]
+transform = Transform3D(4.084859e-08, 0, -1, 0, 1.3706512, 0, 1.3706512, 0, 2.9802322e-08, -28.093348, 1.6730902, 5.812517)
+
+[node name="BlackFrame" parent="PaintingFrames" index="0" unique_id=61456644]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 14.870425, 0.22722268, 0)
+
+[node name="RedFrame" parent="PaintingFrames" index="1" unique_id=1978728996]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 5.4835606, 0.45982397, 0)
+
+[node name="RoundFrame" parent="PaintingFrames" index="2" unique_id=351060850]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 5.2650976, -0.6316932, 0)
+
+[node name="YellowFrame" parent="PaintingFrames" index="3" unique_id=1230246586]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 4.295373, -0.7785712, 0)
+
+[node name="PaintingFrames2" parent="." unique_id=1205354856 instance=ExtResource("4_xabq1")]
+transform = Transform3D(4.084859e-08, 0, -1, 0, 1.3706512, 0, 1.3706512, 0, 2.9802322e-08, -28.093348, 1.6730902, 8.41002)
+
+[node name="BlackFrame" parent="PaintingFrames2" index="0" unique_id=61456644]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 4.9462624, -0.81310284, 0)
+
+[node name="RedFrame" parent="PaintingFrames2" index="1" unique_id=1978728996]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 4.1791677, -0.5115835, 0)
+
+[node name="RoundFrame" parent="PaintingFrames2" index="2" unique_id=351060850]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 4.3556194, 0.19972801, 0)
+
+[node name="YellowFrame" parent="PaintingFrames2" index="3" unique_id=1230246586]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 5.228409, 0.3098079, 0)
+
+[node name="PaintingFrames3" parent="." unique_id=334663701 instance=ExtResource("4_xabq1")]
+transform = Transform3D(4.084859e-08, 0, -1, 0, 1.3706512, 0, 1.3706512, 0, 2.9802322e-08, -28.093348, 1.6730902, -1.8532553)
+
+[node name="BlackFrame" parent="PaintingFrames3" index="0" unique_id=61456644]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 5.3081994, 0.101929426, 0)
+
+[node name="RedFrame" parent="PaintingFrames3" index="1" unique_id=1978728996]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 4.504379, -0.53846604, 0)
+
+[node name="RoundFrame" parent="PaintingFrames3" index="2" unique_id=351060850]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 4.5734873, 0.20106065, 0)
+
+[node name="YellowFrame" parent="PaintingFrames3" index="3" unique_id=1230246586]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 6.175375, 0.34453833, 0)
+
+[node name="PaintingFrames4" parent="." unique_id=1039848496 instance=ExtResource("4_xabq1")]
+transform = Transform3D(4.084859e-08, 0, -1, 0, 1.3706512, 0, 1.3706512, 0, 2.9802322e-08, -28.093348, 1.6730902, 0.74424744)
+
+[node name="BlackFrame" parent="PaintingFrames4" index="0" unique_id=61456644]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 4.9462624, -0.81310284, 0)
+
+[node name="RedFrame" parent="PaintingFrames4" index="1" unique_id=1978728996]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 4.1791677, -0.5115835, 0)
+
+[node name="RoundFrame" parent="PaintingFrames4" index="2" unique_id=351060850]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 3.3690386, -0.8736175, 0)
+
+[node name="YellowFrame" parent="PaintingFrames4" index="3" unique_id=1230246586]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, -0.30515778, 0.3098079, 0)
+
+[editable path="PaintingFrames"]
+[editable path="PaintingFrames2"]
+[editable path="PaintingFrames3"]
+[editable path="PaintingFrames4"]
