@@ -11,7 +11,7 @@ var not_shooting = true
 
 func _ready() -> void:
 	$player/AnimationPlayer.play("Idle")
-	pass
+
 func _physics_process(delta: float) -> void:
 	_process_gravity(delta)
 	_process_aim()
@@ -28,15 +28,14 @@ func _process_aim() -> void:
 func _process_movement(_delta: float) -> void:
 	var input_dir: Vector2 = _player_input.get_movement()
 	var direction: Vector3 = Vector3(input_dir.x, 0, input_dir.y).normalized()
-	if not_shooting:
-		if direction:
-			velocity.x = direction.x * SPEED
-			velocity.z = direction.z * SPEED
-			$player/AnimationPlayer.play("Running")
-		else:
-			velocity.x = move_toward(velocity.x, 0, SPEED)
-			velocity.z = move_toward(velocity.z, 0, SPEED)
-			$player/AnimationPlayer.play("Idle")
+	if direction:
+		velocity.x = direction.x * SPEED
+		velocity.z = direction.z * SPEED
+		$player/AnimationPlayer.play("Running")
+	else:
+		velocity.x = move_toward(velocity.x, 0, SPEED)
+		velocity.z = move_toward(velocity.z, 0, SPEED)
+		$player/AnimationPlayer.play("Idle")
 
 	move_and_slide()
 
@@ -44,11 +43,6 @@ func _process_shoot() -> void:
 	if _player_input.is_shooting():
 		not_shooting = false
 		_player_shooter.try_shoot()
-		$player/AnimationPlayer.play("Attack")
-		
-func set_shooting():
-	not_shooting = true
-	
 
 func look_towards(direction: Vector2) -> void:
 	if direction.is_zero_approx():
