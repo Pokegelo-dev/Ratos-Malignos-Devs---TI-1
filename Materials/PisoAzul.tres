@@ -8,4 +8,5 @@ cull_mode = 2
 albedo_texture = ExtResource("1_06qwm")
 metallic = 0.7909091
 roughness = 0.33636364
+uv1_scale = Vector3(5.32, 5.32, 5.32)
 metadata/_gltf_primary_texture_coord = 0
