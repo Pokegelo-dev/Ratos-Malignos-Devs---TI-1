@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://dlxl6vgbbwdoj"]
-
-[ext_resource type="PackedScene" uid="uid://b2t4apqi7ppjk" path="res://Barrier.glb" id="1_culwt"]
-
-[node name="Barrier" unique_id=870116841 instance=ExtResource("1_culwt")]

@@ -14,18 +14,17 @@ outline_color = Color(0, 0, 0, 1)
 
 [node name="UI" type="Control" unique_id=1752803730]
 layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
 [node name="Points" type="Label" parent="." unique_id=274601514]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -235.0
+offset_left = 875.0
+offset_right = 1110.0
 offset_bottom = 70.0
 grow_horizontal = 0
 horizontal_alignment = 1
@@ -33,17 +32,13 @@ vertical_alignment = 1
 
 [node name="Label" type="Label" parent="." unique_id=1668806092]
 layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -115.0
-offset_top = -63.0
-offset_right = 115.0
-offset_bottom = -21.0
-grow_horizontal = 2
-grow_vertical = 0
+anchors_preset = -1
+anchor_right = 28.674002
+anchor_bottom = 16.263
+offset_left = 359.0
+offset_top = 482.0
+offset_right = -356.96008
+offset_bottom = -30.52002
 text = "Vá Para a Porta!"
 label_settings = SubResource("LabelSettings_jpixk")
 horizontal_alignment = 1
@@ -52,14 +47,12 @@ script = ExtResource("1_icksj")
 
 [node name="Label2" type="Label" parent="." unique_id=748197024]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -91.0
-offset_top = 26.0
-offset_right = 91.0
-offset_bottom = 54.0
-grow_horizontal = 2
+anchors_preset = -1
+anchor_right = 28.695002
+anchor_bottom = 16.028
+offset_left = 359.0
+offset_right = -409.80005
+offset_bottom = -556.12
 text = "Consiga 10 pontos!"
 label_settings = SubResource("LabelSettings_x060g")
 horizontal_alignment = 1

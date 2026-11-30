@@ -6,4 +6,4 @@ func _ready() -> void:
 	pass # Replace with function body.
 
 func _process(delta: float) -> void:
-	global_position = $"..".global_position + offset
+	global_position = $"../Pintor".global_position + offset
