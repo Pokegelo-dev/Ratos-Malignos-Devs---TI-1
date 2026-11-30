@@ -368,12 +368,6 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_2x1s5")
 
-[sub_resource type="CylinderMesh" id="CylinderMesh_0xyuf"]
-height = 0.35131836
-
-[sub_resource type="CylinderShape3D" id="CylinderShape3D_0xyuf"]
-height = 0.36535645
-
 [node name="room_2" type="Node3D" unique_id=263881644]
 
 [node name="Parede_Norte" type="StaticBody3D" parent="." unique_id=40166534]
@@ -436,55 +430,29 @@ shape = SubResource("BoxShape3D_gjufb")
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1848642617]
 
 [node name="Cursor" type="MeshInstance3D" parent="." unique_id=2102470724]
-transform = Transform3D(2.142152, 0, -1.8569894, 0, 2.835, 0, 1.8569894, 0, 2.142152, -21.66663, 1.8678336, 20.992794)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.710168, 0.5591684, -0.036917415)
 mesh = SubResource("ArrayMesh_g53ev")
 
 [node name="TubeTv" type="MeshInstance3D" parent="." unique_id=46486640]
-transform = Transform3D(2.4932337, 0, -2.2821453, 0, 3.38, 0, 2.2821453, 0, 2.4932337, 23.68115, 1.164741, -24.555696)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.578883, 0.42058396, 0)
 mesh = SubResource("ArrayMesh_wv8qn")
 
 [node name="PopUp" type="MeshInstance3D" parent="." unique_id=1762284901]
-transform = Transform3D(1.5175078e-07, 0, -2.01, 0, 2.01, 0, 2.01, 0, 1.5175078e-07, 28.067888, 1.119673, -14.706845)
+transform = Transform3D(2.9802322e-08, 0, -1, 0, 1, 0, 1, 0, 2.9802322e-08, 28.04826, 0.47340292, -1.7132893)
 mesh = SubResource("ArrayMesh_6ijik")
 
 [node name="Bubbles" type="MeshInstance3D" parent="." unique_id=2104533157]
-transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, 6.1187086, 1.1133423, -26.540592)
+transform = Transform3D(0.23503827, 0, 0, 0, 0.23503827, 0, 0, 0, 0.23503827, -14.512485, 1.1133404, 0.08098751)
 mesh = SubResource("ArrayMesh_1j7yy")
 
 [node name="TennisBall" type="MeshInstance3D" parent="." unique_id=2000822560]
-transform = Transform3D(0.944, 0, 0, 0, 0.944, 0, 0, 0, 0.944, -17.447744, 1.6486046, 13.964769)
+transform = Transform3D(0.4887007, 0, 0, 0, 0.4887007, 0, 0, 0, 0.4887007, -16.123098, 0.64505315, 0)
 mesh = SubResource("ArrayMesh_u4a42")
 
 [node name="GlassTable" type="MeshInstance3D" parent="." unique_id=1844997930]
-transform = Transform3D(0.4107794, 0, -0.83765167, 0, 0.9329523, 0, 0.83765167, 0, 0.4107794, -7.7314095, 0.41061383, -1.7339814)
+transform = Transform3D(0.93295246, 0, 0, 0, 0.93295246, 0, 0, 0, 0.93295246, -18.819214, 0.4106143, 0.03053275)
 mesh = SubResource("ArrayMesh_j5usk")
 
 [node name="Pool" type="MeshInstance3D" parent="." unique_id=833563453]
-transform = Transform3D(2.1975985, 0, -2.277671, 0, 3.165, 0, 2.277671, 0, 2.1975985, -20.059063, 0.05906582, -18.899267)
+transform = Transform3D(0.69434386, 0, -0.71964335, 0, 1, 0, 0.71964335, 0, 0.69434386, -24.150644, 1.4020786, -20.208979)
 mesh = SubResource("ArrayMesh_ghpwq")
-
-[node name="Pool2" type="MeshInstance3D" parent="." unique_id=1703087030]
-transform = Transform3D(2.1975985, 0, -2.277671, 0, 3.165, 0, 2.277671, 0, 2.1975985, 19.184155, 0.05906582, 19.801287)
-mesh = SubResource("ArrayMesh_ghpwq")
-
-[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1257087587]
-transform = Transform3D(12.935, 0, 0, 0, 12.935, 0, 0, 0, 12.935, -14.483749, -9.086992, -0.01815033)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=220856287]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.82434094, 0)
-mesh = SubResource("CylinderMesh_0xyuf")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=1435805843]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8173219, 0)
-shape = SubResource("CylinderShape3D_0xyuf")
-
-[node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=1942130113]
-transform = Transform3D(12.935, 0, 0, 0, 12.935, 0, 0, 0, 12.935, 16.545975, -9.086992, -0.042004585)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D2" unique_id=948346303]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.82434094, 0)
-mesh = SubResource("CylinderMesh_0xyuf")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D2" unique_id=440359406]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8173219, 0)
-shape = SubResource("CylinderShape3D_0xyuf")
