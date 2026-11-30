@@ -919,31 +919,6 @@ environment = SubResource("Environment_a0tk4")
 
 [node name="Control" parent="CanvasLayer" unique_id=45175881 instance=ExtResource("3_hkrx7")]
 
-[node name="Button" parent="CanvasLayer/Control" index="0" unique_id=571692626]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -576.0
-offset_top = -52.0
-offset_right = -480.0
-offset_bottom = 52.0
-grow_horizontal = 2
-scale = Vector2(2.5310674, 2.5310674)
-theme_override_colors/icon_normal_color = Color(1.8247963, 1.8247963, 1.8247963, 1)
-
-[node name="Button2" parent="CanvasLayer/Control" index="1" unique_id=1039657884]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = 480.0
-offset_top = -52.0
-offset_right = 576.0
-offset_bottom = 52.0
-grow_horizontal = 2
-scale = Vector2(2.562308, 2.562308)
-pivot_offset = Vector2(96.00717, 0)
-theme_override_colors/icon_normal_color = Color(1.8247963, 1.8247963, 1.8247963, 1)
-
 [node name="Node3D" type="Node3D" parent="." unique_id=1285876571]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.997746, 1.9599397, -19.884644)
 script = ExtResource("1_pveh2")

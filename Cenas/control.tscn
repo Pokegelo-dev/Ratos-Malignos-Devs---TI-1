@@ -15,22 +15,10 @@ texture = ExtResource("2_iijyc")
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6xqh1"]
 texture = ExtResource("3_5d1di")
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bhvtv"]
-texture = ExtResource("2_iijyc")
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lt3jd"]
-texture = ExtResource("3_5d1di")
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jy3s2"]
 texture = ExtResource("4_up77i")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cig25"]
-texture = ExtResource("5_kjhie")
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qmc8d"]
-texture = ExtResource("4_up77i")
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x26pc"]
 texture = ExtResource("5_kjhie")
 
 [node name="Control" type="Control" unique_id=404384454]
@@ -47,15 +35,15 @@ layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_top = -325.0
-offset_right = 328.0
+offset_left = 23.0
+offset_top = -280.0
+offset_right = 297.0
+offset_bottom = -6.0
 grow_vertical = 0
 theme_override_styles/normal_joystick = SubResource("StyleBoxTexture_byijb")
 theme_override_styles/normal_tip = SubResource("StyleBoxTexture_6xqh1")
-theme_override_styles/pressed_joystick = SubResource("StyleBoxTexture_bhvtv")
-theme_override_styles/pressed_tip = SubResource("StyleBoxTexture_lt3jd")
-joystick_size = 313.0
-tip_size = 207.0
+joystick_size = 207.0
+tip_size = 137.0
 action_left = &"move_left"
 action_right = &"move_right"
 action_up = &"move_up"
@@ -68,16 +56,15 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -334.0
-offset_top = -331.0
+offset_left = -309.0
+offset_top = -274.0
+offset_right = -35.0
 grow_horizontal = 0
 grow_vertical = 0
 theme_override_styles/normal_joystick = SubResource("StyleBoxTexture_jy3s2")
 theme_override_styles/normal_tip = SubResource("StyleBoxTexture_cig25")
-theme_override_styles/pressed_joystick = SubResource("StyleBoxTexture_qmc8d")
-theme_override_styles/pressed_tip = SubResource("StyleBoxTexture_x26pc")
-joystick_size = 313.0
-tip_size = 226.0
+joystick_size = 207.0
+tip_size = 150.0
 action_left = &"aim_left"
 action_right = &"aim_right"
 action_up = &"aim_up"
@@ -90,10 +77,10 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -465.0
-offset_top = -353.0
-offset_right = -295.0
-offset_bottom = -183.0
+offset_left = -144.0
+offset_top = -323.0
+offset_right = -35.0
+offset_bottom = -214.0
 icon = ExtResource("6_ukyxu")
 flat = true
 icon_alignment = 1
@@ -107,10 +94,10 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -323.0
-offset_top = -459.0
-offset_right = -170.0
-offset_bottom = -306.0
+offset_left = -309.0
+offset_top = -316.0
+offset_right = -211.0
+offset_bottom = -218.0
 grow_horizontal = 0
 grow_vertical = 0
 icon = ExtResource("8_cxj8x")
