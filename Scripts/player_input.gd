@@ -35,7 +35,6 @@ func _process_aim() -> void:
 
 func get_movement() -> Vector2:
 	return Input.get_vector("move_left", "move_right", "move_up", "move_down")
-	
 
 func get_aim() -> Vector2:
 	return _aim_vector
@@ -45,7 +44,6 @@ func get_aim_rotation() -> float:
 
 func is_shooting() -> bool:
 	return Input.is_action_pressed("shoot")
-	
 
 func _set_aim(new_aim: Vector2) -> void:
 	_aim_vector = new_aim
