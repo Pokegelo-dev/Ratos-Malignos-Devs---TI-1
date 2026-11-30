@@ -3,15 +3,20 @@
 [ext_resource type="Script" uid="uid://dauo7pvgdeqqh" path="res://Scripts/fase.gd" id="1_k6662"]
 [ext_resource type="PackedScene" uid="uid://dk12mi7a4d82r" path="res://Cenas/ui.tscn" id="2_65ygv"]
 [ext_resource type="PackedScene" uid="uid://iq3ib1erjohn" path="res://Cenas/control.tscn" id="3_e3ho8"]
-[ext_resource type="Script" uid="uid://00mhdy5pttqj" path="res://Cenas/paint_select_up.gd" id="4_65ygv"]
+[ext_resource type="Script" uid="uid://00mhdy5pttqj" path="res://Scripts/paint_select_up.gd" id="4_65ygv"]
 [ext_resource type="PackedScene" uid="uid://b32pmhyhe8rdl" path="res://Cenas/camera.tscn" id="4_kagu5"]
-[ext_resource type="Script" uid="uid://cux78ikv5fs7w" path="res://Cenas/paint_select_down.gd" id="5_e3ho8"]
+[ext_resource type="Script" uid="uid://cux78ikv5fs7w" path="res://Scripts/paint_select_down.gd" id="5_e3ho8"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="5_wddeb"]
 [ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="6_gegaf"]
 [ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="7_i08y3"]
 [ext_resource type="PackedScene" uid="uid://c1b28j05amf6a" path="res://Cenas/room_1.tscn" id="8_hhpk5"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
+size = Vector3(58, 4.2147827, 2.0932617)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
 
 [node name="fase1" type="Node" unique_id=49560712]
 script = ExtResource("1_k6662")
@@ -43,13 +48,28 @@ environment = SubResource("Environment_4xowi")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="enemy_spawner" parent="Node3D" unique_id=456815071 groups=["spawner"] instance=ExtResource("6_gegaf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -42.018703)
 
 [node name="enemy_spawner2" parent="Node3D" unique_id=1440125119 groups=["spawner"] instance=ExtResource("6_gegaf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -15)
+transform = Transform3D(0.99681497, 0.0014540594, -0.07973573, -0.001456089, 0.9999989, 3.2691518e-05, 0.079735704, 8.351531e-05, 0.99681604, -15, 0, -44)
 enemy = ExtResource("7_i08y3")
 
 [node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("8_hhpk5")]
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Norte" parent_id_path=PackedInt32Array(263881644, 40166534) index="1" unique_id=166587958]
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="CollisionShape3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="1" unique_id=235273085]
+shape = SubResource("WorldBoundaryShape3D_jpixk")
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Sul" parent_id_path=PackedInt32Array(263881644, 1226619474) index="1" unique_id=930277798]
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste" parent_id_path=PackedInt32Array(263881644, 1932845014) index="1" unique_id=409479253]
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste2" parent_id_path=PackedInt32Array(263881644, 1141982420) index="1" unique_id=761916347]
+shape = SubResource("BoxShape3D_gjufb")
 
 [connection signal="player_entered" from="Node3D/room_1/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
 

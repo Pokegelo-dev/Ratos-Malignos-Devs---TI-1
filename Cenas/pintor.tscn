@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://bkylajj3lkbdi" path="res://Scripts/player_health_component.gd" id="2_ln866"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="3_tqxan"]
 [ext_resource type="Script" uid="uid://ca584c6sfcj8q" path="res://Scripts/player_health_bar.gd" id="4_g0xss"]
-[ext_resource type="Script" uid="uid://c7uqttpl7o3cg" path="res://Cenas/mesh_instance_3d.gd" id="4_v1k6j"]
+[ext_resource type="Script" uid="uid://c7uqttpl7o3cg" path="res://Scripts/mesh_instance_3d.gd" id="4_v1k6j"]
 [ext_resource type="Script" uid="uid://35w0vw4yhktf" path="res://Scripts/player_shooter.gd" id="5_sh00t"]
 [ext_resource type="PackedScene" uid="uid://cw6br4nc4b4l4" path="res://Cenas/bala_branca.tscn" id="6_b4l4b"]
 [ext_resource type="Script" uid="uid://qt3xj2ujcaxq" path="res://Scripts/player_input.gd" id="7_pl1np"]

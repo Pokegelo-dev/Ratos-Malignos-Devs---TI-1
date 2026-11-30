@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://mt6on2u2ocuh"]
+
+[ext_resource type="Texture2D" uid="uid://cy3uptr0sjpww" path="res://textures/Paredes e Pisos_WhatsApp Image 2026-11-15 at 19.40.jpg" id="1_06qwm"]
+
+[resource]
+resource_name = "PisoAzul"
+cull_mode = 2
+albedo_texture = ExtResource("1_06qwm")
+metallic = 0.7909091
+roughness = 0.33636364
+metadata/_gltf_primary_texture_coord = 0
