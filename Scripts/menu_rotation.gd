@@ -25,7 +25,6 @@ func _process(delta: float) -> void:
 			alvo -=1
 			if alvo < 0:
 				alvo = 2
-	
 
 func _on_button_pressed() -> void:
 	if not $options/MeshInstance3D3/AnimationPlayer.is_playing():

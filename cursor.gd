@@ -3,10 +3,10 @@ extends Node
 @onready var color
 var shooter
 
-var arrow = load("res://Images/UIAssets/cursor.png")
-var azul:CompressedTexture2D = load("res://Images/UIAssets/blueCursor.png")
-var verde:CompressedTexture2D = load("res://Images/UIAssets/greenCursor.png")
-var vermelho:CompressedTexture2D = load("res://Images/UIAssets/redCursor.png")
+var arrow = load("res://Images/UIAssets/MiddleShootButtonNoColor (Copy 1).png")
+var azul:CompressedTexture2D = load("res://Images/UIAssets/MiddleShootButtonBlue.png")
+var verde:CompressedTexture2D = load("res://Images/UIAssets/MiddleShootButtonGreen.png")
+var vermelho:CompressedTexture2D = load("res://Images/UIAssets/MiddleShootButtonRed.png")
 
 
 func _ready() -> void:
