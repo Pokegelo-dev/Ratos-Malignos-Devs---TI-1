@@ -6,7 +6,7 @@ extends CharacterBody3D
 @onready var _player_health_component: PlayerHealthComponent = %PlayerHealthComponent
 @onready var _player_input: PlayerInput = %PlayerInput
 @onready var _player_shooter: PlayerShooter = %PlayerShooter
-const SPEED: float = 5.0
+var SPEED: float = 5.0
 var not_shooting = true
 
 func _ready() -> void:
@@ -57,4 +57,4 @@ func _on_hurt_box_damage_received(source: DamageSource) -> void:
 
 ##morreu
 func _on_player_health_depleted() -> void:
-	get_tree().change_scene_to_file("res://Cenas/gameover.tscn")
+	get_tree().change_scene_to_file("res://Cenas/game_over.tscn")

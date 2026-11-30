@@ -24,7 +24,7 @@ func unlock_next_level_door() -> void:
 
 
 func next_level() -> void:
-	get_tree().change_scene_to_file("res://youwon.tscn")
+	get_tree().change_scene_to_file("res://you_won.tscn")
 	points = 0
 
 
