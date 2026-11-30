@@ -11,9 +11,11 @@ extends Control
 func _ready() -> void:
 	resized.connect(queue_redraw)
 	set_process(Engine.is_editor_hint())
+	
 
 func _process(_delta: float) -> void:
 	queue_redraw()
+	
 
 func set_health_color(value: Color) -> void:
 	health_color = value
@@ -54,6 +56,7 @@ func _draw() -> void:
 		var x: float = _draw_health(0.0)
 		_draw_overloads(x)
 	_draw_border()
+	
 
 func _can_draw_health() -> bool:
 	return health_component != null and health_component.max_health > 0
@@ -75,7 +78,9 @@ func _draw_overloads(x: float) -> float:
 
 func _draw_overload(x: float, type: DamageSource.DamageType) -> float:
 	var ratio: float = _get_ratio(health_component.get_overload(type))
+	draw_circle(Vector2(500, 500), 100, Color(0.087, 0.289, 1.0, 1.0))
 	return _draw_segment(x, ratio, DamageSource.get_damage_color(type))
+	
 
 func _draw_segment(x: float, ratio: float, color: Color) -> float:
 	var width: float = _get_segment_width(x, ratio)

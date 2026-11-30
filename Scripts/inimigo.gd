@@ -12,6 +12,8 @@ enum State {NOTHING, FOLLOWING, RUNNING, SHOOTING}
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 var fire_current_cooldown: float = 0.6
 var pintor: Pintor
+var morreu = false
+var ui_pos
 
 var current_state: State = State.NOTHING
 
@@ -120,3 +122,10 @@ func die() -> void:
 	var tween = get_tree().create_tween()
 	tween.tween_property(self,"scale",Vector3(0,0,0),0.3)
 	tween.tween_callback(self.queue_free)
+	
+	morreu = true
+	var pos = self.global_position
+	var ui_pos:Vector2
+	
+	ui_pos = get_viewport().get_camera_3d().unproject_position(pos)
+	print(ui_pos)
