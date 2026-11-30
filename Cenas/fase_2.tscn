@@ -9,7 +9,6 @@
 [ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="7_i0tsi"]
 [ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="8_ueqr2"]
 [ext_resource type="PackedScene" uid="uid://c6lpjqrj3yriv" path="res://Cenas/room_2.tscn" id="9_mvsrr"]
-[ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="10_f7siq"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
@@ -18,10 +17,6 @@ script = ExtResource("1_mvsrr")
 NEXT_LEVEL = "uid://03pmoidvm8tc"
 
 [node name="UI" parent="." unique_id=1752803730 instance=ExtResource("2_f7siq")]
-
-[node name="TextureRect" parent="UI" index="3" unique_id=159197639]
-offset_left = 1033.0
-offset_bottom = 118.0
 
 [node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input") instance=ExtResource("3_o7qfa")]
 player_input = NodePath("../Node3D/Pintor/PlayerInput")
@@ -52,8 +47,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -50)
 enemy = ExtResource("8_ueqr2")
 
 [node name="room_2" parent="Node3D" unique_id=263881644 instance=ExtResource("9_mvsrr")]
-
-[node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("10_f7siq")]
 
 [editable path="UI"]
 [editable path="Control"]
