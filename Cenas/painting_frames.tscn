@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bwyqw5skncxtv"]
+
+[ext_resource type="PackedScene" uid="uid://cxqwuytjr3u2g" path="res://PaintingFrames.glb" id="1_21kn5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k1x7g"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_08mak"]
+vertex_color_use_as_albedo = true
+
+[node name="PaintingFrames" unique_id=362503988 instance=ExtResource("1_21kn5")]
+
+[node name="BlackFrame" parent="." index="0" unique_id=61456644]
+material_override = SubResource("StandardMaterial3D_k1x7g")
+
+[node name="RedFrame" parent="." index="1" unique_id=1978728996]
+material_override = SubResource("StandardMaterial3D_08mak")
+
+[node name="RoundFrame" parent="." index="2" unique_id=351060850]
+material_override = SubResource("StandardMaterial3D_08mak")
+
+[node name="YellowFrame" parent="." index="3" unique_id=1230246586]
+material_override = SubResource("StandardMaterial3D_08mak")

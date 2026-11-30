@@ -3,13 +3,13 @@
 [ext_resource type="Script" uid="uid://dauo7pvgdeqqh" path="res://Scripts/fase.gd" id="1_k6662"]
 [ext_resource type="PackedScene" uid="uid://dk12mi7a4d82r" path="res://Cenas/ui.tscn" id="2_65ygv"]
 [ext_resource type="PackedScene" uid="uid://iq3ib1erjohn" path="res://Cenas/control.tscn" id="3_e3ho8"]
-[ext_resource type="Script" uid="uid://00mhdy5pttqj" path="res://Scripts/paint_select_up.gd" id="4_65ygv"]
 [ext_resource type="PackedScene" uid="uid://b32pmhyhe8rdl" path="res://Cenas/camera.tscn" id="4_kagu5"]
 [ext_resource type="Script" uid="uid://cux78ikv5fs7w" path="res://Scripts/paint_select_down.gd" id="5_e3ho8"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="5_wddeb"]
 [ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="6_gegaf"]
 [ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="7_i08y3"]
 [ext_resource type="PackedScene" uid="uid://c1b28j05amf6a" path="res://Cenas/room_1.tscn" id="8_hhpk5"]
+[ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="10_e3ho8"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
@@ -27,10 +27,7 @@ NEXT_LEVEL = "uid://bpm44u6fwild5"
 [node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input") instance=ExtResource("3_e3ho8")]
 player_input = NodePath("../Node3D/Pintor/PlayerInput")
 
-[node name="PaintSelectUp" parent="Control" index="3" unique_id=2067764675]
-script = ExtResource("4_65ygv")
-
-[node name="PaintSelectDown" parent="Control" index="4" unique_id=1671330634]
+[node name="PaintSelectDown" parent="Control" index="3" unique_id=1671330634]
 script = ExtResource("5_e3ho8")
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
@@ -70,6 +67,8 @@ shape = SubResource("BoxShape3D_gjufb")
 
 [node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste2" parent_id_path=PackedInt32Array(263881644, 1141982420) index="1" unique_id=761916347]
 shape = SubResource("BoxShape3D_gjufb")
+
+[node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("10_e3ho8")]
 
 [connection signal="player_entered" from="Node3D/room_1/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
 

@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://lw02f7hus558"]
 
 [ext_resource type="Script" uid="uid://c5o3arqvq8ddd" path="res://Scripts/game_over.gd" id="1_y26ei"]
+[ext_resource type="Texture2D" uid="uid://dwj27wl16lkvp" path="res://Images/UIAssets/Pasted Image (Copy 1).png" id="2_glpug"]
+[ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="3_vpsjw"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_x060g"]
-font_size = 50
+font_size = 66
 
 [node name="GameOver" type="Control" unique_id=1081382171]
 layout_mode = 3
@@ -14,17 +16,32 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_y26ei")
 
-[node name="Label" type="Label" parent="." unique_id=70408111]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=348117145]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 231.0
-offset_top = 85.0
-offset_right = -219.0
-offset_bottom = -372.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_glpug")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Label" type="Label" parent="." unique_id=70408111]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.37500003
+anchor_top = 0.42200002
+anchor_right = 0.65800005
+anchor_bottom = 0.56
+offset_left = -46.00003
+offset_top = -49.456024
+offset_right = 45.983948
+offset_bottom = 43.119995
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_vpsjw")
+theme_override_font_sizes/font_size = 356
 text = "Game Over!"
 label_settings = SubResource("LabelSettings_x060g")
 horizontal_alignment = 1
@@ -33,32 +50,42 @@ vertical_alignment = 1
 [node name="VoltarTitulo" type="Button" parent="." unique_id=1395827055]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.39200002
-anchor_top = 0.711
-anchor_right = 0.62100005
-anchor_bottom = 0.86
-offset_left = 0.4159851
-offset_top = 0.27197266
-offset_right = -0.39208984
-offset_bottom = -0.2800293
+anchor_left = 0.38900003
+anchor_top = 0.67200005
+anchor_right = 0.49
+anchor_bottom = 0.739
+offset_left = -0.12802124
+offset_top = 2.5439758
+offset_right = 0.52001953
+offset_bottom = 0.12799072
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+theme_override_colors/font_hover_color = Color(0.9019608, 0.9019608, 0.1254902, 1)
+theme_override_fonts/font = ExtResource("3_vpsjw")
+theme_override_font_sizes/font_size = 15
 text = "Voltar ao menu"
+flat = true
 
 [node name="JogarNovamente" type="Button" parent="." unique_id=1891270230]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.39200002
-anchor_top = 0.50200003
-anchor_right = 0.62100005
-anchor_bottom = 0.65000004
-offset_left = 0.4159851
-offset_top = -0.2960205
-offset_right = -0.39208984
-offset_bottom = -0.2000122
+anchor_left = 0.48100004
+anchor_top = 0.57600003
+anchor_right = 0.58100003
+anchor_bottom = 0.63900006
+offset_left = -0.11206055
+offset_top = -0.24801636
+offset_right = -0.31201172
+offset_bottom = -0.072052
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0.41215247, 0.41215247, 0.41215247, 1)
+theme_override_colors/font_hover_color = Color(0.903876, 0.90145653, 0.123826765, 1)
+theme_override_fonts/font = ExtResource("3_vpsjw")
+theme_override_font_sizes/font_size = 15
 text = "Jogar Novamente"
+flat = true
 
 [connection signal="pressed" from="VoltarTitulo" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="JogarNovamente" to="." method="_on_jogar_novamente_pressed"]

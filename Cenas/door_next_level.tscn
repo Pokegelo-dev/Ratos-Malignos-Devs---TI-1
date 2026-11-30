@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://67tus53l57yx"]
 
 [ext_resource type="Script" uid="uid://breyctu7wma7i" path="res://Scripts/door_next_level.gd" id="1_6nvkg"]
-[ext_resource type="ArrayMesh" uid="uid://5bfwdskf1fmy" path="res://Assets/Porta.res" id="2_fcimx"]
+[ext_resource type="ArrayMesh" uid="uid://b4vbea1pvbmr8" path="res://Assets/Porta.res" id="2_fcimx"]
 [ext_resource type="ArrayMesh" uid="uid://dsspwlxkp20xj" path="res://Assets/Moldura.res" id="3_o1sty"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_x060g"]

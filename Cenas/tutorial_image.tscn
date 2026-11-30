@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dp8oqn3p06ibe" path="res://Scripts/tutori_image.gd" id="1_p37mi"]
 [ext_resource type="Texture2D" uid="uid://c85wxqg5qhnmh" path="res://Images/DeuALoucaNasPinturas_Tutorial.jpg" id="2_kx3yt"]
+[ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="3_4nm0g"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_x060g"]
 font_size = 25
@@ -32,10 +33,10 @@ layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_left = 25.0
-offset_top = -79.0
-offset_right = 524.0
-offset_bottom = 2.0
+offset_left = 11.0
+offset_top = -49.0
+offset_right = 510.0
+offset_bottom = -14.0
 grow_vertical = 0
 text = "Clique em qualquer lugar para continuar!"
 label_settings = SubResource("LabelSettings_x060g")
@@ -50,5 +51,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 flat = true
+
+[node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("3_4nm0g")]
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
