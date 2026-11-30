@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://csvt7n2rp0866"]
 
-[ext_resource type="Script" uid="uid://biqg3kyruocca" path="res://Scripts/menu_ui.gd" id="1_4vnjm"]
 [ext_resource type="Texture2D" uid="uid://ikt365ocxik1" path="res://Images/UIAssets/RightButton.png" id="1_p8cme"]
 
 [node name="Control" type="Control" unique_id=45175881]
@@ -10,7 +9,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_4vnjm")
 
 [node name="Button" type="Button" parent="." unique_id=571692626]
 layout_mode = 1
@@ -54,55 +52,3 @@ icon = ExtResource("1_p8cme")
 flat = true
 icon_alignment = 1
 expand_icon = true
-
-[node name="Control" type="Control" parent="." unique_id=1520322557]
-layout_mode = 1
-anchors_preset = 13
-anchor_left = 0.5
-anchor_right = 0.5
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Start" type="Button" parent="Control" unique_id=1097417738]
-layout_mode = 1
-anchors_preset = 13
-anchor_left = 0.5
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -187.0
-offset_right = 187.0
-grow_horizontal = 2
-grow_vertical = 2
-pivot_offset = Vector2(136.5, 63)
-flat = true
-
-[node name="creditos" type="Button" parent="Control" unique_id=1899050656]
-layout_mode = 1
-anchors_preset = 13
-anchor_left = 0.5
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -187.0
-offset_right = 187.0
-grow_horizontal = 2
-grow_vertical = 2
-pivot_offset = Vector2(136.5, 63)
-flat = true
-
-[node name="tutorial" type="Button" parent="Control" unique_id=1207935099]
-layout_mode = 1
-anchors_preset = 13
-anchor_left = 0.5
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -187.0
-offset_right = 187.0
-grow_horizontal = 2
-grow_vertical = 2
-pivot_offset = Vector2(136.5, 63)
-flat = true
-
-[connection signal="pressed" from="Control/Start" to="." method="_on_start_pressed"]
-[connection signal="pressed" from="Control/creditos" to="." method="_on_creditos_pressed"]
-[connection signal="pressed" from="Control/tutorial" to="." method="_on_tutorial_pressed"]
