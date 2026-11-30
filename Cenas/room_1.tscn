@@ -3,8 +3,6 @@
 [ext_resource type="ArrayMesh" uid="uid://dfxvhg27lmxc3" path="res://Assets/Parede1.res" id="1_tglcs"]
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="1_uy4n3"]
 [ext_resource type="ArrayMesh" uid="uid://b3clycx2jhand" path="res://Assets/PisoMadeira.res" id="3_bwcd5"]
-[ext_resource type="Material" uid="uid://bfhgc5rjpj66u" path="res://PisoMadeira.tres" id="3_ewfnt"]
-[ext_resource type="PackedScene" uid="uid://bwyqw5skncxtv" path="res://Cenas/painting_frames.tscn" id="4_bwcd5"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
 size = Vector3(58, 4.2147827, 2.0932617)
@@ -31,7 +29,6 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=1333082427]
 transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
-material_override = ExtResource("3_ewfnt")
 mesh = ExtResource("3_bwcd5")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=235273085]
@@ -69,6 +66,3 @@ mesh = ExtResource("1_tglcs")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Leste2" unique_id=761916347]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
 shape = SubResource("BoxShape3D_gjufb")
-
-[node name="PaintingFrames" parent="." unique_id=362503988 instance=ExtResource("4_bwcd5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -3)

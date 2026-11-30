@@ -3,7 +3,6 @@
 [ext_resource type="ArrayMesh" uid="uid://bt0mff5jqbhjx" path="res://Assets/Parede2.res" id="1_h83ob"]
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="2_ttdm0"]
 [ext_resource type="ArrayMesh" uid="uid://cfohdk2lcgc46" path="res://Assets/PisoAzul.res" id="3_ttdm0"]
-[ext_resource type="Material" uid="uid://mt6on2u2ocuh" path="res://Materials/PisoAzul.tres" id="3_xl1l1"]
 [ext_resource type="Texture2D" uid="uid://s0uqmng5x1cx" path="res://assets02_b1d5a4c473fbb0a2c5ed48954c1531c5.jpg" id="4_eo4s3"]
 [ext_resource type="Texture2D" uid="uid://h3poau4jc36d" path="res://assets02_Untitled.png" id="5_xl1l1"]
 [ext_resource type="Texture2D" uid="uid://bkfxkgi88sf0d" path="res://assets02_54ea5473f1038c14ce17da1fb35a4c27.jpg" id="6_vsbeb"]
@@ -394,7 +393,6 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=1333082427]
 transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
-material_override = ExtResource("3_xl1l1")
 mesh = ExtResource("3_ttdm0")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=235273085]
