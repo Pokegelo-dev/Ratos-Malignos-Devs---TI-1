@@ -13,7 +13,7 @@ func _process(delta: float) -> void:
 		var result = space_state.intersect_ray(query)
 
 		if result:
-			const TUTORIAL_SCENE: String = "uid://dfxrvi47p5780"
+			const TUTORIAL_SCENE: String = "res://Cenas/tutorial.tscn"
 			var collider = result.collider
 			if collider == $"../options/start":
 				get_tree().change_scene_to_file(TUTORIAL_SCENE)

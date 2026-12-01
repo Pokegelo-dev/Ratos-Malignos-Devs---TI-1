@@ -3,25 +3,28 @@
 [ext_resource type="Script" uid="uid://8js5w1rmb7le" path="res://Scripts/tutorial.gd" id="1_3hjn2"]
 [ext_resource type="Material" uid="uid://bfhgc5rjpj66u" path="res://PisoMadeira.tres" id="1_qfgdv"]
 [ext_resource type="ArrayMesh" uid="uid://b3clycx2jhand" path="res://Assets/PisoMadeira.res" id="2_e3bl8"]
+[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="2_lkytv"]
 [ext_resource type="ArrayMesh" uid="uid://dfxvhg27lmxc3" path="res://Assets/Parede1.res" id="3_hk3ng"]
+[ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="3_ow8iq"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="4_e3bl8"]
 [ext_resource type="Script" uid="uid://byak8k6oqb86j" path="res://Scripts/Pintor.gd" id="6_lkytv"]
 [ext_resource type="PackedScene" uid="uid://b32pmhyhe8rdl" path="res://Cenas/camera.tscn" id="6_x7rsr"]
 [ext_resource type="Script" uid="uid://qt3xj2ujcaxq" path="res://Scripts/player_input.gd" id="7_njjea"]
-[ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="8_lfiv2"]
 [ext_resource type="Script" uid="uid://bkylajj3lkbdi" path="res://Scripts/player_health_component.gd" id="8_ou6yu"]
-[ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/bala_aero.tscn" id="9_wvw3r"]
 [ext_resource type="ArrayMesh" uid="uid://dpj866ue5wfa4" path="res://Assets/InimigoAzul.res" id="10_mdvqx"]
 [ext_resource type="Script" uid="uid://35w0vw4yhktf" path="res://Scripts/player_shooter.gd" id="10_ow8iq"]
 [ext_resource type="ArrayMesh" uid="uid://cxvkvjnfb573o" path="res://Assets/ProtecaoAzul.res" id="11_5n7x1"]
 [ext_resource type="PackedScene" uid="uid://cw6br4nc4b4l4" path="res://Cenas/bala_branca.tscn" id="11_x2ki4"]
 [ext_resource type="Texture2D" uid="uid://bj2bdmts0dwis" path="res://player_characterTexture.png" id="12_51f8p"]
-[ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="12_fcuw8"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="13_cvpui"]
 [ext_resource type="Script" uid="uid://c7uqttpl7o3cg" path="res://Scripts/mesh_instance_3d.gd" id="13_xicxg"]
 [ext_resource type="Texture2D" uid="uid://cvcwxeao3v6gy" path="res://Images/UIAssets/Container.png" id="14_t2cye"]
 [ext_resource type="Script" uid="uid://ca584c6sfcj8q" path="res://Scripts/player_health_bar.gd" id="15_tci5k"]
+[ext_resource type="Texture2D" uid="uid://bbphabje8j5bx" path="res://Images/UIAssets/ChangeButtonColorful.png" id="20_51f8p"]
+[ext_resource type="Script" uid="uid://cpuo3cqag70p8" path="res://Cenas/inimigo_tutorial.gd" id="20_x2ki4"]
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="21_njjea"]
+[ext_resource type="ArrayMesh" uid="uid://cq8wr2ied85li" path="res://Assets/ProtecaoVermelha.res" id="21_ou6yu"]
+[ext_resource type="ArrayMesh" uid="uid://be8c8b4y6uqyi" path="res://Assets/InimigoVermelho.res" id="22_ow8iq"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_x7rsr"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -34,14 +37,6 @@ sky_material = SubResource("ProceduralSkyMaterial_x7rsr")
 background_mode = 2
 sky = SubResource("Sky_3hjn2")
 glow_enabled = true
-
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_x7rsr"]
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_3hjn2"]
-size = Vector3(58, 4.2147827, 2.0932617)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_r6pgv"]
-size = Vector3(58, 4.2147827, 2.0932617)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tqxan"]
 
@@ -634,8 +629,13 @@ _data = {
 &"Walking": SubResource("Animation_kqjtv")
 }
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
-height = 1.0
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_x7rsr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3hjn2"]
+size = Vector3(58, 4.2147827, 2.0932617)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r6pgv"]
+size = Vector3(58, 4.2147827, 2.0932617)
 
 [sub_resource type="Animation" id="Animation_lkytv"]
 length = 0.001
@@ -663,6 +663,18 @@ tracks/1/keys = {
 "update": 0,
 "values": [1.0]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpotLight3D2:light_energy")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
 
 [sub_resource type="Animation" id="Animation_njjea"]
 resource_name = "enemy_presentation"
@@ -677,7 +689,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 1.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [0.0, 9.888]
+"values": [0.0, 10.0]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -691,6 +703,18 @@ tracks/1/keys = {
 "update": 0,
 "values": [1.0, 0.0]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpotLight3D2:light_energy")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 10.0]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ou6yu"]
 _data = {
@@ -703,8 +727,18 @@ line_spacing = -37.64
 font = ExtResource("21_njjea")
 font_size = 47
 
-[node name="Tutorial" type="Node3D" unique_id=681206411]
+[sub_resource type="LabelSettings" id="LabelSettings_51f8p"]
+font = ExtResource("21_njjea")
+font_size = 26
+
+[sub_resource type="LabelSettings" id="LabelSettings_k0oco"]
+font = ExtResource("21_njjea")
+font_size = 36
+
+[node name="Tutorial" type="Node3D" unique_id=1249816965]
 script = ExtResource("1_3hjn2")
+aero = ExtResource("2_lkytv")
+bruto = ExtResource("3_ow8iq")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1468240268]
 environment = SubResource("Environment_r6pgv")
@@ -714,6 +748,171 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("4_e3bl8")]
+
+[node name="Pintor" type="CharacterBody3D" parent="." unique_id=210426496 groups=["player"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5358644, 22.510502)
+collision_layer = 3
+script = ExtResource("6_lkytv")
+
+[node name="PlayerInput" type="Node" parent="Pintor" unique_id=1499520488 node_paths=PackedStringArray("aim_origin")]
+unique_name_in_owner = true
+script = ExtResource("7_njjea")
+aim_origin = NodePath("..")
+
+[node name="PlayerHealthComponent" type="Node" parent="Pintor" unique_id=1905895788]
+unique_name_in_owner = true
+script = ExtResource("8_ou6yu")
+max_health = 20.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pintor" unique_id=1594894522]
+shape = SubResource("CapsuleShape3D_tqxan")
+
+[node name="HurtBoxPlayer" type="Area3D" parent="Pintor" unique_id=1441490074]
+collision_layer = 18
+collision_mask = 2
+monitoring = false
+script = ExtResource("13_cvpui")
+metadata/_custom_type_script = "uid://bkaax71n3lxy1"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pintor/HurtBoxPlayer" unique_id=190723227]
+shape = SubResource("BoxShape3D_q6n7r")
+
+[node name="PlayerShooter" type="Node3D" parent="Pintor" unique_id=1786420953 node_paths=PackedStringArray("health_component")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.8150396)
+script = ExtResource("10_ow8iq")
+selected_paint = 4
+health_component = NodePath("../PlayerHealthComponent")
+bullet_scene = ExtResource("11_x2ki4")
+
+[node name="player" type="Node3D" parent="Pintor" unique_id=6062003]
+transform = Transform3D(-1.545, 0, -2.332885e-07, 0, 1.545, 0, 2.332885e-07, 0, -1.545, 0, -0.88825697, 0)
+
+[node name="CharacterArmature" type="Node3D" parent="Pintor/player" unique_id=778846411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07690647, 0.4908709, -0.043485936)
+
+[node name="Skeleton3D" type="Skeleton3D" parent="Pintor/player/CharacterArmature" unique_id=699496048]
+bones/0/name = "Root"
+bones/0/parent = -1
+bones/0/rest = Transform3D(0.8085773, -8.0530164e-08, -0.5883898, 0.07695357, -0.99141043, 0.10575128, -0.5833359, -0.13078679, -0.801632, -0.07690645, 0.25670505, 0.043485995)
+bones/0/enabled = true
+bones/0/position = Vector3(-0.07690645, 0.25670505, 0.043485995)
+bones/0/rotation = Quaternion(0.94889677, 0.020274466, -0.3087074, -0.06231925)
+bones/0/scale = Vector3(0.99999994, 0.9999999, 0.9999999)
+bones/1/name = "Foot"
+bones/1/parent = 0
+bones/1/rest = Transform3D(0.8085801, -0.5737071, -0.1306073, -2.1278856e-05, -0.22200406, 0.9750458, -0.58838594, -0.78839993, -0.1795203, 0.0018206462, 0.6978657, 0.0025019413)
+bones/1/enabled = true
+bones/1/position = Vector3(0.0050533134, 0.664725, 0.0064556915)
+bones/1/rotation = Quaternion(-0.73428774, 0.19548993, 0.24039611, 0.60399914)
+bones/1/scale = Vector3(0.9999999, 1, 1)
+bones/2/name = "Foot.001"
+bones/2/parent = 1
+bones/2/rest = Transform3D(1, -7.4220684e-06, -1.8231156e-05, 7.522185e-07, 0.9399216, -0.34139043, 1.9669682e-05, 0.34139046, 0.9399215, 2.2908457e-09, 0.32687187, 7.4504185e-09)
+bones/2/enabled = true
+bones/2/position = Vector3(2.2908457e-09, 0.32687187, 7.4504185e-09)
+bones/2/rotation = Quaternion(0.11622161, 0.0067460323, -0.0017711588, 0.9931988)
+bones/2/scale = Vector3(1, 1, 0.9999999)
+bones/3/name = "Body"
+bones/3/parent = 0
+bones/3/rest = Transform3D(0.80755633, 0.0014950809, -0.5897888, 0.0027593323, -0.9999956, 0.0012432279, -0.58978426, -0.0026313995, -0.8075566, 0.015235339, 0.57890964, 0.023656307)
+bones/3/enabled = true
+bones/3/position = Vector3(0.016451504, 0.56324154, 0.025327586)
+bones/3/rotation = Quaternion(0.93185353, -0.005946562, -0.36278415, 0.0011930324)
+bones/3/scale = Vector3(1.0000001, 1.0000002, 1)
+bones/4/name = "Arm-L"
+bones/4/parent = 3
+bones/4/rest = Transform3D(-0.35118893, 0.9339157, -0.06684075, -0.92177373, -0.3573847, -0.15036277, -0.16431402, 0.008806313, 0.9863686, 0.29249835, 0.5443705, -0.031237992)
+bones/4/enabled = true
+bones/4/position = Vector3(0.29249835, 0.5443705, -0.031237992)
+bones/4/rotation = Quaternion(0.12356831, -0.113880076, -0.80493855, 0.569066)
+bones/4/scale = Vector3(0.9999998, 0.9999999, 0.9999998)
+bones/5/name = "Arm-L.001"
+bones/5/parent = 4
+bones/5/rest = Transform3D(0.8762868, 0.4791035, -0.050805636, -0.47501618, 0.8415291, -0.25727096, -0.080505, 0.24957664, 0.96500283, -8.195639e-08, 0.3287487, 3.7252903e-09)
+bones/5/enabled = true
+bones/5/position = Vector3(-8.195639e-08, 0.3287487, 3.7252903e-09)
+bones/5/rotation = Quaternion(0.12898965, 0.00884038, -0.23459616, 0.9634564)
+bones/5/scale = Vector3(1, 0.99999994, 1)
+bones/6/name = "Brush_2"
+bones/6/parent = 5
+bones/6/rest = Transform3D(0.72833246, -0.41505727, 0.5452149, 0.13653424, -0.69181406, -0.7090502, 0.67148364, 0.5908648, -0.44720113, 7.4505806e-08, 0.22266456, -2.2351742e-08)
+bones/6/enabled = true
+bones/6/position = Vector3(7.4505806e-08, 0.22266456, -2.2351742e-08)
+bones/6/rotation = Quaternion(0.7188933, -0.13338526, 0.33350497, 0.5951263)
+bones/6/scale = Vector3(1, 1.0000002, 1.0000001)
+bones/7/name = "Arm-L.002"
+bones/7/parent = 4
+bones/7/rest = Transform3D(-0.35344425, -0.8909691, -0.28504622, 0.93291026, -0.35818368, -0.037190855, -0.06896302, -0.27906746, 0.9577919, -8.195639e-08, 0.3287487, 3.7252903e-09)
+bones/7/enabled = true
+bones/7/position = Vector3(-8.195639e-08, 0.3287487, 3.7252903e-09)
+bones/7/rotation = Quaternion(-0.108336866, -0.096783996, 0.8169181, 0.5581586)
+bones/7/scale = Vector3(1.0000001, 1, 0.99999994)
+bones/8/name = "Arm-R"
+bones/8/parent = 3
+bones/8/rest = Transform3D(-0.24006888, -0.9215595, -0.3051144, 0.5506347, -0.38812274, 0.73902774, -0.7994799, 0.009411026, 0.60061896, -0.28139564, 0.5427881, -0.030244201)
+bones/8/enabled = true
+bones/8/position = Vector3(-0.28139564, 0.5427881, -0.030244201)
+bones/8/rotation = Quaternion(-0.34128004, 0.11778779, 0.7170557, 0.59622574)
+bones/8/scale = Vector3(0.9999998, 0.9999999, 0.99999994)
+bones/9/name = "Arm-R.001"
+bones/9/parent = 8
+bones/9/rest = Transform3D(0.7338237, -0.48368675, -0.47702193, 0.584872, 0.80702776, 0.08143074, 0.345583, -0.33875257, 0.87511086, -7.450581e-09, 0.33574876, 3.7252903e-09)
+bones/9/enabled = true
+bones/9/position = Vector3(-7.450581e-09, 0.33574876, 3.7252903e-09)
+bones/9/rotation = Quaternion(-0.15810992, -0.2560454, 0.17541873, 0.93737423)
+bones/9/scale = Vector3(1, 1, 0.99999994)
+bones/10/name = "Head"
+bones/10/parent = 3
+bones/10/rest = Transform3D(0.9999947, -0.0029744748, 0.0013271571, 0.002756811, 0.98993886, 0.14146905, -0.0017346006, -0.14146464, 0.9899418, -0.00024560298, 0.6632784, -0.009803176)
+bones/10/enabled = true
+bones/10/position = Vector3(-0.00024560298, 0.6632784, -0.009803176)
+bones/10/rotation = Quaternion(0.004250046, -0.023799594, -0.009441517, 0.9996631)
+bones/10/scale = Vector3(1, 1, 0.99999994)
+
+[node name="Brush" type="MeshInstance3D" parent="Pintor/player/CharacterArmature/Skeleton3D" unique_id=1787695404]
+material_override = SubResource("StandardMaterial3D_0xyuf")
+mesh = SubResource("ArrayMesh_q3aem")
+skin = SubResource("Skin_uhjyo")
+skeleton = NodePath("..")
+
+[node name="Character" type="MeshInstance3D" parent="Pintor/player/CharacterArmature/Skeleton3D" unique_id=159784818]
+mesh = SubResource("ArrayMesh_kej7j")
+skin = SubResource("Skin_uhjyo")
+skeleton = NodePath("..")
+script = ExtResource("13_xicxg")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Pintor/player" unique_id=1857514226]
+libraries/ = SubResource("AnimationLibrary_v6m32")
+
+[node name="TextureRect" type="TextureRect" parent="Pintor" unique_id=793292760]
+offset_left = 107.73103
+offset_top = 7.410343
+offset_right = 540.731
+offset_bottom = 141.41034
+rotation = 1.5707964
+scale = Vector2(0.93342304, 0.93342304)
+texture = ExtResource("14_t2cye")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="PlayerHealthBar" type="Control" parent="Pintor/TextureRect" unique_id=417620307 node_paths=PackedStringArray("health_component")]
+show_behind_parent = true
+layout_mode = 1
+anchor_left = 0.098000005
+anchor_top = 0.72300005
+anchor_right = 0.098000005
+anchor_bottom = 0.72300005
+offset_left = -0.49309158
+offset_top = -80.8788
+offset_right = 375.1596
+offset_bottom = 7.4049377
+grow_vertical = 2
+scale = Vector2(0.9206897, 0.9206897)
+script = ExtResource("15_tci5k")
+health_component = NodePath("../../PlayerHealthComponent")
+background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
+metadata/_custom_type_script = "uid://ca584c6sfcj8q"
 
 [node name="world" type="Node3D" parent="." unique_id=1930218360]
 
@@ -771,220 +970,21 @@ mesh = ExtResource("3_hk3ng")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.087, 0)
 shape = SubResource("BoxShape3D_r6pgv")
 
-[node name="Pintor" type="CharacterBody3D" parent="." unique_id=210426496 groups=["player"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3731537, 22.510271)
-collision_layer = 3
-script = ExtResource("6_lkytv")
-GameOverScene = "uid://lw02f7hus558"
-
-[node name="PlayerInput" type="Node" parent="Pintor" unique_id=1499520488 node_paths=PackedStringArray("aim_origin")]
-unique_name_in_owner = true
-script = ExtResource("7_njjea")
-aim_origin = NodePath("..")
-
-[node name="PlayerHealthComponent" type="Node" parent="Pintor" unique_id=1905895788]
-unique_name_in_owner = true
-script = ExtResource("8_ou6yu")
-max_health = 20.0
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Pintor" unique_id=1594894522]
-shape = SubResource("CapsuleShape3D_tqxan")
-
-[node name="HurtBoxPlayer" type="Area3D" parent="Pintor" unique_id=1441490074]
-collision_layer = 18
-collision_mask = 2
-monitoring = false
-script = ExtResource("13_cvpui")
-metadata/_custom_type_script = "uid://bkaax71n3lxy1"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Pintor/HurtBoxPlayer" unique_id=190723227]
-shape = SubResource("BoxShape3D_q6n7r")
-
-[node name="PlayerShooter" type="Node3D" parent="Pintor" unique_id=1786420953 node_paths=PackedStringArray("health_component")]
-unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.8150396)
-script = ExtResource("10_ow8iq")
-selected_paint = 4
-health_component = NodePath("../PlayerHealthComponent")
-bullet_scene = ExtResource("11_x2ki4")
-
-[node name="player" type="Node3D" parent="Pintor" unique_id=6062003]
-transform = Transform3D(-1.545, 0, -2.332885e-07, 0, 1.545, 0, 2.332885e-07, 0, -1.545, 0, -0.88825697, 0)
-
-[node name="CharacterArmature" type="Node3D" parent="Pintor/player" unique_id=778846411]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07690647, 0.4908709, -0.043485936)
-
-[node name="Skeleton3D" type="Skeleton3D" parent="Pintor/player/CharacterArmature" unique_id=699496048]
-bones/0/name = "Root"
-bones/0/parent = -1
-bones/0/rest = Transform3D(0.8085773, -8.0530164e-08, -0.5883898, 0.07695357, -0.99141043, 0.10575128, -0.5833359, -0.13078679, -0.801632, -0.07690645, 0.25670505, 0.043485995)
-bones/0/enabled = true
-bones/0/position = Vector3(-0.07690645, 0.25670505, 0.043485995)
-bones/0/rotation = Quaternion(0.94889677, 0.020274466, -0.3087074, -0.06231925)
-bones/0/scale = Vector3(0.99999994, 0.9999999, 0.9999999)
-bones/1/name = "Foot"
-bones/1/parent = 0
-bones/1/rest = Transform3D(0.8085801, -0.5737071, -0.1306073, -2.1278856e-05, -0.22200406, 0.9750458, -0.58838594, -0.78839993, -0.1795203, 0.0018206462, 0.6978657, 0.0025019413)
-bones/1/enabled = true
-bones/1/position = Vector3(0.0018206456, 0.6978659, 0.0025019282)
-bones/1/rotation = Quaternion(-0.743321, 0.19296116, 0.24181789, 0.593097)
-bones/1/scale = Vector3(0.9999999, 1, 1)
-bones/2/name = "Foot.001"
-bones/2/parent = 1
-bones/2/rest = Transform3D(1, -7.4220684e-06, -1.8231156e-05, 7.522185e-07, 0.9399216, -0.34139043, 1.9669682e-05, 0.34139046, 0.9399215, 2.2908457e-09, 0.32687187, 7.4504185e-09)
-bones/2/enabled = true
-bones/2/position = Vector3(2.2908457e-09, 0.32687187, 7.4504185e-09)
-bones/2/rotation = Quaternion(0.17331825, -9.620813e-06, 2.0749746e-06, 0.9848659)
-bones/2/scale = Vector3(1, 1, 0.9999999)
-bones/3/name = "Body"
-bones/3/parent = 0
-bones/3/rest = Transform3D(0.80755633, 0.0014950809, -0.5897888, 0.0027593323, -0.9999956, 0.0012432279, -0.58978426, -0.0026313995, -0.8075566, 0.015235339, 0.57890964, 0.023656307)
-bones/3/enabled = true
-bones/3/position = Vector3(0.015235341, 0.5789097, 0.023656307)
-bones/3/rotation = Quaternion(0.950672, 0.0011187916, -0.31019446, -0.0010189146)
-bones/3/scale = Vector3(1.0000001, 1.0000002, 1)
-bones/4/name = "Arm-L"
-bones/4/parent = 3
-bones/4/rest = Transform3D(-0.35118893, 0.9339157, -0.06684075, -0.92177373, -0.3573847, -0.15036277, -0.16431402, 0.008806313, 0.9863686, 0.29249835, 0.5443705, -0.031237992)
-bones/4/enabled = true
-bones/4/position = Vector3(0.29249835, 0.5443705, -0.031237992)
-bones/4/rotation = Quaternion(0.070404135, 0.043114655, -0.820814, 0.565198)
-bones/4/scale = Vector3(0.9999998, 0.9999999, 0.9999998)
-bones/5/name = "Arm-L.001"
-bones/5/parent = 4
-bones/5/rest = Transform3D(0.8762868, 0.4791035, -0.050805636, -0.47501618, 0.8415291, -0.25727096, -0.080505, 0.24957664, 0.96500283, -8.195639e-08, 0.3287487, 3.7252903e-09)
-bones/5/enabled = true
-bones/5/position = Vector3(-8.195639e-08, 0.3287487, 3.7252903e-09)
-bones/5/rotation = Quaternion(0.13205573, 0.0077379667, -0.24858946, 0.9595336)
-bones/5/scale = Vector3(1, 0.99999994, 1)
-bones/6/name = "Brush_2"
-bones/6/parent = 5
-bones/6/rest = Transform3D(0.72833246, -0.41505727, 0.5452149, 0.13653424, -0.69181406, -0.7090502, 0.67148364, 0.5908648, -0.44720113, 7.4505806e-08, 0.22266456, -2.2351742e-08)
-bones/6/enabled = true
-bones/6/position = Vector3(7.4505806e-08, 0.22266456, -2.2351742e-08)
-bones/6/rotation = Quaternion(0.8466623, -0.08224148, 0.35926327, 0.3838352)
-bones/6/scale = Vector3(1, 1.0000002, 1.0000001)
-bones/7/name = "Arm-L.002"
-bones/7/parent = 4
-bones/7/rest = Transform3D(-0.35344425, -0.8909691, -0.28504622, 0.93291026, -0.35818368, -0.037190855, -0.06896302, -0.27906746, 0.9577919, -8.195639e-08, 0.3287487, 3.7252903e-09)
-bones/7/enabled = true
-bones/7/position = Vector3(-8.195639e-08, 0.3287487, 3.7252903e-09)
-bones/7/rotation = Quaternion(-0.108336866, -0.096783996, 0.8169181, 0.5581586)
-bones/7/scale = Vector3(1.0000001, 1, 0.99999994)
-bones/8/name = "Arm-R"
-bones/8/parent = 3
-bones/8/rest = Transform3D(-0.24006888, -0.9215595, -0.3051144, 0.5506347, -0.38812274, 0.73902774, -0.7994799, 0.009411026, 0.60061896, -0.28139564, 0.5427881, -0.030244201)
-bones/8/enabled = true
-bones/8/position = Vector3(-0.28139564, 0.5427881, -0.030244201)
-bones/8/rotation = Quaternion(-0.3699442, 0.2506627, 0.74646014, 0.4930586)
-bones/8/scale = Vector3(0.9999998, 0.9999999, 0.99999994)
-bones/9/name = "Arm-R.001"
-bones/9/parent = 8
-bones/9/rest = Transform3D(0.7338237, -0.48368675, -0.47702193, 0.584872, 0.80702776, 0.08143074, 0.345583, -0.33875257, 0.87511086, -7.450581e-09, 0.33574876, 3.7252903e-09)
-bones/9/enabled = true
-bones/9/position = Vector3(-7.450581e-09, 0.33574876, 3.7252903e-09)
-bones/9/rotation = Quaternion(-0.113671675, -0.22253832, 0.28907594, 0.92411613)
-bones/9/scale = Vector3(1, 1, 0.99999994)
-bones/10/name = "Head"
-bones/10/parent = 3
-bones/10/rest = Transform3D(0.9999947, -0.0029744748, 0.0013271571, 0.002756811, 0.98993886, 0.14146905, -0.0017346006, -0.14146464, 0.9899418, -0.00024560298, 0.6632784, -0.009803176)
-bones/10/enabled = true
-bones/10/position = Vector3(-0.00024560298, 0.6632784, -0.009803176)
-bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748135)
-bones/10/scale = Vector3(1, 1, 0.99999994)
-
-[node name="Brush" type="MeshInstance3D" parent="Pintor/player/CharacterArmature/Skeleton3D" unique_id=1787695404]
-transform = Transform3D(0.99999964, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
-material_override = SubResource("StandardMaterial3D_0xyuf")
-mesh = SubResource("ArrayMesh_q3aem")
-skin = SubResource("Skin_uhjyo")
-skeleton = NodePath("..")
-
-[node name="Character" type="MeshInstance3D" parent="Pintor/player/CharacterArmature/Skeleton3D" unique_id=159784818]
-mesh = SubResource("ArrayMesh_kej7j")
-skin = SubResource("Skin_uhjyo")
-skeleton = NodePath("..")
-script = ExtResource("13_xicxg")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Pintor/player" unique_id=1857514226]
-libraries/ = SubResource("AnimationLibrary_v6m32")
-
-[node name="TextureRect" type="TextureRect" parent="Pintor" unique_id=793292760]
-offset_left = 107.73103
-offset_top = 7.410343
-offset_right = 540.731
-offset_bottom = 141.41034
-rotation = 1.5707964
-scale = Vector2(0.93342304, 0.93342304)
-texture = ExtResource("14_t2cye")
-expand_mode = 1
-stretch_mode = 4
-
-[node name="PlayerHealthBar" type="Control" parent="Pintor/TextureRect" unique_id=417620307 node_paths=PackedStringArray("health_component")]
-show_behind_parent = true
-layout_mode = 1
-anchor_left = 0.098000005
-anchor_top = 0.72300005
-anchor_right = 0.098000005
-anchor_bottom = 0.72300005
-offset_left = -0.49309158
-offset_top = -80.8788
-offset_right = 375.1596
-offset_bottom = 7.4049377
-grow_vertical = 2
-scale = Vector2(0.9206897, 0.9206897)
-script = ExtResource("15_tci5k")
-health_component = NodePath("../../PlayerHealthComponent")
-background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
-metadata/_custom_type_script = "uid://ca584c6sfcj8q"
-
 [node name="Camera3D" parent="." unique_id=1577347782 instance=ExtResource("6_x7rsr")]
 transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 2.9743633, 24.29618)
-
-[node name="AeroEnemy" type="CharacterBody3D" parent="." unique_id=1222600723 node_paths=PackedStringArray("look_pivot")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13751698, 0)
-script = ExtResource("8_lfiv2")
-look_pivot = NodePath("LookPivot")
-projectile_scene = ExtResource("9_wvw3r")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="AeroEnemy" unique_id=212609236]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5223552, 0)
-shape = SubResource("CapsuleShape3D_d8llj")
-
-[node name="LookPivot" type="Node3D" parent="AeroEnemy" unique_id=1736000083]
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="AeroEnemy/LookPivot" unique_id=305638797]
-mesh = ExtResource("10_mdvqx")
-
-[node name="Muzzle" type="Marker3D" parent="AeroEnemy/LookPivot" unique_id=693359797]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8759351, 0.47870862)
-
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="AeroEnemy/LookPivot" unique_id=369668536]
-mesh = ExtResource("11_5n7x1")
-
-[node name="HealthComponent" type="Node" parent="AeroEnemy" unique_id=517034327]
-script = ExtResource("12_fcuw8")
-metadata/_custom_type_script = "uid://b8pgtrpw4w81s"
-
-[node name="HurtBox" type="Area3D" parent="AeroEnemy" unique_id=1468203571]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-collision_layer = 2
-collision_mask = 0
-monitoring = false
-script = ExtResource("13_cvpui")
-metadata/_custom_type_script = "uid://bkaax71n3lxy1"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="AeroEnemy/HurtBox" unique_id=903715264]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
-shape = SubResource("CapsuleShape3D_d8llj")
-
-[node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="AeroEnemy" unique_id=1099978886]
+current = true
 
 [node name="enemy_presentation" type="Timer" parent="." unique_id=1030898049]
 one_shot = true
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1979003773]
-transform = Transform3D(1, 0, 0, 0, 0.30000782, 0.95393676, 0, -0.95393676, 0.30000782, 0, 3.7496667, 0.8555298)
+transform = Transform3D(1, 0, 0, 0, 0.30000782, 0.95393676, 0, -0.95393676, 0.30000782, -2.885728, 3.7496667, 0.8555298)
+light_energy = 0.0
+shadow_enabled = true
+spot_angle = 29.531246
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1444495253]
+transform = Transform3D(1, 0, 0, 0, 0.30000782, 0.95393676, 0, -0.95393676, 0.30000782, 2.949232, 3.7496667, 0.8555298)
 light_energy = 0.0
 shadow_enabled = true
 spot_angle = 29.531246
@@ -1001,8 +1001,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+metadata/_edit_use_anchors_ = true
 
-[node name="Label" type="Label" parent="CanvasLayer/Control" unique_id=1643355027]
+[node name="tutorial_tiro" type="Label" parent="CanvasLayer/Control" unique_id=1643355027]
 visible = false
 custom_minimum_size = Vector2(1.715, 0.955)
 layout_mode = 1
@@ -1019,20 +1020,162 @@ grow_horizontal = 0
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("21_njjea")
 theme_override_font_sizes/font_size = 31
-text = "Ahhhh, um inimigo!
-para poder acertá-lo, você precisa primeiro receber a tinta dele."
+text = "AHHHH INIMIGOS!!!!
+para poder derrotá-los, você precisa primeiro receber suas tintas e acertá-los com tintas diferentes."
 label_settings = SubResource("LabelSettings_ayasy")
 horizontal_alignment = 2
 autowrap_mode = 2
 
-[node name="Timer" type="Timer" parent="." unique_id=927032507]
+[node name="Button" type="Button" parent="CanvasLayer/Control" unique_id=1059327388]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="tutorial_mov_keyboard" type="Label" parent="CanvasLayer/Control" unique_id=268521161]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -94.5
+offset_top = -46.0
+offset_right = 94.5
+offset_bottom = -23.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Use WASD para se mover"
+label_settings = SubResource("LabelSettings_51f8p")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="LabelExitInstruction" type="Label" parent="CanvasLayer/Control" unique_id=158871721]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 33.0
+offset_right = 20.0
+offset_bottom = 56.0
+grow_horizontal = 2
+text = "Clique na tela para continuar"
+label_settings = SubResource("LabelSettings_k0oco")
+horizontal_alignment = 1
+
+[node name="LabelChangeInstMobile" type="Label" parent="CanvasLayer/Control" unique_id=1950791348]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 33.0
+offset_right = 20.0
+offset_bottom = 56.0
+grow_horizontal = 2
+text = "Use         para trocar de tinta"
+label_settings = SubResource("LabelSettings_k0oco")
+horizontal_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/LabelChangeInstMobile" unique_id=853550752]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.133
+anchor_top = 0.05
+anchor_right = 0.32500002
+anchor_bottom = 0.933
+offset_left = 2.9449997
+offset_top = 1.0
+offset_right = -8.375008
+offset_bottom = 1.0199966
+texture = ExtResource("20_51f8p")
+expand_mode = 1
+
+[node name="LabelChangeInstKeyb" type="Label" parent="CanvasLayer/Control" unique_id=846755710]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 33.0
+offset_right = 20.0
+offset_bottom = 56.0
+grow_horizontal = 2
+text = "Use Scroll ou     para trocar atinta"
+label_settings = SubResource("LabelSettings_k0oco")
+horizontal_alignment = 1
+
+[node name="LabelChangeInstKeyb2" type="Label" parent="CanvasLayer/Control/LabelChangeInstKeyb" unique_id=477349252]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.43
+anchor_top = 0.48700002
+anchor_right = 0.43
+anchor_bottom = 0.48700002
+offset_left = 38.62999
+offset_top = -20.499
+offset_right = 79.62999
+offset_bottom = 56.501
+grow_horizontal = 2
+rotation = 1.5707964
+text = "< >"
+label_settings = SubResource("LabelSettings_k0oco")
+horizontal_alignment = 1
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1447904815]
+script = ExtResource("20_x2ki4")
+
+[node name="aero" type="Node3D" parent="Node3D" unique_id=1096390247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.892709, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D/aero" unique_id=305638797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13751698, 0)
+mesh = ExtResource("10_mdvqx")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Node3D/aero" unique_id=369668536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13751698, 0)
+mesh = ExtResource("11_5n7x1")
+
+[node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="Node3D/aero/MeshInstance3D2" unique_id=43535423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13751698, 0)
+
+[node name="bruto" type="Node3D" parent="Node3D" unique_id=1748865397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.012587, 0, 0)
+
+[node name="PorFora" type="MeshInstance3D" parent="Node3D/bruto" unique_id=219547478]
+transform = Transform3D(1.163689, 0, 0, 0, 1.0888834, 0, 0, 0, 1, 0, 0.12640274, 0)
+mesh = ExtResource("21_ou6yu")
+
+[node name="PorDentro" type="MeshInstance3D" parent="Node3D/bruto" unique_id=592212593]
+transform = Transform3D(1.0869918, 0, 0, 0, 1.1780133, 0, 0, 0, 1, 0, 0.0546664, 0)
+mesh = ExtResource("22_ow8iq")
+
+[node name="TimerStopped" type="Timer" parent="." unique_id=1862887708]
+wait_time = 5.0
 one_shot = true
+autostart = true
+
+[node name="TimerInstructions" type="Timer" parent="." unique_id=542974617]
+wait_time = 7.0
+one_shot = true
+
+[node name="TimerChange" type="Timer" parent="." unique_id=2063994899]
 
 [connection signal="health_depleted" from="Pintor/PlayerHealthComponent" to="Pintor" method="_on_player_health_depleted"]
 [connection signal="overload_changed" from="Pintor/PlayerHealthComponent" to="Pintor/PlayerShooter" method="_on_player_health_component_overload_changed"]
 [connection signal="body_entered" from="Pintor/HurtBoxPlayer" to="Pintor" method="_on_hurt_box_body_entered"]
 [connection signal="damage_received" from="Pintor/HurtBoxPlayer" to="Pintor" method="_on_hurt_box_damage_received"]
-[connection signal="damage_received" from="AeroEnemy/HurtBox" to="AeroEnemy" method="_on_hurt_box_damage_received"]
-[connection signal="screen_entered" from="AeroEnemy/VisibleOnScreenNotifier3D" to="." method="_on_visible_on_screen_notifier_3d_screen_entered"]
 [connection signal="timeout" from="enemy_presentation" to="." method="_on_enemy_presentation_timeout"]
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="CanvasLayer/Control/Button" to="." method="_on_button_pressed"]
+[connection signal="screen_entered" from="Node3D/aero/MeshInstance3D2/VisibleOnScreenNotifier3D" to="." method="_on_visible_on_screen_notifier_3d_screen_entered"]
+[connection signal="timeout" from="TimerStopped" to="." method="_on_timer_stopped_timeout"]
+[connection signal="timeout" from="TimerInstructions" to="." method="_on_timer_instructions_timeout"]
