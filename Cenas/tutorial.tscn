@@ -3,25 +3,27 @@
 [ext_resource type="Script" uid="uid://8js5w1rmb7le" path="res://Scripts/tutorial.gd" id="1_3hjn2"]
 [ext_resource type="Material" uid="uid://bfhgc5rjpj66u" path="res://PisoMadeira.tres" id="1_qfgdv"]
 [ext_resource type="ArrayMesh" uid="uid://b3clycx2jhand" path="res://Assets/PisoMadeira.res" id="2_e3bl8"]
+[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="2_x2ki4"]
+[ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="3_51f8p"]
 [ext_resource type="ArrayMesh" uid="uid://dfxvhg27lmxc3" path="res://Assets/Parede1.res" id="3_hk3ng"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="4_e3bl8"]
 [ext_resource type="Script" uid="uid://byak8k6oqb86j" path="res://Scripts/Pintor.gd" id="6_lkytv"]
 [ext_resource type="PackedScene" uid="uid://b32pmhyhe8rdl" path="res://Cenas/camera.tscn" id="6_x7rsr"]
 [ext_resource type="Script" uid="uid://qt3xj2ujcaxq" path="res://Scripts/player_input.gd" id="7_njjea"]
-[ext_resource type="Script" uid="uid://uor0oj7xl6fi" path="res://Scripts/inimigo.gd" id="8_lfiv2"]
 [ext_resource type="Script" uid="uid://bkylajj3lkbdi" path="res://Scripts/player_health_component.gd" id="8_ou6yu"]
-[ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/bala_aero.tscn" id="9_wvw3r"]
 [ext_resource type="ArrayMesh" uid="uid://dpj866ue5wfa4" path="res://Assets/InimigoAzul.res" id="10_mdvqx"]
 [ext_resource type="Script" uid="uid://35w0vw4yhktf" path="res://Scripts/player_shooter.gd" id="10_ow8iq"]
 [ext_resource type="ArrayMesh" uid="uid://cxvkvjnfb573o" path="res://Assets/ProtecaoAzul.res" id="11_5n7x1"]
 [ext_resource type="PackedScene" uid="uid://cw6br4nc4b4l4" path="res://Cenas/bala_branca.tscn" id="11_x2ki4"]
 [ext_resource type="Texture2D" uid="uid://bj2bdmts0dwis" path="res://player_characterTexture.png" id="12_51f8p"]
-[ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="12_fcuw8"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="13_cvpui"]
 [ext_resource type="Script" uid="uid://c7uqttpl7o3cg" path="res://Scripts/mesh_instance_3d.gd" id="13_xicxg"]
 [ext_resource type="Texture2D" uid="uid://cvcwxeao3v6gy" path="res://Images/UIAssets/Container.png" id="14_t2cye"]
 [ext_resource type="Script" uid="uid://ca584c6sfcj8q" path="res://Scripts/player_health_bar.gd" id="15_tci5k"]
+[ext_resource type="Texture2D" uid="uid://bbphabje8j5bx" path="res://Images/UIAssets/ChangeButtonColorful.png" id="18_ow8iq"]
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="21_njjea"]
+[ext_resource type="ArrayMesh" uid="uid://be8c8b4y6uqyi" path="res://Assets/InimigoVermelho.res" id="21_ou6yu"]
+[ext_resource type="ArrayMesh" uid="uid://cq8wr2ied85li" path="res://Assets/ProtecaoVermelha.res" id="22_ow8iq"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_x7rsr"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -34,14 +36,6 @@ sky_material = SubResource("ProceduralSkyMaterial_x7rsr")
 background_mode = 2
 sky = SubResource("Sky_3hjn2")
 glow_enabled = true
-
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_x7rsr"]
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_3hjn2"]
-size = Vector3(58, 4.2147827, 2.0932617)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_r6pgv"]
-size = Vector3(58, 4.2147827, 2.0932617)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tqxan"]
 
@@ -634,8 +628,13 @@ _data = {
 &"Walking": SubResource("Animation_kqjtv")
 }
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
-height = 1.0
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_x7rsr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3hjn2"]
+size = Vector3(58, 4.2147827, 2.0932617)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r6pgv"]
+size = Vector3(58, 4.2147827, 2.0932617)
 
 [sub_resource type="Animation" id="Animation_lkytv"]
 length = 0.001
@@ -663,6 +662,18 @@ tracks/1/keys = {
 "update": 0,
 "values": [1.0]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpotLight3D2:light_energy")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
 
 [sub_resource type="Animation" id="Animation_njjea"]
 resource_name = "enemy_presentation"
@@ -677,7 +688,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 1.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [0.0, 9.888]
+"values": [0.0, 10.0]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -691,6 +702,18 @@ tracks/1/keys = {
 "update": 0,
 "values": [1.0, 0.0]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpotLight3D2:light_energy")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 10.0]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ou6yu"]
 _data = {
@@ -703,8 +726,30 @@ line_spacing = -37.64
 font = ExtResource("21_njjea")
 font_size = 47
 
+[sub_resource type="LabelSettings" id="LabelSettings_hwocf"]
+font = ExtResource("21_njjea")
+font_size = 26
+
+[sub_resource type="LabelSettings" id="LabelSettings_fnnkv"]
+font = ExtResource("21_njjea")
+font_size = 36
+
+[sub_resource type="LabelSettings" id="LabelSettings_8n74j"]
+font = ExtResource("21_njjea")
+font_size = 36
+
+[sub_resource type="LabelSettings" id="LabelSettings_nv6s7"]
+font = ExtResource("21_njjea")
+font_size = 36
+
+[sub_resource type="LabelSettings" id="LabelSettings_sqkju"]
+font = ExtResource("21_njjea")
+font_size = 36
+
 [node name="Tutorial" type="Node3D" unique_id=681206411]
 script = ExtResource("1_3hjn2")
+aero = ExtResource("2_x2ki4")
+bruto = ExtResource("3_51f8p")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1468240268]
 environment = SubResource("Environment_r6pgv")
@@ -714,62 +759,6 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("4_e3bl8")]
-
-[node name="world" type="Node3D" parent="." unique_id=1930218360]
-
-[node name="floor" type="StaticBody3D" parent="world" unique_id=1695463268]
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="world/floor" unique_id=1027175080]
-transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
-material_override = ExtResource("1_qfgdv")
-mesh = ExtResource("2_e3bl8")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="world/floor" unique_id=1003197814]
-shape = SubResource("WorldBoundaryShape3D_x7rsr")
-
-[node name="Parede_Sul" type="StaticBody3D" parent="world" unique_id=919402260]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 29)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="world/Parede_Sul" unique_id=329161174]
-transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
-mesh = ExtResource("3_hk3ng")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="world/Parede_Sul" unique_id=214821307]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
-shape = SubResource("BoxShape3D_3hjn2")
-
-[node name="Parede_Leste" type="StaticBody3D" parent="world" unique_id=818307285]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 0, 0)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="world/Parede_Leste" unique_id=1443987671]
-transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
-mesh = ExtResource("3_hk3ng")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="world/Parede_Leste" unique_id=1996336619]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
-shape = SubResource("BoxShape3D_3hjn2")
-
-[node name="Parede_Oeste" type="StaticBody3D" parent="world" unique_id=44245368]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10, 0, 0)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="world/Parede_Oeste" unique_id=1375047321]
-transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
-mesh = ExtResource("3_hk3ng")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="world/Parede_Oeste" unique_id=1570764380]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
-shape = SubResource("BoxShape3D_3hjn2")
-
-[node name="Parede_Norte" type="StaticBody3D" parent="world" unique_id=1049549707]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -29)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="world/Parede_Norte" unique_id=1043013914]
-transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
-mesh = ExtResource("3_hk3ng")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="world/Parede_Norte" unique_id=2101556403]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.087, 0)
-shape = SubResource("BoxShape3D_r6pgv")
 
 [node name="Pintor" type="CharacterBody3D" parent="." unique_id=210426496 groups=["player"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3731537, 22.510271)
@@ -938,53 +927,76 @@ health_component = NodePath("../../PlayerHealthComponent")
 background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
 metadata/_custom_type_script = "uid://ca584c6sfcj8q"
 
+[node name="world" type="Node3D" parent="." unique_id=1930218360]
+
+[node name="floor" type="StaticBody3D" parent="world" unique_id=1695463268]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="world/floor" unique_id=1027175080]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
+material_override = ExtResource("1_qfgdv")
+mesh = ExtResource("2_e3bl8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="world/floor" unique_id=1003197814]
+shape = SubResource("WorldBoundaryShape3D_x7rsr")
+
+[node name="Parede_Sul" type="StaticBody3D" parent="world" unique_id=919402260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 29)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="world/Parede_Sul" unique_id=329161174]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("3_hk3ng")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="world/Parede_Sul" unique_id=214821307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
+shape = SubResource("BoxShape3D_3hjn2")
+
+[node name="Parede_Leste" type="StaticBody3D" parent="world" unique_id=818307285]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="world/Parede_Leste" unique_id=1443987671]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("3_hk3ng")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="world/Parede_Leste" unique_id=1996336619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
+shape = SubResource("BoxShape3D_3hjn2")
+
+[node name="Parede_Oeste" type="StaticBody3D" parent="world" unique_id=44245368]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="world/Parede_Oeste" unique_id=1375047321]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("3_hk3ng")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="world/Parede_Oeste" unique_id=1570764380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
+shape = SubResource("BoxShape3D_3hjn2")
+
+[node name="Parede_Norte" type="StaticBody3D" parent="world" unique_id=1049549707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -29)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="world/Parede_Norte" unique_id=1043013914]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("3_hk3ng")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="world/Parede_Norte" unique_id=2101556403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.087, 0)
+shape = SubResource("BoxShape3D_r6pgv")
+
 [node name="Camera3D" parent="." unique_id=1577347782 instance=ExtResource("6_x7rsr")]
 transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 2.9743633, 24.29618)
-
-[node name="AeroEnemy" type="CharacterBody3D" parent="." unique_id=1222600723 node_paths=PackedStringArray("look_pivot")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13751698, 0)
-script = ExtResource("8_lfiv2")
-look_pivot = NodePath("LookPivot")
-projectile_scene = ExtResource("9_wvw3r")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="AeroEnemy" unique_id=212609236]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5223552, 0)
-shape = SubResource("CapsuleShape3D_d8llj")
-
-[node name="LookPivot" type="Node3D" parent="AeroEnemy" unique_id=1736000083]
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="AeroEnemy/LookPivot" unique_id=305638797]
-mesh = ExtResource("10_mdvqx")
-
-[node name="Muzzle" type="Marker3D" parent="AeroEnemy/LookPivot" unique_id=693359797]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8759351, 0.47870862)
-
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="AeroEnemy/LookPivot" unique_id=369668536]
-mesh = ExtResource("11_5n7x1")
-
-[node name="HealthComponent" type="Node" parent="AeroEnemy" unique_id=517034327]
-script = ExtResource("12_fcuw8")
-metadata/_custom_type_script = "uid://b8pgtrpw4w81s"
-
-[node name="HurtBox" type="Area3D" parent="AeroEnemy" unique_id=1468203571]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-collision_layer = 2
-collision_mask = 0
-monitoring = false
-script = ExtResource("13_cvpui")
-metadata/_custom_type_script = "uid://bkaax71n3lxy1"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="AeroEnemy/HurtBox" unique_id=903715264]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
-shape = SubResource("CapsuleShape3D_d8llj")
-
-[node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="AeroEnemy" unique_id=1099978886]
 
 [node name="enemy_presentation" type="Timer" parent="." unique_id=1030898049]
 one_shot = true
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1979003773]
-transform = Transform3D(1, 0, 0, 0, 0.30000782, 0.95393676, 0, -0.95393676, 0.30000782, 0, 3.7496667, 0.8555298)
+transform = Transform3D(1, 0, 0, 0, 0.30000782, 0.95393676, 0, -0.95393676, 0.30000782, -2.527482, 3.7496667, 0.8555298)
+light_energy = 0.0
+shadow_enabled = true
+spot_angle = 29.531246
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1380141134]
+transform = Transform3D(1, 0, 0, 0, 0.30000782, 0.95393676, 0, -0.95393676, 0.30000782, 3.590632, 3.7496667, 0.8555298)
 light_energy = 0.0
 shadow_enabled = true
 spot_angle = 29.531246
@@ -1002,7 +1014,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Label" type="Label" parent="CanvasLayer/Control" unique_id=1643355027]
+[node name="tutorial_tiro" type="Label" parent="CanvasLayer/Control" unique_id=1643355027]
 visible = false
 custom_minimum_size = Vector2(1.715, 0.955)
 layout_mode = 1
@@ -1025,14 +1037,151 @@ label_settings = SubResource("LabelSettings_ayasy")
 horizontal_alignment = 2
 autowrap_mode = 2
 
-[node name="Timer" type="Timer" parent="." unique_id=927032507]
+[node name="Button" type="Button" parent="CanvasLayer/Control" unique_id=752586809]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="tutorial_mov_keyboard" type="Label" parent="CanvasLayer/Control" unique_id=269096463]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -138.5
+offset_top = -76.0
+offset_right = 138.5
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Use WASD para se mover"
+label_settings = SubResource("LabelSettings_hwocf")
+horizontal_alignment = 1
+
+[node name="LabelExitInstruction" type="Label" parent="CanvasLayer/Control" unique_id=498542027]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -218.0
+offset_top = 26.0
+offset_right = 218.0
+offset_bottom = 103.0
+grow_horizontal = 2
+text = "Clique na tela para continuar"
+label_settings = SubResource("LabelSettings_fnnkv")
+horizontal_alignment = 1
+
+[node name="LabelChangeInstMobile" type="Label" parent="CanvasLayer/Control" unique_id=1114032736]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -198.0
+offset_top = 26.0
+offset_right = 198.0
+offset_bottom = 103.0
+grow_horizontal = 2
+text = "Use     para trocar de tinta"
+label_settings = SubResource("LabelSettings_8n74j")
+horizontal_alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/LabelChangeInstMobile" unique_id=509832730]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.14400001
+anchor_top = 0.24700001
+anchor_right = 0.245
+anchor_bottom = 0.76600003
+offset_left = -0.024002075
+offset_top = -0.019001007
+offset_right = -0.020004272
+offset_bottom = 0.017997742
+texture = ExtResource("18_ow8iq")
+expand_mode = 1
+
+[node name="LabelChangeInstKeyb" type="Label" parent="CanvasLayer/Control" unique_id=1001267948]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -263.5
+offset_right = 263.5
+offset_bottom = 77.0
+grow_horizontal = 2
+text = "Use Scrool ou     para trocar a tinta"
+label_settings = SubResource("LabelSettings_nv6s7")
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/LabelChangeInstKeyb" unique_id=1783735178]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.41200003
+anchor_top = 0.38000003
+anchor_right = 0.469
+anchor_bottom = 0.76600003
+offset_left = -25.624023
+offset_top = 29.739998
+offset_right = -14.66301
+offset_bottom = 77.018
+rotation = -1.5707964
+text = "< >"
+label_settings = SubResource("LabelSettings_sqkju")
+horizontal_alignment = 1
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1128883056]
+
+[node name="aero" type="Node3D" parent="Node3D" unique_id=1767221340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.527482, 0, 0)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Node3D/aero" unique_id=369668536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13751698, 0)
+mesh = ExtResource("11_5n7x1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D/aero" unique_id=305638797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13751698, 0)
+mesh = ExtResource("10_mdvqx")
+
+[node name="bruto" type="Node3D" parent="Node3D" unique_id=719009919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.590632, 0, 0)
+
+[node name="PorDentro" type="MeshInstance3D" parent="Node3D/bruto" unique_id=592212593]
+transform = Transform3D(1.0869918, 0, 0, 0, 1.1780133, 0, 0, 0, 1, 0, 0.0546664, 0)
+mesh = ExtResource("21_ou6yu")
+
+[node name="PorFora" type="MeshInstance3D" parent="Node3D/bruto" unique_id=219547478]
+transform = Transform3D(1.163689, 0, 0, 0, 1.0888834, 0, 0, 0, 1, 0, 0.12640274, 0)
+mesh = ExtResource("22_ow8iq")
+
+[node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="Node3D" unique_id=1692162591]
+
+[node name="TimerStopped" type="Timer" parent="." unique_id=258011846]
+wait_time = 5.0
 one_shot = true
+autostart = true
+
+[node name="TimerInstructions" type="Timer" parent="." unique_id=1586905676]
+wait_time = 7.0
+one_shot = true
+
+[node name="TimerChange" type="Timer" parent="." unique_id=1012391319]
 
 [connection signal="health_depleted" from="Pintor/PlayerHealthComponent" to="Pintor" method="_on_player_health_depleted"]
 [connection signal="overload_changed" from="Pintor/PlayerHealthComponent" to="Pintor/PlayerShooter" method="_on_player_health_component_overload_changed"]
 [connection signal="body_entered" from="Pintor/HurtBoxPlayer" to="Pintor" method="_on_hurt_box_body_entered"]
 [connection signal="damage_received" from="Pintor/HurtBoxPlayer" to="Pintor" method="_on_hurt_box_damage_received"]
-[connection signal="damage_received" from="AeroEnemy/HurtBox" to="AeroEnemy" method="_on_hurt_box_damage_received"]
-[connection signal="screen_entered" from="AeroEnemy/VisibleOnScreenNotifier3D" to="." method="_on_visible_on_screen_notifier_3d_screen_entered"]
 [connection signal="timeout" from="enemy_presentation" to="." method="_on_enemy_presentation_timeout"]
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="CanvasLayer/Control/Button" to="." method="_on_button_pressed"]
+[connection signal="screen_entered" from="Node3D/VisibleOnScreenNotifier3D" to="." method="_on_visible_on_screen_notifier_3d_screen_entered"]
+[connection signal="timeout" from="TimerStopped" to="." method="_on_timer_stopped_timeout"]
+[connection signal="timeout" from="TimerInstructions" to="." method="_on_timer_instructions_timeout"]

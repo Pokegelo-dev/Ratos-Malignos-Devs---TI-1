@@ -1,8 +1,6 @@
 [gd_scene format=3 uid="uid://bhoyaxygljb7l"]
 
 [ext_resource type="Script" uid="uid://cepvxr6pv83g8" path="res://cursor.gd" id="1_ticav"]
-[ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="2_wh64r"]
 
 [node name="Cursor" type="Node" unique_id=136905590]
 script = ExtResource("1_ticav")
-scene = ExtResource("2_wh64r")

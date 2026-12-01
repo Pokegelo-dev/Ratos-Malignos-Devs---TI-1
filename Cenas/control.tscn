@@ -15,10 +15,22 @@ texture = ExtResource("2_iijyc")
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6xqh1"]
 texture = ExtResource("3_5d1di")
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ow8iq"]
+texture = ExtResource("2_iijyc")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x2ki4"]
+texture = ExtResource("3_5d1di")
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jy3s2"]
 texture = ExtResource("4_up77i")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cig25"]
+texture = ExtResource("5_kjhie")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_51f8p"]
+texture = ExtResource("4_up77i")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xicxg"]
 texture = ExtResource("5_kjhie")
 
 [node name="Control" type="Control" unique_id=404384454]
@@ -42,6 +54,8 @@ offset_bottom = -6.0
 grow_vertical = 0
 theme_override_styles/normal_joystick = SubResource("StyleBoxTexture_byijb")
 theme_override_styles/normal_tip = SubResource("StyleBoxTexture_6xqh1")
+theme_override_styles/pressed_joystick = SubResource("StyleBoxTexture_ow8iq")
+theme_override_styles/pressed_tip = SubResource("StyleBoxTexture_x2ki4")
 joystick_size = 207.0
 tip_size = 137.0
 action_left = &"move_left"
@@ -63,6 +77,8 @@ grow_horizontal = 0
 grow_vertical = 0
 theme_override_styles/normal_joystick = SubResource("StyleBoxTexture_jy3s2")
 theme_override_styles/normal_tip = SubResource("StyleBoxTexture_cig25")
+theme_override_styles/pressed_joystick = SubResource("StyleBoxTexture_51f8p")
+theme_override_styles/pressed_tip = SubResource("StyleBoxTexture_xicxg")
 joystick_size = 207.0
 tip_size = 150.0
 action_left = &"aim_left"

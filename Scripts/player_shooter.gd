@@ -12,6 +12,10 @@ extends Node3D
 var selected_index: int
 var _shoot_cooldown: float = 0.0
 
+var azul:CompressedTexture2D = load("res://Images/UIAssets/blueCursor.png")
+var verde:CompressedTexture2D = load("res://Images/UIAssets/greenCursor.png")
+var vermelho:CompressedTexture2D = load("res://Images/UIAssets/redCursor.png")
+
 func _ready() -> void:
 	avaliable_paints.append(DamageSource.DamageType.NONE)
 	selected_paint = DamageSource.DamageType.NONE
@@ -65,6 +69,12 @@ func select_paint_down() -> void:
 		selected_index = (selected_index - 1 + avaliable_paints.size()) % avaliable_paints.size()
 		selected_paint = avaliable_paints[selected_index]
 	$"../TextureRect/PlayerHealthBar".queue_redraw()
+	if selected_paint == 1:
+		Input.set_custom_mouse_cursor(vermelho)
+	elif selected_paint == 3:
+		Input.set_custom_mouse_cursor(verde)
+	elif selected_paint == 0:
+		Input.set_custom_mouse_cursor(azul)
 
 func reload_avaliable_paints() -> void:
 	avaliable_paints.clear()
