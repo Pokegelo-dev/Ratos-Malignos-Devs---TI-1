@@ -11,7 +11,7 @@ var not_shooting = true
 
 func _ready() -> void:
 	$player/AnimationPlayer.play("Idle")
-	
+
 func _physics_process(delta: float) -> void:
 	_process_gravity(delta)
 	_process_aim()
@@ -57,4 +57,4 @@ func _on_hurt_box_damage_received(source: DamageSource) -> void:
 
 ##morreu
 func _on_player_health_depleted() -> void:
-	get_tree().change_scene_to_file(GameOverScene)
+	get_tree().change_scene_to_file("res://Cenas/game_over.tscn")

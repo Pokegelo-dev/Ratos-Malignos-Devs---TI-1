@@ -78,6 +78,7 @@ func _draw_overloads(x: float) -> float:
 
 func _draw_overload(x: float, type: DamageSource.DamageType) -> float:
 	var ratio: float = _get_ratio(health_component.get_overload(type))
+	draw_circle(Vector2(500, 500), 100, Color(0.087, 0.289, 1.0, 1.0))
 	return _draw_segment(x, ratio, DamageSource.get_damage_color(type))
 	
 

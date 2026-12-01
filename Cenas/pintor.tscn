@@ -605,6 +605,7 @@ _data = {
 [node name="Pintor" type="CharacterBody3D" unique_id=210426496 groups=["player"]]
 collision_layer = 3
 script = ExtResource("1_vqxyq")
+GameOverScene = "uid://lw02f7hus558"
 
 [node name="PlayerInput" type="Node" parent="." unique_id=1499520488 node_paths=PackedStringArray("aim_origin")]
 unique_name_in_owner = true
