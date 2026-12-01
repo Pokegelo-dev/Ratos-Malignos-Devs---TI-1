@@ -1,7 +1,7 @@
 extends PlayerInput
 
 var alvo
-const TUTORIAL_SCENE: String = "uid://dfxrvi47p5780"
+const TUTORIAL_SCENE: String = "res://Cenas/tutorial.tscn"
 
 func _ready() -> void:
 	if _is_using_mouse() == true:
@@ -27,7 +27,7 @@ func _on_start_pressed() -> void:
 	get_tree().change_scene_to_file(TUTORIAL_SCENE)
 
 func _on_creditos_pressed() -> void:
-	get_tree().change_scene_to_file("res://Cenas/you_won.tscn")
+	pass
 
 func _on_tutorial_pressed() -> void:
-	get_tree().change_scene_to_file("res://Cenas/fase_2.tscn")
+	get_tree().change_scene_to_file(TUTORIAL_SCENE)

@@ -24,8 +24,9 @@ NEXT_LEVEL = "uid://bpm44u6fwild5"
 
 [node name="UI" parent="." unique_id=1752803730 instance=ExtResource("2_65ygv")]
 
-[node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input") instance=ExtResource("3_e3ho8")]
+[node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input", "shooter") instance=ExtResource("3_e3ho8")]
 player_input = NodePath("../Node3D/Pintor/PlayerInput")
+shooter = NodePath("../Node3D/Pintor/PlayerShooter")
 
 [node name="PaintSelectDown" parent="Control" index="3" unique_id=1671330634]
 script = ExtResource("5_e3ho8")

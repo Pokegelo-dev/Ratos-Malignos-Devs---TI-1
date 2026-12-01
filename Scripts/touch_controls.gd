@@ -2,6 +2,7 @@ class_name TouchControls
 extends Control
 
 @export var player_input: PlayerInput
+@export var shooter:Node3D
 @onready var color
 
 func _ready() -> void:
@@ -9,7 +10,7 @@ func _ready() -> void:
 	_update_visibility(player_input.input_method)
 	
 func _process(delta: float) -> void:
-	color = $"../Node3D/Pintor/PlayerShooter".selected_paint
+	color = shooter.selected_paint
 	var azul:CompressedTexture2D = load("res://Images/UIAssets/MiddleShootButtonBlue.png")
 	var verde:CompressedTexture2D = load("res://Images/UIAssets/MiddleShootButtonGreen.png")
 	var vermelho:CompressedTexture2D = load("res://Images/UIAssets/MiddleShootButtonRed.png")

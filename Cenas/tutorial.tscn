@@ -24,6 +24,7 @@
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="21_njjea"]
 [ext_resource type="ArrayMesh" uid="uid://be8c8b4y6uqyi" path="res://Assets/InimigoVermelho.res" id="21_ou6yu"]
 [ext_resource type="ArrayMesh" uid="uid://cq8wr2ied85li" path="res://Assets/ProtecaoVermelha.res" id="22_ow8iq"]
+[ext_resource type="PackedScene" uid="uid://iq3ib1erjohn" path="res://Cenas/control.tscn" id="25_51f8p"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_x7rsr"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1176,6 +1177,10 @@ one_shot = true
 
 [node name="TimerChange" type="Timer" parent="." unique_id=1012391319]
 
+[node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input", "shooter") instance=ExtResource("25_51f8p")]
+player_input = NodePath("../Pintor/PlayerInput")
+shooter = NodePath("../Pintor/PlayerShooter")
+
 [connection signal="health_depleted" from="Pintor/PlayerHealthComponent" to="Pintor" method="_on_player_health_depleted"]
 [connection signal="overload_changed" from="Pintor/PlayerHealthComponent" to="Pintor/PlayerShooter" method="_on_player_health_component_overload_changed"]
 [connection signal="body_entered" from="Pintor/HurtBoxPlayer" to="Pintor" method="_on_hurt_box_body_entered"]
@@ -1185,3 +1190,5 @@ one_shot = true
 [connection signal="screen_entered" from="Node3D/VisibleOnScreenNotifier3D" to="." method="_on_visible_on_screen_notifier_3d_screen_entered"]
 [connection signal="timeout" from="TimerStopped" to="." method="_on_timer_stopped_timeout"]
 [connection signal="timeout" from="TimerInstructions" to="." method="_on_timer_instructions_timeout"]
+
+[editable path="Control"]
