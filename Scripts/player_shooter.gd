@@ -4,7 +4,7 @@ extends Node3D
 @export var selected_paint: DamageSource.DamageType
 @export var health_component: PlayerHealthComponent
 @export var bullet_scene: PackedScene
-@export var overload_required: float = 5.0
+@export var overload_required: float = 3.0
 @export var overload_cost: float = 1.0
 @export var fire_cooldown: float = 0.3
 

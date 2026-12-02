@@ -23,6 +23,7 @@ metadata/_custom_type_script = "uid://ch7utnwrj5tip"
 size = Vector3(1.8779297, 0.19555664, 0.26586914)
 
 [node name="BalaBruta" type="Area3D" unique_id=1211108907 groups=["bullet"]]
+collision_layer = 8
 script = ExtResource("1_10mpv")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=743654641]
@@ -34,8 +35,8 @@ transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 2.9802322e-08, 0, 0)
 shape = SubResource("BoxShape3D_ib54l")
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=63523300]
-collision_layer = 2
-collision_mask = 16
+collision_layer = 8
+collision_mask = 5
 monitorable = false
 script = ExtResource("2_71lg4")
 damage_source = SubResource("Resource_ib54l")

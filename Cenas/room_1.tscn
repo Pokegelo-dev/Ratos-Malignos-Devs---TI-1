@@ -59,14 +59,14 @@ mesh = ExtResource("1_tglcs")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
 shape = SubResource("BoxShape3D_gjufb")
 
-[node name="Parede_Leste2" type="StaticBody3D" parent="." unique_id=1141982420]
+[node name="Parede_Oeste" type="StaticBody3D" parent="." unique_id=1141982420]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -29, 0, -1.5)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Parede_Leste2" unique_id=84817793]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Parede_Oeste" unique_id=84817793]
 transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
 mesh = ExtResource("1_tglcs")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Leste2" unique_id=761916347]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Oeste" unique_id=761916347]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
 shape = SubResource("BoxShape3D_gjufb")
 

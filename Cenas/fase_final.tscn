@@ -29,7 +29,8 @@ script = ExtResource("3_kdqhk")
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 
 [node name="Camera3D" parent="Node3D" unique_id=1577347782 instance=ExtResource("4_vhf5j")]
-transform = Transform3D(1, 0, 0, 0, 0.17364822, 0.9848077, 0, -0.9848077, 0.17364822, 0, 17, 4)
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 17, -9)
+offset = Vector3(0, 17, 7)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Node3D" unique_id=370477081]
 transform = Transform3D(-0.5683753, -0.82276946, -9.783598e-09, 0.55495447, -0.3833667, 0.7382788, -0.6074332, 0.41961938, 0.67449576, 0, 30, 0)
@@ -38,7 +39,7 @@ transform = Transform3D(-0.5683753, -0.82276946, -9.783598e-09, 0.55495447, -0.3
 environment = SubResource("Environment_4xowi")
 
 [node name="Pintor" parent="Node3D" unique_id=143868935 instance=ExtResource("5_xepik")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -13)
 slide_on_ceiling = false
 
 [node name="Skeleton3D" parent="Node3D/Pintor/player/CharacterArmature" parent_id_path=PackedInt32Array(143868935, 778846411) index="0" unique_id=699496048]
@@ -65,26 +66,59 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0
 [node name="CollisionShape3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="1" unique_id=235273085]
 shape = SubResource("WorldBoundaryShape3D_jpixk")
 
-[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Sul" parent_id_path=PackedInt32Array(263881644, 1226619474) index="1" unique_id=930277798]
+[node name="Parede_Sul" parent="Node3D/room_1" index="3" unique_id=1226619474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 3.542389)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Sul" index="1" unique_id=930277798]
 shape = SubResource("BoxShape3D_gjufb")
 
-[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste" parent_id_path=PackedInt32Array(263881644, 1932845014) index="1" unique_id=409479253]
+[node name="Parede_Leste" parent="Node3D/room_1" index="4" unique_id=1932845014]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 0, -1.5)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste" index="1" unique_id=409479253]
 shape = SubResource("BoxShape3D_gjufb")
 
-[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste2" parent_id_path=PackedInt32Array(263881644, 1141982420) index="1" unique_id=761916347]
+[node name="Parede_Oeste" parent="Node3D/room_1" index="5" unique_id=1141982420]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16, 0, -1.5)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Oeste" index="1" unique_id=761916347]
 shape = SubResource("BoxShape3D_gjufb")
 
 [node name="PaintingFrames" parent="Node3D/room_1" index="6" unique_id=362503988]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.38649, 0, -3)
 
 [node name="boss" parent="Node3D" unique_id=1544174191 instance=ExtResource("7_wo8nk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -26.681826)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -28.029741)
 
-[node name="boss_hand" parent="Node3D/boss" index="2" unique_id=24031038]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2001739, -0.5, 1.3006592)
+[node name="boss_hand" parent="Node3D/boss" index="3" unique_id=24031038]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.426355, -0.5, 2.3198853)
 
-[node name="boss_hand2" parent="Node3D/boss" index="3" unique_id=306478701]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7998261, -0.5, 1.3006592)
+[node name="boss_hand2" parent="Node3D/boss" index="4" unique_id=1860413794]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.7998261, -0.5, 2.4041748)
+
+[node name="HandPositions" type="Node3D" parent="Node3D/boss" unique_id=2143998453]
+
+[node name="StartingPositions" type="Node3D" parent="Node3D/boss/HandPositions" unique_id=1387346963]
+
+[node name="1" type="Marker3D" parent="Node3D/boss/HandPositions/StartingPositions" unique_id=2063391747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 7)
+
+[node name="2" type="Marker3D" parent="Node3D/boss/HandPositions/StartingPositions" unique_id=1939697510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 12)
+
+[node name="3" type="Marker3D" parent="Node3D/boss/HandPositions/StartingPositions" unique_id=219922058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 17)
+
+[node name="FinishingPosition" type="Node3D" parent="Node3D/boss/HandPositions" unique_id=1715562122]
+
+[node name="1" type="Marker3D" parent="Node3D/boss/HandPositions/FinishingPosition" unique_id=1398893141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 7)
+
+[node name="2" type="Marker3D" parent="Node3D/boss/HandPositions/FinishingPosition" unique_id=1205813530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 12)
+
+[node name="3" type="Marker3D" parent="Node3D/boss/HandPositions/FinishingPosition" unique_id=1269369715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 17)
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("8_c1blg")]
 
@@ -95,3 +129,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7998261, -0.5, 1.3006592)
 [editable path="Node3D/Pintor"]
 [editable path="Node3D/room_1"]
 [editable path="Node3D/boss"]
+[editable path="Node3D/boss/boss_hand"]
+[editable path="Node3D/boss/boss_hand2"]

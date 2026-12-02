@@ -66,7 +66,7 @@ shape = SubResource("BoxShape3D_gjufb")
 [node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste" parent_id_path=PackedInt32Array(263881644, 1932845014) index="1" unique_id=409479253]
 shape = SubResource("BoxShape3D_gjufb")
 
-[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste2" parent_id_path=PackedInt32Array(263881644, 1141982420) index="1" unique_id=761916347]
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Oeste" parent_id_path=PackedInt32Array(263881644, 1141982420) index="1" unique_id=761916347]
 shape = SubResource("BoxShape3D_gjufb")
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("10_e3ho8")]
