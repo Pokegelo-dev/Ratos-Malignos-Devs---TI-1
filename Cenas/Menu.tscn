@@ -1018,19 +1018,23 @@ material_override = ExtResource("7_oranv")
 mesh = ExtResource("8_utlp8")
 
 [node name="paredeNorte" type="MeshInstance3D" parent="decoration" unique_id=1909774620]
-transform = Transform3D(4.735, 0, 6.4862657e-09, 0, 0.99999994, 0, -3.071247e-08, 0, 0.99999994, 0, 0, -9)
+transform = Transform3D(4.735, 0, 6.4862657e-09, 0, 1.5999999, 0, -3.071247e-08, 0, 0.99999994, 0, 0, -9)
 mesh = ExtResource("9_lvv8i")
 
 [node name="paredeSul" type="MeshInstance3D" parent="decoration" unique_id=745418140]
-transform = Transform3D(4.735, 0, 6.486266e-09, 0, 1, 0, -3.071247e-08, 0, 1, 0, 0, 9)
+transform = Transform3D(4.735, 0, 6.486266e-09, 0, 1.6, 0, -3.071247e-08, 0, 1, 0, 0, 9)
 mesh = ExtResource("9_lvv8i")
 
 [node name="paredeLeste" type="MeshInstance3D" parent="decoration" unique_id=403423018]
-transform = Transform3D(-2.0697343e-07, 0, 1, 0, 1, 0, -4.735, 0, -4.371139e-08, 9, 0, 0)
+transform = Transform3D(-2.0697343e-07, 0, 1, 0, 1.6, 0, -4.735, 0, -4.371139e-08, 9, 0, 0)
 mesh = ExtResource("9_lvv8i")
 
 [node name="paredeOeste" type="MeshInstance3D" parent="decoration" unique_id=1219365702]
-transform = Transform3D(-2.0697343e-07, 0, 1, 0, 1, 0, -4.735, 0, -4.371139e-08, -9, 0, 0)
+transform = Transform3D(-2.0697343e-07, 0, 1, 0, 1.6, 0, -4.735, 0, -4.371139e-08, -9, 0, 0)
+mesh = ExtResource("9_lvv8i")
+
+[node name="paredeOeste2" type="MeshInstance3D" parent="decoration" unique_id=702587655]
+transform = Transform3D(-2.0697334e-07, 0, 9.877183, 0, 0.15999995, 0, -4.734998, 0, -4.3174538e-07, 0, 6, 0)
 mesh = ExtResource("9_lvv8i")
 
 [node name="Node3D" type="Node3D" parent="decoration" unique_id=465047388]
@@ -1271,7 +1275,7 @@ spot_range = 9.945186
 spot_angle = 23.63407
 
 [node name="SpotLight3D6" type="SpotLight3D" parent="light" unique_id=1433934614]
-transform = Transform3D(-1, 7.124126e-08, -5.0391023e-08, 3.4844476e-08, 0.8554365, 0.51790774, 8.0002714e-08, 0.51790774, -0.8554365, 3.9611924, 4.843788, 3.6512237)
+transform = Transform3D(-1, 7.124126e-08, -5.0391023e-08, 3.4844476e-08, 0.8554365, 0.51790774, 8.0002714e-08, 0.51790774, -0.8554365, 3.962036, 4.5711293, 3.6713796)
 light_energy = 1.935
 spot_range = 9.945186
 spot_angle = 22.24408

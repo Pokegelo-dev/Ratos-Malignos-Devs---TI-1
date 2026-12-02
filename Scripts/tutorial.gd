@@ -67,14 +67,34 @@ func _spawn_enemy(scene: PackedScene, placeholder: Node3D) -> Node3D:
 	enemy.tree_exited.connect(_on_enemy_died.bind(enemy.name))
 	return enemy
 
-func _on_enemy_died(enemy_name: StringName) -> void:
+const PAINT_GIVEN := 6.0
+
+func _on_enemy_died(dead_scene: PackedScene) -> void:
 	enemies_alive -= 1
 	print(enemies_alive)
 	if enemies_alive == 1:
+		_give_paint_for_survivor(dead_scene)
 		if %PlayerInput.input_method == %PlayerInput.InputMethod.KEYBOARD_MOUSE:
 			$CanvasLayer/Control/LabelChangeInstKeyb.visible = true
 		else:
 			$CanvasLayer/Control/LabelChangeInstMobile.visible = true
+
+func _give_paint_for_survivor(dead_scene: PackedScene) -> void:
+	var useful: DamageSource.DamageType
+	var useless: DamageSource.DamageType
+	if dead_scene == aero:
+
+		useful = DamageSource.DamageType.PAINT_BLUE
+		useless = DamageSource.DamageType.PAINT_RED
+	else:
+		useful = DamageSource.DamageType.PAINT_RED
+		useless = DamageSource.DamageType.PAINT_BLUE
+
+	var hc: PlayerHealthComponent = %PlayerHealthComponent
+	hc.relieve_overload(useless, hc.get_overload(useless))
+	var missing := PAINT_GIVEN - hc.get_overload(useful)
+	if missing > 0.0:
+		hc.overload_paint(useful, missing)
 
 func _on_timer_stopped_timeout() -> void:
 	if %PlayerInput.input_method == %PlayerInput.InputMethod.KEYBOARD_MOUSE:

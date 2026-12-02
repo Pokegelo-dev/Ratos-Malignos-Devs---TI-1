@@ -15,9 +15,13 @@
 
 [node name="fase2" type="Node" unique_id=49560712]
 script = ExtResource("1_mvsrr")
-NEXT_LEVEL = "uid://ocvcel76okat"
+NEXT_LEVEL = "uid://03pmoidvm8tc"
 
 [node name="UI" parent="." unique_id=1752803730 instance=ExtResource("2_f7siq")]
+
+[node name="TextureRect" parent="UI" index="3" unique_id=159197639]
+offset_left = 1033.0
+offset_bottom = 118.0
 
 [node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input") instance=ExtResource("3_o7qfa")]
 player_input = NodePath("../Node3D/Pintor/PlayerInput")
@@ -25,7 +29,7 @@ player_input = NodePath("../Node3D/Pintor/PlayerInput")
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 
 [node name="Camera3D" parent="Node3D" unique_id=1577347782 instance=ExtResource("4_41b7u")]
-transform = Transform3D(1, 0, 0, 0, 0.17364822, 0.9848077, 0, -0.9848077, 0.17364822, 0, 17, 4)
+transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 17, 4)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Node3D" unique_id=370477081]
 transform = Transform3D(-0.5683753, -0.82276946, -9.783598e-09, 0.55495447, -0.3833667, 0.7382788, -0.6074332, 0.41961938, 0.67449576, 0, 30, 0)

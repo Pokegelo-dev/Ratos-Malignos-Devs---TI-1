@@ -34,7 +34,7 @@ script = ExtResource("5_e3ho8")
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 
 [node name="Camera3D" parent="Node3D" unique_id=1577347782 instance=ExtResource("4_kagu5")]
-transform = Transform3D(1, 0, 0, 0, 0.17364822, 0.9848077, 0, -0.9848077, 0.17364822, 0, 17, 4)
+transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 23.122398, 7.339697)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Node3D" unique_id=370477081]
 transform = Transform3D(-0.5683753, -0.82276946, -9.783598e-09, 0.55495447, -0.3833667, 0.7382788, -0.6074332, 0.41961938, 0.67449576, 0, 30, 0)

@@ -985,7 +985,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.087, 0)
 shape = SubResource("BoxShape3D_r6pgv")
 
 [node name="Camera3D" parent="." unique_id=1577347782 instance=ExtResource("6_x7rsr")]
-transform = Transform3D(1, 0, 0, 0, 0.17364822, 0.9848077, 0, -0.9848077, 0.17364822, 0, 2.9743633, 24.29618)
+transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 2.9743633, 24.29618)
 
 [node name="enemy_presentation" type="Timer" parent="." unique_id=1030898049]
 one_shot = true

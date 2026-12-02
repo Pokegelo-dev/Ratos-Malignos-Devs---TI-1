@@ -6,12 +6,15 @@ signal input_method_changed()
 enum InputMethod { KEYBOARD_MOUSE, CONTROLLER, TOUCH, UNKNOWN }
 
 @export var aim_origin: Node3D
+## Velocidade de giro da mira no modo "sem mouse" (graus por segundo)
+@export var keyboard_aim_speed_deg: float = 150.0
+var _aim_line: AimLine
 var _aim_vector: Vector2 = Vector2.ZERO
 var _cached_aim_rotation: float = 0.0
 var input_method: InputMethod = _get_default_input_method(): set = _set_input_method
 
-func _process(_delta: float) -> void:
-	_process_aim()
+func _process(delta: float) -> void:
+	_process_aim(delta)
 
 func _input(event: InputEvent) -> void:
 	input_method = _get_input_method_from_event(event)
@@ -26,12 +29,45 @@ func _get_input_method_from_event(event: InputEvent) -> InputMethod:
 	else:
 		return InputMethod.UNKNOWN
 
-func _process_aim() -> void:
+func _process_aim(delta: float) -> void:
+	if _is_keyboard_aim_active():
+		_process_keyboard_aim(delta)
+		return
+	_hide_aim_line()
+
 	var new_aim: Vector2 = _calculate_mouse_aim() if _is_using_mouse() else _get_aim_from_joystick()
 	var is_mouse_aim_invalid: bool = _is_using_mouse() && not _is_direction_valid(new_aim)
 	if is_mouse_aim_invalid:
 		return
 	_set_aim(new_aim)
+
+func _is_keyboard_aim_active() -> bool:
+	return GameSettings.keyboard_aim_enabled && aim_origin != null && input_method != InputMethod.TOUCH
+
+func _process_keyboard_aim(delta: float) -> void:
+	var turn: float = 0.0
+	if Input.is_physical_key_pressed(KEY_RIGHT):
+		turn += 1.0
+	if Input.is_physical_key_pressed(KEY_LEFT):
+		turn -= 1.0
+
+	# Seta direita = sentido horário (visto de cima). No Godot, rotation.y positivo
+	# gira no sentido anti-horário, por isso o sinal de menos.
+	var step: float = turn * deg_to_rad(keyboard_aim_speed_deg) * delta
+	_cached_aim_rotation = wrapf(_cached_aim_rotation - step, -PI, PI)
+	_aim_vector = Vector2(-sin(_cached_aim_rotation), -cos(_cached_aim_rotation))
+
+	_show_aim_line()
+
+func _show_aim_line() -> void:
+	if not is_instance_valid(_aim_line):
+		_aim_line = AimLine.new()
+		aim_origin.add_child(_aim_line)
+	_aim_line.visible = true
+
+func _hide_aim_line() -> void:
+	if is_instance_valid(_aim_line):
+		_aim_line.visible = false
 
 func get_movement() -> Vector2:
 	return Input.get_vector("move_left", "move_right", "move_up", "move_down")
