@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dipkawokw0fc4"]
+
+[ext_resource type="Script" uid="uid://c01wmii3myfra" path="res://spawner.gd" id="1_nx0pp"]
+[ext_resource type="PackedScene" uid="uid://4tyep6vl54jy" path="res://fire.tscn" id="2_kla4l"]
+
+[node name="Marker3D" type="Marker3D" unique_id=113648323]
+script = ExtResource("1_nx0pp")
+laser = ExtResource("2_kla4l")
+
+[node name="Timer" type="Timer" parent="." unique_id=916119805]
+wait_time = 0.5
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

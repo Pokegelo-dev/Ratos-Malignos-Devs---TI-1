@@ -15,13 +15,9 @@
 
 [node name="fase2" type="Node" unique_id=49560712]
 script = ExtResource("1_mvsrr")
-NEXT_LEVEL = "uid://03pmoidvm8tc"
+NEXT_LEVEL = "\"res://Cenas/fase_boss.tscn\""
 
 [node name="UI" parent="." unique_id=1752803730 instance=ExtResource("2_f7siq")]
-
-[node name="TextureRect" parent="UI" index="3" unique_id=159197639]
-offset_left = 1033.0
-offset_bottom = 118.0
 
 [node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input") instance=ExtResource("3_o7qfa")]
 player_input = NodePath("../Node3D/Pintor/PlayerInput")

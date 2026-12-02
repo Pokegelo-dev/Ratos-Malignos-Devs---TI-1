@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://copokxgroo3ed"]
+
+[ext_resource type="Script" uid="uid://cdlb86moh18ce" path="res://Scripts/fase_final.gd" id="1_54sej"]
+[ext_resource type="PackedScene" uid="uid://iq3ib1erjohn" path="res://Cenas/control.tscn" id="2_l8wlo"]
+[ext_resource type="Script" uid="uid://cux78ikv5fs7w" path="res://Scripts/paint_select_down.gd" id="3_eax8o"]
+[ext_resource type="PackedScene" uid="uid://b32pmhyhe8rdl" path="res://Cenas/camera.tscn" id="4_fgw34"]
+[ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="5_co1qi"]
+[ext_resource type="PackedScene" uid="uid://c1b28j05amf6a" path="res://Cenas/room_1.tscn" id="6_j4kxb"]
+[ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="8_kv31n"]
+[ext_resource type="PackedScene" uid="uid://dqjplgwwa3flo" path="res://boss/boss.tscn" id="8_l8wlo"]
+[ext_resource type="PackedScene" uid="uid://v5sxwuiisnt0" path="res://boss/boss_painting.tscn" id="9_eax8o"]
+[ext_resource type="Script" uid="uid://dcdxdvj4w7djj" path="res://boss/boss_painting.gd" id="10_eax8o"]
+
+[sub_resource type="Environment" id="Environment_4xowi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
+size = Vector3(58, 4.2147827, 2.0932617)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ayasy"]
+size = Vector3(1, 4.0421143, 4.2285156)
+
+[node name="fase_final" type="Node" unique_id=49560712]
+script = ExtResource("1_54sej")
+
+[node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input", "shooter") instance=ExtResource("2_l8wlo")]
+player_input = NodePath("../Node3D/Pintor/PlayerInput")
+shooter = NodePath("../Node3D/Pintor/PlayerShooter")
+
+[node name="PaintSelectDown" parent="Control" index="3" unique_id=1671330634]
+script = ExtResource("3_eax8o")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
+
+[node name="Camera3D" parent="Node3D" unique_id=1577347782 instance=ExtResource("4_fgw34")]
+transform = Transform3D(1, 0, 0, 0, 0.17364822, 0.9848077, 0, -0.9848077, 0.17364822, 0, 17, 4)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Node3D" unique_id=370477081]
+transform = Transform3D(-0.5683753, -0.82276946, -9.783598e-09, 0.55495447, -0.3833667, 0.7382788, -0.6074332, 0.41961938, 0.67449576, 0, 30, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Node3D" unique_id=1541434249]
+environment = SubResource("Environment_4xowi")
+
+[node name="Pintor" parent="Node3D" unique_id=143868935 instance=ExtResource("5_co1qi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 10.396908)
+slide_on_ceiling = false
+
+[node name="Skeleton3D" parent="Node3D/Pintor/player/CharacterArmature" parent_id_path=PackedInt32Array(143868935, 778846411) index="0" unique_id=699496048]
+bones/1/position = Vector3(0.0018206456, 0.6978659, 0.0025019282)
+bones/1/rotation = Quaternion(-0.743321, 0.19296116, 0.24181789, 0.593097)
+bones/2/rotation = Quaternion(0.17331825, -9.620813e-06, 2.0749746e-06, 0.9848659)
+bones/3/position = Vector3(0.015235341, 0.5789097, 0.023656307)
+bones/3/rotation = Quaternion(0.950672, 0.0011187916, -0.31019446, -0.0010189146)
+bones/4/rotation = Quaternion(0.070404135, 0.043114655, -0.820814, 0.565198)
+bones/5/rotation = Quaternion(0.13205573, 0.0077379667, -0.24858946, 0.9595336)
+bones/6/rotation = Quaternion(0.8466623, -0.08224148, 0.35926327, 0.3838352)
+bones/8/rotation = Quaternion(-0.3699442, 0.2506627, 0.74646014, 0.4930586)
+bones/9/rotation = Quaternion(-0.113671675, -0.22253832, 0.28907594, 0.92411613)
+bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748135)
+
+[node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("6_j4kxb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.2263083, 0)
+
+[node name="Parede_Norte" parent="Node3D/room_1" index="0" unique_id=40166534]
+transform = Transform3D(0.375, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -2.3682222)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Norte" index="1" unique_id=166587958]
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="doorNextLevel" parent="Node3D/room_1" index="1" unique_id=1402081829]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -3.2235909)
+
+[node name="MeshInstance3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="0" unique_id=1333082427]
+transform = Transform3D(13.725, 0, 0, 0, 13.725, 0, 0, 0, 13.725, 0, 0, 5.6401014)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="1" unique_id=235273085]
+shape = SubResource("WorldBoundaryShape3D_jpixk")
+
+[node name="Parede_Sul" parent="Node3D/room_1" index="3" unique_id=1226619474]
+transform = Transform3D(0.36, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 15.215015)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Sul" index="1" unique_id=930277798]
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="Parede_Leste" parent="Node3D/room_1" index="4" unique_id=1932845014]
+transform = Transform3D(-1.4206201e-08, 0, 1, 0, 1, 0, -0.325, 0, -4.371139e-08, 9.5571785, 0, 5.3003674)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste" index="1" unique_id=409479253]
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="Parede_Leste2" parent="Node3D/room_1" index="5" unique_id=1141982420]
+transform = Transform3D(-1.5298985e-08, 0, 1, 0, 1, 0, -0.35, 0, -4.371139e-08, -9.240385, 0, 5.0036383)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste2" index="1" unique_id=761916347]
+shape = SubResource("BoxShape3D_gjufb")
+
+[node name="PaintingFrames" parent="Node3D/room_1" index="6" unique_id=362503988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.38649, 0, -3)
+
+[node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("8_kv31n")]
+
+[node name="Boss" parent="." unique_id=1332278317 instance=ExtResource("8_l8wlo")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 1.1131659)
+
+[node name="BossPainting" parent="." unique_id=339720994 instance=ExtResource("9_eax8o")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.56655216, -0.34143925)
+script = ExtResource("10_eax8o")
+
+[node name="Area3D" type="Area3D" parent="BossPainting" unique_id=1449988077]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BossPainting/Area3D" unique_id=861142279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5210571, 0.03125)
+shape = SubResource("BoxShape3D_ayasy")
+
+[connection signal="player_entered" from="Node3D/room_1/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
+[connection signal="area_entered" from="BossPainting/Area3D" to="BossPainting" method="_on_area_3d_area_entered"]
+
+[editable path="Control"]
+[editable path="Node3D/Camera3D"]
+[editable path="Node3D/Pintor"]
+[editable path="Node3D/room_1"]

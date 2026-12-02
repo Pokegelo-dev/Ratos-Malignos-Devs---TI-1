@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://caouhursdtbe1"]
+
+[ext_resource type="Script" uid="uid://3yoey5768tss" path="res://boss/main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dqjplgwwa3flo" path="res://boss/boss.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://v5sxwuiisnt0" path="res://boss/boss_painting.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="4_yjrgv"]
+[ext_resource type="PackedScene" uid="uid://b32pmhyhe8rdl" path="res://Cenas/camera.tscn" id="5_kcrmi"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_7dm0k")
+
+[sub_resource type="Environment" id="Environment_0xm2m"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+
+[node name="Main" type="Node3D" unique_id=709063103]
+script = ExtResource("1_0xm2m")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=142381730]
+environment = SubResource("Environment_0xm2m")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=401710900]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Boss" parent="." unique_id=1332278317 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(-0.835, 0, -1.2608149e-07, 0, 0.835, 0, 1.2608149e-07, 0, -0.835, 0, 0, 1.3727193)
+
+[node name="BossPainting" parent="." unique_id=339720994 instance=ExtResource("3_h2yge")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=919367552]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=939696663]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -91.0
+offset_bottom = 35.0
+grow_horizontal = 0
+
+[node name="Pintor" parent="." unique_id=210426496 instance=ExtResource("4_yjrgv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11.167725)
+axis_lock_linear_y = true
+axis_lock_angular_y = true
+
+[node name="Camera3D" parent="." unique_id=1577347782 instance=ExtResource("5_kcrmi")]
+transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 0, 11.167725)
+
+[editable path="Boss"]

@@ -1,4 +1,4 @@
-class_name Boss
+#class_name Boss
 extends Area3D
 
 enum State { WAITING, RED_SLAM, BLUE_SHOTS, GREEN_GRAB}

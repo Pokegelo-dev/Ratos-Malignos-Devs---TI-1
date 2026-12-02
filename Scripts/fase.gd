@@ -13,6 +13,7 @@ func _ready() -> void:
 func reload_points_label() -> void:
 	$UI/Points.text = "Pontos:" + str(points)
 
+
 func add_point() -> void:
 	points +=1
 	reload_points_label()

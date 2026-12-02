@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://chpot1dbgtqy8"]
+
+[ext_resource type="PackedScene" uid="uid://c2dumbdkrm142" path="res://ModelosMaoBoss.glb" id="1_aqc30"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rtog7"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w1txm"]
+vertex_color_use_as_albedo = true
+
+[node name="ModelosMaoBoss" unique_id=1182917361 instance=ExtResource("1_aqc30")]
+
+[node name="Skeleton3D" parent="EsqueletoMao" parent_id_path=PackedInt32Array(84375984) index="0" unique_id=528948512]
+bones/0/position = Vector3(-1.9103842, 0.14999998, -3.1551304)
+bones/0/rotation = Quaternion(-0.5105527, 0.48921978, 0.5105526, -0.48921978)
+bones/1/position = Vector3(0.5184056, 0.8161301, -0.1000001)
+bones/1/rotation = Quaternion(0, 0, -0.070585415, 0.99750584)
+bones/2/rotation = Quaternion(-0.715143, 0.11399783, -0.10855867, 0.6810213)
+bones/3/rotation = Quaternion(-0.59285396, -0.009417589, 0.012789999, 0.80515337)
+bones/4/rotation = Quaternion(-0.6890133, -0.013049673, 0.013722038, 0.7245013)
+bones/5/position = Vector3(0.27967024, 0.8045779, 0.09999993)
+bones/5/rotation = Quaternion(0, 0, -0.032515567, 0.99947125)
+bones/6/rotation = Quaternion(-0.7234592, 0.032125346, -0.030592557, 0.6889404)
+bones/7/rotation = Quaternion(-0.59263724, -0.018596098, 0.025255367, 0.8048587)
+bones/8/rotation = Quaternion(-0.6889165, -0.017428331, 0.018326184, 0.72439945)
+bones/9/position = Vector3(-0.0025545275, 0.7925282, 0.099999905)
+bones/9/rotation = Quaternion(0, 0, -0.0050679552, 0.99998724)
+bones/10/rotation = Quaternion(-0.7241503, -0.0056000985, 0.0053328844, 0.68959886)
+bones/11/rotation = Quaternion(-0.5929075, 0.0050242483, -0.0068232804, 0.805226)
+bones/12/rotation = Quaternion(-0.68888307, -0.018702475, 0.019665997, 0.7243643)
+bones/13/position = Vector3(-0.2847791, 0.7804785, -0.100000046)
+bones/13/rotation = Quaternion(0, 0, 0.026019538, 0.99966145)
+bones/14/rotation = Quaternion(-0.72058135, -0.072024815, 0.0685883, 0.68620014)
+bones/15/rotation = Quaternion(-0.59257907, 0.02036252, -0.027654052, 0.80477995)
+bones/16/rotation = Quaternion(-0.6891365, 0.0008056371, -0.0008468897, 0.72463065)
+bones/17/rotation = Quaternion(-0.46075657, 0.09485875, 0.06174601, 0.88027996)
+bones/18/rotation = Quaternion(-0.7106644, -0.061354686, -0.2849789, 0.6402958)
+
+[node name="MaoDireita" parent="EsqueletoMao/Skeleton3D" index="0" unique_id=1004264903]
+material_override = SubResource("StandardMaterial3D_rtog7")
+
+[node name="Skeleton3D" parent="EsqueletoMaoEsquerda" parent_id_path=PackedInt32Array(379656799) index="0" unique_id=1358243009]
+bones/1/rotation = Quaternion(0, 0, 0.07058541, 0.9975058)
+bones/2/rotation = Quaternion(0, 0, 0.15741812, 0.9875321)
+bones/7/rotation = Quaternion(0, 0, -0.03136329, 0.9995081)
+bones/9/rotation = Quaternion(0, 0, 0.0050679566, 0.9999872)
+bones/10/rotation = Quaternion(0, 0, -0.0077332235, 0.99997014)
+bones/12/rotation = Quaternion(0, 0, -0.027139245, 0.9996317)
+bones/14/rotation = Quaternion(0, 0, -0.099458285, 0.9950418)
+bones/16/rotation = Quaternion(0, 0, 0.0011688258, 0.99999934)
+bones/17/rotation = Quaternion(0, 0, -0.4081095, 0.91293305)
+
+[node name="MaoEsquerda" parent="EsqueletoMaoEsquerda/Skeleton3D" index="0" unique_id=354201098]
+material_override = SubResource("StandardMaterial3D_w1txm")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bhwr734dy80gx"]
+
+[ext_resource type="Script" uid="uid://bs7qmjtgf8vy6" path="res://player.gd" id="1_4flbx"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_ayasy"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ayasy"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1807041514 groups=["player"]]
+axis_lock_linear_y = true
+axis_lock_angular_y = true
+script = ExtResource("1_4flbx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=918081272]
+mesh = SubResource("SphereMesh_ayasy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1042587354]
+shape = SubResource("SphereShape3D_ayasy")

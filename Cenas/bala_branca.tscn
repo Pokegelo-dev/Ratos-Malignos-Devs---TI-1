@@ -51,7 +51,7 @@ metadata/_custom_type_script = "uid://ch7utnwrj5tip"
 [sub_resource type="SphereShape3D" id="SphereShape3D_q6n7r"]
 radius = 0.13715865
 
-[node name="BalaBranca" type="Area3D" unique_id=1527390418 node_paths=PackedStringArray("mesh", "hitbox")]
+[node name="BalaBranca" type="Area3D" unique_id=1527390418 node_paths=PackedStringArray("mesh", "hitbox") groups=["bullet"]]
 script = ExtResource("1_w4b1t")
 mesh = NodePath("MeshInstance3D")
 hitbox = NodePath("HurtBox")
