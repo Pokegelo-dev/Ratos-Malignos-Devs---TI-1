@@ -25,7 +25,7 @@ func choose_hand() -> int:
 	return randi_range(1,2)
 
 func choose_attack() -> int:
-	return 3#forcar ataque aqui se necessário
+	#forcar ataque aqui se necessário
 	return randi_range(1,3)
 
 func attack(num: int) -> void:
