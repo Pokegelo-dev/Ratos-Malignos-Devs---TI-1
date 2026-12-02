@@ -14,7 +14,11 @@
 
 [node name="fase2" type="Node" unique_id=49560712]
 script = ExtResource("1_mvsrr")
+<<<<<<< Updated upstream
 NEXT_LEVEL = "uid://03pmoidvm8tc"
+=======
+NEXT_LEVEL = "\"res://Cenas/fase_final.tscn\""
+>>>>>>> Stashed changes
 
 [node name="UI" parent="." unique_id=1752803730 instance=ExtResource("2_f7siq")]
 
