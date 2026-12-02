@@ -118,7 +118,7 @@ func _on_hurt_box_damage_received(_source: DamageSource) -> void:
 	projectile.queue_free()
 
 func die() -> void:
-	if get_parent().has_method("add_point()"):
+	if get_parent().has_method("add_point"):
 		get_parent().add_point()
 	var tween = get_tree().create_tween()
 	tween.tween_property(self,"scale",Vector3(0,0,0),0.3)

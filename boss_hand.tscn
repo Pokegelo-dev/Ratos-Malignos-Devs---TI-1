@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ckisv4cgyt2a0"]
+
+[ext_resource type="Script" uid="uid://cposwcc0d4ymn" path="res://boss_hand.gd" id="1_j75kk"]
+[ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/bala_aero.tscn" id="2_vreq3"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_x060g"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jpixk"]
+
+[node name="boss_hand" type="Area3D" unique_id=24031038]
+script = ExtResource("1_j75kk")
+blue_projectile_scene = ExtResource("2_vreq3")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1276593055]
+mesh = SubResource("BoxMesh_x060g")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1132165693]
+shape = SubResource("BoxShape3D_jpixk")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=995861418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.56366986)
