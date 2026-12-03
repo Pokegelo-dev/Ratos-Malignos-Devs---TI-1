@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://xdsfri6ahu00"]
+
+[ext_resource type="Texture2D" uid="uid://bfw26l7epdfut" path="res://Assets/Quadros/QuadrosPintura_P01.jpg" id="1_6eaxl"]
+
+[resource]
+resource_name = "Foto01"
+cull_mode = 2
+albedo_texture = ExtResource("1_6eaxl")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0

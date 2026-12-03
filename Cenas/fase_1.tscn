@@ -13,10 +13,10 @@
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
 size = Vector3(58, 4.2147827, 2.0932617)
-
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
 
 [node name="fase1" type="Node" unique_id=49560712]
 script = ExtResource("1_k6662")
@@ -54,11 +54,11 @@ enemy = ExtResource("7_i08y3")
 
 [node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("8_hhpk5")]
 
-[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Norte" parent_id_path=PackedInt32Array(263881644, 40166534) index="1" unique_id=166587958]
-shape = SubResource("BoxShape3D_gjufb")
-
 [node name="CollisionShape3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="1" unique_id=235273085]
 shape = SubResource("WorldBoundaryShape3D_jpixk")
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Norte" parent_id_path=PackedInt32Array(263881644, 40166534) index="1" unique_id=166587958]
+shape = SubResource("BoxShape3D_gjufb")
 
 [node name="CollisionShape3D" parent="Node3D/room_1/Parede_Sul" parent_id_path=PackedInt32Array(263881644, 1226619474) index="1" unique_id=930277798]
 shape = SubResource("BoxShape3D_gjufb")

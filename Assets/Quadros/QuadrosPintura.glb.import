@@ -1,0 +1,326 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://b8s8g35j5tqf4"
+path="res://.godot/imported/QuadrosPintura.glb-922363875fd7936bce091c4f7c230600.scn"
+
+[deps]
+
+source_file="res://Assets/Quadros/QuadrosPintura.glb"
+dest_files=["res://.godot/imported/QuadrosPintura.glb-922363875fd7936bce091c4f7c230600.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"Foto01": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto01.tres",
+"use_external/path": "uid://xdsfri6ahu00"
+},
+"Foto02": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto02.tres",
+"use_external/path": "uid://cmryfbrnwuyhy"
+},
+"Foto03": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto03.tres",
+"use_external/path": "uid://cdxacjkp327x8"
+},
+"Foto04": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto04.tres",
+"use_external/path": "uid://cr1eewrqo7l7i"
+},
+"Foto05": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto05.tres",
+"use_external/path": "uid://buup4ypmkxpj0"
+},
+"Foto06": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto06.tres",
+"use_external/path": "uid://vyfgw8khnb2l"
+},
+"Foto07": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto07.tres",
+"use_external/path": "uid://ba2y14dulp83s"
+},
+"Foto08": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto08.tres",
+"use_external/path": "uid://fnh2b7rotvap"
+},
+"Foto09": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto09.tres",
+"use_external/path": "uid://bf6cgf05eeqmv"
+},
+"Foto10": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto10.tres",
+"use_external/path": "uid://dj3d8nyexg7m0"
+},
+"Foto11": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto11.tres",
+"use_external/path": "uid://dfpui4u8yrvs8"
+},
+"Foto12": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://Materials/Foto12.tres",
+"use_external/path": "uid://fbhg0da0qal8"
+}
+},
+"meshes": {
+"QuadrosPintura_Foto01": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro01/Foto01.res",
+"save_to_file/path": "uid://3ftict3loj4k"
+},
+"QuadrosPintura_Foto04": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro04/Foto04.res",
+"save_to_file/path": "uid://b1b7uexve5w4c"
+},
+"QuadrosPintura_Foto05": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro05/Foto05.res",
+"save_to_file/path": "uid://3843he4p56s8"
+},
+"QuadrosPintura_Foto06": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro06/Foto06.res",
+"save_to_file/path": "uid://bq8skhsphrdl2"
+},
+"QuadrosPintura_Foto07": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro07/Foto07.res",
+"save_to_file/path": "uid://dptsgscnaluoy"
+},
+"QuadrosPintura_Foto08": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro08/Foto08.res",
+"save_to_file/path": "uid://12nbgws3hxti"
+},
+"QuadrosPintura_Foto09": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro09/Foto09.res",
+"save_to_file/path": "uid://cwxchtif0x1pt"
+},
+"QuadrosPintura_Foto10": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro10/Foto10.res",
+"save_to_file/path": "uid://bkbrshh1koyup"
+},
+"QuadrosPintura_Foto11": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro11/Foto11.res",
+"save_to_file/path": "uid://cqny8el3oph7l"
+},
+"QuadrosPintura_Foto12": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro12/Foto12.res",
+"save_to_file/path": "uid://d48tji011w8t"
+},
+"QuadrosPintura_Foto2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro02/Foto02.res",
+"save_to_file/path": "uid://df05gkpn5vgce"
+},
+"QuadrosPintura_Frame01": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro01/Frame01.res",
+"save_to_file/path": "uid://da8xd3kd5w7y5"
+},
+"QuadrosPintura_Frame02": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro02/Frame02.res",
+"save_to_file/path": "uid://cvh3llojf5gdk"
+},
+"QuadrosPintura_Frame03": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro03/Frame03.res",
+"save_to_file/path": "uid://cqmjts52m78ye"
+},
+"QuadrosPintura_Frame04": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro04/Frame04.res",
+"save_to_file/path": "uid://cjx44u2qik6kd"
+},
+"QuadrosPintura_Frame05": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro05/Frame05.res",
+"save_to_file/path": "uid://b2ghdm4meg7if"
+},
+"QuadrosPintura_Frame06": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro06/Frame06.res",
+"save_to_file/path": "uid://d3kkin4ux6q50"
+},
+"QuadrosPintura_Frame07": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro07/Frame07.res",
+"save_to_file/path": "uid://bjeigsy6wi4aq"
+},
+"QuadrosPintura_Frame08": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro08/Frame08.res",
+"save_to_file/path": "uid://cffgoo5ngiipa"
+},
+"QuadrosPintura_Frame09": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro09/Frame09.res",
+"save_to_file/path": "uid://dkvw7igne1f5r"
+},
+"QuadrosPintura_Frame10": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro10/Frame10.res",
+"save_to_file/path": "uid://ccruhcc3qentw"
+},
+"QuadrosPintura_Frame11": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro11/Frame11.res",
+"save_to_file/path": "uid://buaw6ohemuos0"
+},
+"QuadrosPintura_Frame12": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro12/Frame12.res",
+"save_to_file/path": "uid://b65ssdcr176ik"
+},
+"QuadrosPintura_Froto03": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Assets/Quadros/Quadro03/Foto03.res",
+"save_to_file/path": "uid://dq5k33pg20t6e"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

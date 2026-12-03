@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ba2y14dulp83s"]
+
+[ext_resource type="Texture2D" uid="uid://ixp85edw8pxu" path="res://Assets/Quadros/QuadrosPintura_P07.jpg" id="1_hcwdy"]
+
+[resource]
+resource_name = "Foto07"
+cull_mode = 2
+albedo_texture = ExtResource("1_hcwdy")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0

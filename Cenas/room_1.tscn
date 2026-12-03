@@ -4,25 +4,19 @@
 [ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="1_uy4n3"]
 [ext_resource type="ArrayMesh" uid="uid://b3clycx2jhand" path="res://Assets/PisoMadeira.res" id="3_bwcd5"]
 [ext_resource type="Material" uid="uid://bfhgc5rjpj66u" path="res://PisoMadeira.tres" id="3_ewfnt"]
-[ext_resource type="PackedScene" uid="uid://bwyqw5skncxtv" path="res://Cenas/painting_frames.tscn" id="4_bwcd5"]
+[ext_resource type="Material" uid="uid://xdsfri6ahu00" path="res://Materials/Foto01.tres" id="5_aw5la"]
+[ext_resource type="ArrayMesh" uid="uid://3ftict3loj4k" path="res://Assets/Quadros/Quadro01/Foto01.res" id="5_l26w7"]
+[ext_resource type="ArrayMesh" uid="uid://da8xd3kd5w7y5" path="res://Assets/Quadros/Quadro01/Frame01.res" id="6_l26w7"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
 size = Vector3(58, 4.2147827, 2.0932617)
 
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1uevc"]
+vertex_color_use_as_albedo = true
 
 [node name="room_1" type="Node3D" unique_id=263881644]
-
-[node name="Parede_Norte" type="StaticBody3D" parent="." unique_id=40166534]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -29)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Parede_Norte" unique_id=1519965011]
-transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
-mesh = ExtResource("1_tglcs")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Norte" unique_id=166587958]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
-shape = SubResource("BoxShape3D_gjufb")
 
 [node name="doorNextLevel" parent="." unique_id=1402081829 instance=ExtResource("1_uy4n3")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -28.064642)
@@ -36,6 +30,17 @@ mesh = ExtResource("3_bwcd5")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=235273085]
 shape = SubResource("WorldBoundaryShape3D_jpixk")
+
+[node name="Parede_Norte" type="StaticBody3D" parent="." unique_id=40166534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -29)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Parede_Norte" unique_id=1519965011]
+transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
+mesh = ExtResource("1_tglcs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Parede_Norte" unique_id=166587958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
+shape = SubResource("BoxShape3D_gjufb")
 
 [node name="Parede_Sul" type="StaticBody3D" parent="." unique_id=1226619474]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 29)
@@ -70,5 +75,12 @@ mesh = ExtResource("1_tglcs")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
 shape = SubResource("BoxShape3D_gjufb")
 
-[node name="PaintingFrames" parent="." unique_id=362503988 instance=ExtResource("4_bwcd5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -3)
+[node name="Foto01" type="MeshInstance3D" parent="." unique_id=1769279281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5015125, 0.0041337013, -10.401347)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="." unique_id=147198443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5015125, 0.0041337013, -10.401347)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
