@@ -14,6 +14,20 @@
 [ext_resource type="Texture2D" uid="uid://cqi25j6qi788s" path="res://Images/tapete_meio.png" id="12_lvv8i"]
 [ext_resource type="Texture2D" uid="uid://cb08lca1gqe60" path="res://Images/tapete_ponta.png" id="13_22dno"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="14_22dno"]
+[ext_resource type="ArrayMesh" uid="uid://d48tji011w8t" path="res://Assets/Quadros/Quadro12/Foto12.res" id="15_usxbh"]
+[ext_resource type="ArrayMesh" uid="uid://b65ssdcr176ik" path="res://Assets/Quadros/Quadro12/Frame12.res" id="16_okvix"]
+[ext_resource type="ArrayMesh" uid="uid://12nbgws3hxti" path="res://Assets/Quadros/Quadro08/Foto08.res" id="17_ju1ci"]
+[ext_resource type="ArrayMesh" uid="uid://cffgoo5ngiipa" path="res://Assets/Quadros/Quadro08/Frame08.res" id="18_pu88e"]
+[ext_resource type="ArrayMesh" uid="uid://df05gkpn5vgce" path="res://Assets/Quadros/Quadro02/Foto02.res" id="19_80gmh"]
+[ext_resource type="ArrayMesh" uid="uid://cvh3llojf5gdk" path="res://Assets/Quadros/Quadro02/Frame02.res" id="20_6vwge"]
+[ext_resource type="ArrayMesh" uid="uid://3843he4p56s8" path="res://Assets/Quadros/Quadro05/Foto05.res" id="21_xpgr3"]
+[ext_resource type="ArrayMesh" uid="uid://b2ghdm4meg7if" path="res://Assets/Quadros/Quadro05/Frame05.res" id="22_i2dkd"]
+[ext_resource type="ArrayMesh" uid="uid://bq8skhsphrdl2" path="res://Assets/Quadros/Quadro06/Foto06.res" id="23_8vo1r"]
+[ext_resource type="ArrayMesh" uid="uid://d3kkin4ux6q50" path="res://Assets/Quadros/Quadro06/Frame06.res" id="24_mm3si"]
+[ext_resource type="ArrayMesh" uid="uid://bkbrshh1koyup" path="res://Assets/Quadros/Quadro10/Foto10.res" id="25_rr0oc"]
+[ext_resource type="ArrayMesh" uid="uid://ccruhcc3qentw" path="res://Assets/Quadros/Quadro10/Frame10.res" id="26_l4bv8"]
+[ext_resource type="ArrayMesh" uid="uid://b1b7uexve5w4c" path="res://Assets/Quadros/Quadro04/Foto04.res" id="27_y4gap"]
+[ext_resource type="ArrayMesh" uid="uid://cjx44u2qik6kd" path="res://Assets/Quadros/Quadro04/Frame04.res" id="28_kd56v"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -748,6 +762,27 @@ albedo_texture = ExtResource("12_lvv8i")
 transparency = 1
 albedo_texture = ExtResource("13_22dno")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8vo1r"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wjjsi"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mm3si"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rr0oc"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_klije"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l4bv8"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y4gap"]
+vertex_color_use_as_albedo = true
+
 [node name="Menu" type="Node3D" unique_id=268829818]
 script = ExtResource("1_qif5a")
 
@@ -1038,13 +1073,13 @@ spot_range = 9.945186
 spot_angle = 18.025414
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="light" unique_id=803993746]
-transform = Transform3D(-4.1033335e-08, -0.51633024, 0.85638964, 1.5064867e-08, 0.85638964, 0.51633024, -1, 3.4088146e-08, -2.7362077e-08, -4.860175, 4.543798, -3.7075028)
+transform = Transform3D(-4.019171e-08, -0.47095907, 0.8821552, 1.7184618e-08, 0.8821552, 0.47095907, -1, 3.4088146e-08, -2.7362077e-08, -4.860175, 4.543798, -3.7075028)
 light_energy = 1.935
 spot_range = 9.945186
 spot_angle = 14.588674
 
 [node name="SpotLight3D7" type="SpotLight3D" parent="light" unique_id=1478963239]
-transform = Transform3D(-4.1033335e-08, -0.51633024, 0.85638964, 1.5064867e-08, 0.85638964, 0.51633024, -1, 3.4088146e-08, -2.7362077e-08, -4.860175, 3.4370775, -2.27598)
+transform = Transform3D(-4.1080952e-08, -0.5190464, 0.85474604, 1.4934521e-08, 0.85474604, 0.5190464, -1, 3.4088146e-08, -2.7362077e-08, -4.860175, 3.4370775, -2.27598)
 light_energy = 1.935
 spot_range = 9.945186
 spot_angle = 14.588674
@@ -1109,6 +1144,80 @@ spot_range = 9.945186
 spot_angle = 11.362064
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("14_22dno")]
+
+[node name="YellowFrame01" type="Node3D" parent="." unique_id=99361232]
+transform = Transform3D(-2.8, 0, -2.4478376e-07, 0, 2.8, 0, 2.4478376e-07, 0, -2.8, 4.6977835, 1.0019498, -8.10943)
+
+[node name="Foto12" type="MeshInstance3D" parent="YellowFrame01" unique_id=1714976965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.7683716e-07, 0)
+mesh = ExtResource("15_usxbh")
+
+[node name="Frame12" type="MeshInstance3D" parent="YellowFrame01" unique_id=1781707203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.7683716e-07, 0)
+material_override = SubResource("StandardMaterial3D_8vo1r")
+mesh = ExtResource("16_okvix")
+
+[node name="YellowFrame02" type="Node3D" parent="." unique_id=1660851125]
+transform = Transform3D(-1.2239188e-07, 0, -2.8, 0, 2.8, 0, 2.8, 0, -1.2239188e-07, 8.060379, 1.4312212, 3.6063187)
+
+[node name="Foto10" type="MeshInstance3D" parent="YellowFrame02" unique_id=1387073921]
+mesh = ExtResource("25_rr0oc")
+
+[node name="Frame10" type="MeshInstance3D" parent="YellowFrame02" unique_id=324970461]
+material_override = SubResource("StandardMaterial3D_wjjsi")
+mesh = ExtResource("26_l4bv8")
+
+[node name="RoundFrame" type="Node3D" parent="." unique_id=1838010976]
+transform = Transform3D(-2.8, 0, -2.4478376e-07, 0, 2.8, 0, 2.4478376e-07, 0, -2.8, 4.035841, 0.99525714, 8.043518)
+
+[node name="Foto08" type="MeshInstance3D" parent="RoundFrame" unique_id=240683376]
+mesh = ExtResource("17_ju1ci")
+
+[node name="Frame08" type="MeshInstance3D" parent="RoundFrame" unique_id=606831084]
+material_override = SubResource("StandardMaterial3D_mm3si")
+mesh = ExtResource("18_pu88e")
+
+[node name="BlackFrame" type="Node3D" parent="." unique_id=547571929]
+transform = Transform3D(-2.8, 0, -2.4478376e-07, 0, 2.8, 0, 2.4478376e-07, 0, -2.8, -2.940625, 1.7266538, 8.124976)
+
+[node name="Foto02" type="MeshInstance3D" parent="BlackFrame" unique_id=653050102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019030452, 0, 0)
+mesh = ExtResource("19_80gmh")
+
+[node name="Frame02" type="MeshInstance3D" parent="BlackFrame" unique_id=158167573]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -0.0021266937)
+material_override = SubResource("StandardMaterial3D_rr0oc")
+mesh = ExtResource("20_6vwge")
+
+[node name="RedFrame01" type="Node3D" parent="." unique_id=1304824272]
+transform = Transform3D(-1.2239188e-07, 0, -2.8, 0, 2.8, 0, 2.8, 0, -1.2239188e-07, 8.046456, 0.959393, -1.7479985)
+
+[node name="Foto04" type="MeshInstance3D" parent="RedFrame01" unique_id=30097881]
+mesh = ExtResource("27_y4gap")
+
+[node name="Frame04" type="MeshInstance3D" parent="RedFrame01" unique_id=640490106]
+material_override = SubResource("StandardMaterial3D_klije")
+mesh = ExtResource("28_kd56v")
+
+[node name="RedFrame02" type="Node3D" parent="." unique_id=577282363]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, -8.147547, 0.9085717, -2.375989)
+
+[node name="Foto05" type="MeshInstance3D" parent="RedFrame02" unique_id=1153849073]
+mesh = ExtResource("21_xpgr3")
+
+[node name="Frame05" type="MeshInstance3D" parent="RedFrame02" unique_id=1255594759]
+material_override = SubResource("StandardMaterial3D_l4bv8")
+mesh = ExtResource("22_i2dkd")
+
+[node name="RedFrame03" type="Node3D" parent="." unique_id=1048276674]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, -8.147547, 2.0659497, -3.8266692)
+
+[node name="Foto06" type="MeshInstance3D" parent="RedFrame03" unique_id=1530836304]
+mesh = ExtResource("23_8vo1r")
+
+[node name="Frame06" type="MeshInstance3D" parent="RedFrame03" unique_id=1708319981]
+material_override = SubResource("StandardMaterial3D_y4gap")
+mesh = ExtResource("24_mm3si")
 
 [connection signal="pressed" from="CanvasLayer/Control/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/Control/Button2" to="." method="_on_button_2_pressed"]

@@ -7,6 +7,28 @@
 [ext_resource type="Material" uid="uid://xdsfri6ahu00" path="res://Materials/Foto01.tres" id="5_aw5la"]
 [ext_resource type="ArrayMesh" uid="uid://3ftict3loj4k" path="res://Assets/Quadros/Quadro01/Foto01.res" id="5_l26w7"]
 [ext_resource type="ArrayMesh" uid="uid://da8xd3kd5w7y5" path="res://Assets/Quadros/Quadro01/Frame01.res" id="6_l26w7"]
+[ext_resource type="ArrayMesh" uid="uid://df05gkpn5vgce" path="res://Assets/Quadros/Quadro02/Foto02.res" id="8_521d5"]
+[ext_resource type="ArrayMesh" uid="uid://cvh3llojf5gdk" path="res://Assets/Quadros/Quadro02/Frame02.res" id="9_d61fl"]
+[ext_resource type="ArrayMesh" uid="uid://dq5k33pg20t6e" path="res://Assets/Quadros/Quadro03/Foto03.res" id="10_hassr"]
+[ext_resource type="ArrayMesh" uid="uid://cqmjts52m78ye" path="res://Assets/Quadros/Quadro03/Frame03.res" id="11_gkh5h"]
+[ext_resource type="ArrayMesh" uid="uid://b1b7uexve5w4c" path="res://Assets/Quadros/Quadro04/Foto04.res" id="12_acqam"]
+[ext_resource type="ArrayMesh" uid="uid://cjx44u2qik6kd" path="res://Assets/Quadros/Quadro04/Frame04.res" id="13_fsgbc"]
+[ext_resource type="ArrayMesh" uid="uid://3843he4p56s8" path="res://Assets/Quadros/Quadro05/Foto05.res" id="14_5byed"]
+[ext_resource type="ArrayMesh" uid="uid://b2ghdm4meg7if" path="res://Assets/Quadros/Quadro05/Frame05.res" id="15_dexqw"]
+[ext_resource type="ArrayMesh" uid="uid://bq8skhsphrdl2" path="res://Assets/Quadros/Quadro06/Foto06.res" id="16_0253n"]
+[ext_resource type="ArrayMesh" uid="uid://d3kkin4ux6q50" path="res://Assets/Quadros/Quadro06/Frame06.res" id="17_4fohd"]
+[ext_resource type="ArrayMesh" uid="uid://dptsgscnaluoy" path="res://Assets/Quadros/Quadro07/Foto07.res" id="18_750qq"]
+[ext_resource type="ArrayMesh" uid="uid://bjeigsy6wi4aq" path="res://Assets/Quadros/Quadro07/Frame07.res" id="19_1hem7"]
+[ext_resource type="ArrayMesh" uid="uid://12nbgws3hxti" path="res://Assets/Quadros/Quadro08/Foto08.res" id="20_h0nyq"]
+[ext_resource type="ArrayMesh" uid="uid://cwxchtif0x1pt" path="res://Assets/Quadros/Quadro09/Foto09.res" id="21_acqam"]
+[ext_resource type="ArrayMesh" uid="uid://cffgoo5ngiipa" path="res://Assets/Quadros/Quadro08/Frame08.res" id="21_y85ss"]
+[ext_resource type="ArrayMesh" uid="uid://dkvw7igne1f5r" path="res://Assets/Quadros/Quadro09/Frame09.res" id="22_fsgbc"]
+[ext_resource type="ArrayMesh" uid="uid://bkbrshh1koyup" path="res://Assets/Quadros/Quadro10/Foto10.res" id="23_5byed"]
+[ext_resource type="ArrayMesh" uid="uid://ccruhcc3qentw" path="res://Assets/Quadros/Quadro10/Frame10.res" id="24_dexqw"]
+[ext_resource type="ArrayMesh" uid="uid://cqny8el3oph7l" path="res://Assets/Quadros/Quadro11/Foto11.res" id="25_5byed"]
+[ext_resource type="ArrayMesh" uid="uid://buaw6ohemuos0" path="res://Assets/Quadros/Quadro11/Frame11.res" id="26_dexqw"]
+[ext_resource type="ArrayMesh" uid="uid://d48tji011w8t" path="res://Assets/Quadros/Quadro12/Foto12.res" id="27_0253n"]
+[ext_resource type="ArrayMesh" uid="uid://b65ssdcr176ik" path="res://Assets/Quadros/Quadro12/Frame12.res" id="28_4fohd"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
 
@@ -14,6 +36,39 @@
 size = Vector3(58, 4.2147827, 2.0932617)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1uevc"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0253n"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4fohd"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_750qq"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1hem7"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h0nyq"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y85ss"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_avdna"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grq5g"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q325v"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5bh17"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6yhf7"]
 vertex_color_use_as_albedo = true
 
 [node name="room_1" type="Node3D" unique_id=263881644]
@@ -75,12 +130,3320 @@ mesh = ExtResource("1_tglcs")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
 shape = SubResource("BoxShape3D_gjufb")
 
-[node name="Foto01" type="MeshInstance3D" parent="." unique_id=1769279281]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5015125, 0.0041337013, -10.401347)
+[node name="QuadrosParedeNorte" type="Node3D" parent="." unique_id=851771412]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.06485939, -0.032910347, -27.986032)
+
+[node name="Conjunto01" type="Node3D" parent="QuadrosParedeNorte" unique_id=1207190310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.103863, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=1269493315]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro01" unique_id=1408651538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024758339, 0, 0)
 material_override = ExtResource("5_aw5la")
 mesh = ExtResource("5_l26w7")
 
-[node name="Frame01" type="MeshInstance3D" parent="." unique_id=147198443]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5015125, 0.0041337013, -10.401347)
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro01" unique_id=1399533308]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 material_override = SubResource("StandardMaterial3D_1uevc")
 mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=657026133]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro02" unique_id=1755276499]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro02" unique_id=1651256858]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=1524711277]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro03" unique_id=1607479932]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro03" unique_id=884629165]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=1715242156]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro04" unique_id=243576492]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro04" unique_id=1810455962]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=1789166284]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro05" unique_id=1649536790]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro05" unique_id=465724567]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=1073521151]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro06" unique_id=60722101]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro06" unique_id=1319851424]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=689313904]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro07" unique_id=2003345711]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro07" unique_id=1770680070]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=259892362]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro08" unique_id=1424141065]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro08" unique_id=1421064500]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=1009364682]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro09" unique_id=1005335891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro09" unique_id=1036254416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=482258309]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro10" unique_id=329125829]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro10" unique_id=1036009750]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=449529657]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro11" unique_id=122583687]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro11" unique_id=1574950163]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeNorte/Conjunto01" unique_id=1570074134]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro12" unique_id=2139689014]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto01/Quadro12" unique_id=1133698583]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto02" type="Node3D" parent="QuadrosParedeNorte" unique_id=267996927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.408524, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=1363574645]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro01" unique_id=1759429356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024759293, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro01" unique_id=2083913006]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=1584893485]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro02" unique_id=513668336]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro02" unique_id=1625494698]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=1108970673]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro03" unique_id=48973022]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro03" unique_id=237257158]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=1376567440]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro04" unique_id=1019556854]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro04" unique_id=278891357]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=199239757]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro05" unique_id=146957100]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro05" unique_id=1033859939]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=1617411166]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro06" unique_id=1446367258]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro06" unique_id=1752103569]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=1708068942]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro07" unique_id=83972046]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro07" unique_id=838724912]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=31104369]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro08" unique_id=696933683]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro08" unique_id=2119233141]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=1163813835]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro09" unique_id=1361493532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro09" unique_id=3837200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=74028814]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro10" unique_id=72584948]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro10" unique_id=2015754811]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=513043519]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro11" unique_id=325350836]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro11" unique_id=404457551]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeNorte/Conjunto02" unique_id=1318978384]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro12" unique_id=1259738923]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto02/Quadro12" unique_id=2036107732]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto03" type="Node3D" parent="QuadrosParedeNorte" unique_id=1797112641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.678356, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=1334442784]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.67990494, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro01" unique_id=592604490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024758816, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro01" unique_id=2038238711]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=2084462375]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro02" unique_id=1649787899]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro02" unique_id=561511583]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=1371224815]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.2107844, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro03" unique_id=2014081319]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro03" unique_id=1575437998]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=2087896316]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.1844316, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro04" unique_id=1221089988]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro04" unique_id=1226218676]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=119963103]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.80412674, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro05" unique_id=1058243610]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro05" unique_id=1965474007]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=1232771081]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.0478477, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro06" unique_id=535348227]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro06" unique_id=1743643253]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=1343579577]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.0151935, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro07" unique_id=745995813]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro07" unique_id=1368518000]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=889321000]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro08" unique_id=1599453089]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro08" unique_id=1564599864]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=228310320]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro09" unique_id=1452263494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro09" unique_id=315686056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=809060236]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.3805585, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro10" unique_id=1460006201]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro10" unique_id=761317041]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=1079655554]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.8580408, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro11" unique_id=1292390210]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro11" unique_id=873230536]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeNorte/Conjunto03" unique_id=150607001]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro12" unique_id=854136593]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto03/Quadro12" unique_id=1308881001]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto04" type="Node3D" parent="QuadrosParedeNorte" unique_id=466009260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.038742, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeNorte/Conjunto04" unique_id=929391631]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.90879107, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro01" unique_id=569194092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024758816, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro01" unique_id=1453493550]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeNorte/Conjunto04" unique_id=809215943]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro03" unique_id=1452711383]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro03" unique_id=142177513]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeNorte/Conjunto04" unique_id=2031657339]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -1.1254864, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro05" unique_id=101016403]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro05" unique_id=542274678]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeNorte/Conjunto04" unique_id=479715525]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.4078584, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro06" unique_id=545147581]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro06" unique_id=1894853961]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeNorte/Conjunto04" unique_id=1854878114]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.3504796, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro07" unique_id=1743441380]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro07" unique_id=1975660842]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeNorte/Conjunto04" unique_id=631873808]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.21855044, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro09" unique_id=715738972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro09" unique_id=1376483307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeNorte/Conjunto04" unique_id=1201769557]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro10" unique_id=512978101]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro10" unique_id=1394137480]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeNorte/Conjunto04" unique_id=1849391857]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.69967127, 2.1153078, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro11" unique_id=1827948486]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto04/Quadro11" unique_id=1689546790]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Conjunto05" type="Node3D" parent="QuadrosParedeNorte" unique_id=1175555875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.795536, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=38607351]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro01" unique_id=1350260278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024759293, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro01" unique_id=422221745]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=1710215203]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro02" unique_id=1658972339]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro02" unique_id=787267444]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=1053376986]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro03" unique_id=428941609]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro03" unique_id=1071373191]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=1163076874]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro04" unique_id=1024848601]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro04" unique_id=1660936868]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=93609534]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro05" unique_id=754485106]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro05" unique_id=920645858]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=569447332]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro06" unique_id=886586537]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro06" unique_id=2046368727]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=636010148]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro07" unique_id=1987504082]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro07" unique_id=1167792300]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=1569356575]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro08" unique_id=1100445858]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro08" unique_id=1035856179]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=63217666]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro09" unique_id=293948773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro09" unique_id=1186852187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=380229367]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro10" unique_id=146582429]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro10" unique_id=1398044184]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=1627162547]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro11" unique_id=398334807]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro11" unique_id=887698591]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeNorte/Conjunto05" unique_id=1685179986]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro12" unique_id=2056821641]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto05/Quadro12" unique_id=748561108]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto06" type="Node3D" parent="QuadrosParedeNorte" unique_id=1234459499]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.521727, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=1326226371]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro01" unique_id=1140987444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.024758339, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro01" unique_id=1110688148]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=423730286]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro02" unique_id=931328602]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro02" unique_id=1359848892]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=249165520]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro03" unique_id=615801951]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro03" unique_id=2041355732]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=1535071749]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro04" unique_id=646849566]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro04" unique_id=227389125]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=1597365757]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro05" unique_id=137469882]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro05" unique_id=695981941]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=467604914]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro06" unique_id=1796609637]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro06" unique_id=984345573]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=708317096]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro07" unique_id=831871138]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro07" unique_id=360170055]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=1223197363]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro08" unique_id=2083620768]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro08" unique_id=48704054]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=1388572040]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro09" unique_id=678826176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro09" unique_id=858865489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=107563803]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro10" unique_id=678304838]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro10" unique_id=2047666006]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=773578466]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro11" unique_id=1371952480]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro11" unique_id=366492346]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeNorte/Conjunto06" unique_id=499416259]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro12" unique_id=2104038069]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto06/Quadro12" unique_id=1533208036]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto07" type="Node3D" parent="QuadrosParedeNorte" unique_id=1781696185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.234205, 0, -28.04449)
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeNorte/Conjunto07" unique_id=191353157]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto07/Quadro02" unique_id=206055065]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto07/Quadro02" unique_id=877097912]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeNorte/Conjunto07" unique_id=275110260]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto07/Quadro04" unique_id=2092212002]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto07/Quadro04" unique_id=1020575091]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeNorte/Conjunto07" unique_id=871981784]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto07/Quadro08" unique_id=1724395715]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto07/Quadro08" unique_id=1241557775]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeNorte/Conjunto07" unique_id=79071727]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto07/Quadro12" unique_id=1559483794]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeNorte/Conjunto07/Quadro12" unique_id=936352309]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="QuadrosParedeSul" type="Node3D" parent="." unique_id=804791461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.037254333, -0.032910347, 28.044798)
+
+[node name="Conjunto01" type="Node3D" parent="QuadrosParedeSul" unique_id=1557846828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.211487, 0, -28.044798)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1262389838]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro01" unique_id=725546321]
+transform = Transform3D(1, 0, 4.2632564e-14, 0, 1, 0, -4.2632564e-14, 0, 1, -0.016052246, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro01" unique_id=956225102]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1761947818]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro02" unique_id=659541012]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro02" unique_id=360054473]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1910156719]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro03" unique_id=380440866]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro03" unique_id=844586924]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1560176496]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro04" unique_id=424245766]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro04" unique_id=1199682814]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=2101093675]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro05" unique_id=282286952]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro05" unique_id=1386520412]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1103182404]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro06" unique_id=1554781953]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro06" unique_id=834888708]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1152839508]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro07" unique_id=2039725189]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro07" unique_id=1873783216]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=79754767]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro08" unique_id=2039139898]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro08" unique_id=1095520008]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=779765970]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro09" unique_id=1445643741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro09" unique_id=63143738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1364313599]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro10" unique_id=929368027]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro10" unique_id=1366362369]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1897728818]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro11" unique_id=1613308198]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro11" unique_id=896735669]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeSul/Conjunto01" unique_id=1642229626]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro12" unique_id=920626096]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto01/Quadro12" unique_id=383817734]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto02" type="Node3D" parent="QuadrosParedeSul" unique_id=1505602093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.51615, 0, -28.044798)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=273745822]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro01" unique_id=312117387]
+transform = Transform3D(1, 0, 4.2632564e-14, 0, 1, 0, -4.2632564e-14, 0, 1, -0.016050339, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro01" unique_id=598215956]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=1056653533]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro02" unique_id=601063921]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro02" unique_id=1967774858]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=418822560]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro03" unique_id=1695511374]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro03" unique_id=246970414]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=2059203899]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro04" unique_id=213577986]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro04" unique_id=760002816]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=61329080]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro05" unique_id=1039672151]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro05" unique_id=1063772411]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=1805622907]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro06" unique_id=615939719]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro06" unique_id=968868427]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=726531457]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro07" unique_id=165923044]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro07" unique_id=388703434]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=439058289]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro08" unique_id=1237862861]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro08" unique_id=1472281027]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=1830230101]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro09" unique_id=42038191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro09" unique_id=647143668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=1370556476]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro10" unique_id=726239789]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro10" unique_id=1565798798]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=1120192138]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro11" unique_id=1231985436]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro11" unique_id=1578730732]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeSul/Conjunto02" unique_id=1333939343]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro12" unique_id=275313338]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto02/Quadro12" unique_id=1806685352]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto03" type="Node3D" parent="QuadrosParedeSul" unique_id=689157299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.785983, 0, -28.044798)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=43322987]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro01" unique_id=1769279281]
+transform = Transform3D(1, 0, 4.2632564e-14, 0, 1, 0, -4.2632564e-14, 0, 1, -0.016050577, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro01" unique_id=147198443]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=1825770826]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro02" unique_id=1826672729]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro02" unique_id=2014360588]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=1054050806]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro03" unique_id=796061247]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro03" unique_id=1972359792]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=983994508]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro04" unique_id=1289199526]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro04" unique_id=336114925]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=1248811726]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro05" unique_id=1881664114]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro05" unique_id=1840067235]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=763794505]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro06" unique_id=2118890451]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro06" unique_id=746927305]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=1646072133]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro07" unique_id=919448915]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro07" unique_id=883212269]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=1792529026]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro08" unique_id=1649314321]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro08" unique_id=404155462]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=1674122431]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro09" unique_id=1128807494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro09" unique_id=480273731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=1066184588]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro10" unique_id=1334902709]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro10" unique_id=1592896579]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=117502024]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro11" unique_id=1301343423]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro11" unique_id=1919256757]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeSul/Conjunto03" unique_id=1440762607]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro12" unique_id=1089667045]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto03/Quadro12" unique_id=1483706581]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto04" type="Node3D" parent="QuadrosParedeSul" unique_id=1212220606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9311132, 0, -28.044798)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=95629381]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro01" unique_id=428580697]
+transform = Transform3D(1, 0, 4.2632564e-14, 0, 1, 0, -4.2632564e-14, 0, 1, -0.016050577, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro01" unique_id=433679172]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=1713315869]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro02" unique_id=1302132194]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro02" unique_id=73203674]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=138741324]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro03" unique_id=989549809]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro03" unique_id=976686893]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=1066779597]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro04" unique_id=229476190]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro04" unique_id=1002963504]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=1440678045]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro05" unique_id=759461530]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro05" unique_id=2130510668]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=1130012444]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro06" unique_id=190511414]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro06" unique_id=1199524973]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=1314270828]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro07" unique_id=1965634232]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro07" unique_id=318069577]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=700674465]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro08" unique_id=1532793048]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro08" unique_id=1801769471]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=1734955942]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro09" unique_id=1596678682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro09" unique_id=220729550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=1269530381]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro10" unique_id=502564074]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro10" unique_id=1689567875]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=893155248]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro11" unique_id=5396384]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro11" unique_id=1919953409]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeSul/Conjunto04" unique_id=711309058]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro12" unique_id=346871776]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto04/Quadro12" unique_id=1156770797]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto05" type="Node3D" parent="QuadrosParedeSul" unique_id=954417185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.687907, 0, -28.044798)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=255527030]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro01" unique_id=981759330]
+transform = Transform3D(1, 0, 4.2632564e-14, 0, 1, 0, -4.2632564e-14, 0, 1, -0.016051292, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro01" unique_id=531126395]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=620738877]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro02" unique_id=263176963]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro02" unique_id=815596614]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=1758776511]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro03" unique_id=1809885900]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro03" unique_id=1483883910]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=2124734450]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro04" unique_id=359909453]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro04" unique_id=1753311762]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=1918832729]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro05" unique_id=119639345]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro05" unique_id=704255815]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=1423393424]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro06" unique_id=2040168511]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro06" unique_id=114897302]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=1042664598]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro07" unique_id=1109297404]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro07" unique_id=2135719703]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=1088995617]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro08" unique_id=566739289]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro08" unique_id=350309262]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=38954981]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro09" unique_id=1278071903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro09" unique_id=1658406282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=486472543]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro10" unique_id=1814959693]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro10" unique_id=167637679]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=541878898]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro11" unique_id=104696391]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro11" unique_id=1509318302]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeSul/Conjunto05" unique_id=1966622853]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro12" unique_id=1979637928]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto05/Quadro12" unique_id=820241571]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto06" type="Node3D" parent="QuadrosParedeSul" unique_id=1103538608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.414099, 0, -28.044798)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=117068624]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro01" unique_id=123632422]
+transform = Transform3D(1, 0, 4.2632564e-14, 0, 1, 0, -4.2632564e-14, 0, 1, -0.016050339, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro01" unique_id=2125103398]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=1387942338]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro02" unique_id=1627292635]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro02" unique_id=2026667072]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=1422146048]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro03" unique_id=1675630609]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro03" unique_id=1634672582]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=404117323]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro04" unique_id=1551047146]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro04" unique_id=1122793554]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=1245560300]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro05" unique_id=819398990]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro05" unique_id=1246847237]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=662827973]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro06" unique_id=1685912409]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro06" unique_id=148664621]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=1821132930]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro07" unique_id=779664402]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro07" unique_id=2034057294]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=1320523867]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro08" unique_id=908790304]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro08" unique_id=858952577]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=88997286]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro09" unique_id=859672466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro09" unique_id=1784330795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=1592304718]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro10" unique_id=18753645]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro10" unique_id=1012756160]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=196320101]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro11" unique_id=1718482855]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro11" unique_id=161573400]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeSul/Conjunto06" unique_id=232952878]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro12" unique_id=625121445]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto06/Quadro12" unique_id=1645150454]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto07" type="Node3D" parent="QuadrosParedeSul" unique_id=716935127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.126577, 0, -28.044798)
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeSul/Conjunto07" unique_id=1536562646]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto07/Quadro02" unique_id=1053300971]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto07/Quadro02" unique_id=1537268959]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeSul/Conjunto07" unique_id=1801904157]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto07/Quadro04" unique_id=1179303398]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto07/Quadro04" unique_id=1746567693]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeSul/Conjunto07" unique_id=876008725]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto07/Quadro08" unique_id=2081383685]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto07/Quadro08" unique_id=2095158744]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeSul/Conjunto07" unique_id=579578696]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto07/Quadro12" unique_id=773477900]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeSul/Conjunto07/Quadro12" unique_id=1081453762]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="QuadrosParedeLeste" type="Node3D" parent="." unique_id=458311155]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.977594, -0.032910347, 0.1275158)
+
+[node name="Conjunto01" type="Node3D" parent="QuadrosParedeLeste" unique_id=899739431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.103863, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=2058953824]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro01" unique_id=2027528322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029994965, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro01" unique_id=1593008321]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=225381113]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro02" unique_id=700593567]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro02" unique_id=2002331232]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=679226831]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro03" unique_id=2123769308]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro03" unique_id=1254530793]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=1561210247]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro04" unique_id=1139458820]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro04" unique_id=1655024561]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=284402916]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro05" unique_id=1518282389]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro05" unique_id=1784953432]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=1052476841]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro06" unique_id=1289435190]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro06" unique_id=1112947650]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=1435509350]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro07" unique_id=1156771940]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro07" unique_id=1418240079]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=1066344067]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro08" unique_id=538341402]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro08" unique_id=1756993466]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=971469646]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro09" unique_id=961169347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro09" unique_id=1727974913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=167355206]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro10" unique_id=1015327906]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro10" unique_id=934329862]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=1580675589]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro11" unique_id=383457991]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro11" unique_id=493356864]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeLeste/Conjunto01" unique_id=179821526]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro12" unique_id=340129881]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto01/Quadro12" unique_id=1982162062]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto02" type="Node3D" parent="QuadrosParedeLeste" unique_id=950612239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.408524, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=965492556]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro01" unique_id=481735484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029994965, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro01" unique_id=840240759]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=499674296]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro02" unique_id=1533103802]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro02" unique_id=1517851864]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=582907286]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro03" unique_id=1111536366]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro03" unique_id=1581342182]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=871334622]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro04" unique_id=787754808]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro04" unique_id=1382365972]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=149534550]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro05" unique_id=868080617]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro05" unique_id=2102988057]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=181069353]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro06" unique_id=147440319]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro06" unique_id=438907969]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=1321180367]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro07" unique_id=1365177303]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro07" unique_id=1578986092]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=730724600]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro08" unique_id=1462866232]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro08" unique_id=1997501874]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=1503825358]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro09" unique_id=1476041946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro09" unique_id=777675827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=197809911]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro10" unique_id=153106852]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro10" unique_id=1151829498]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=1209957000]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro11" unique_id=1924576694]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro11" unique_id=1222839774]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeLeste/Conjunto02" unique_id=2029636152]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro12" unique_id=832534489]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto02/Quadro12" unique_id=369905961]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto03" type="Node3D" parent="QuadrosParedeLeste" unique_id=711046990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.678356, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=769824926]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro01" unique_id=247432216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029994965, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro01" unique_id=1166293437]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=570044170]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro02" unique_id=19235514]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro02" unique_id=317772456]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=1507104638]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro03" unique_id=783430582]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro03" unique_id=2098986220]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=371455804]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro04" unique_id=1899892621]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro04" unique_id=417552614]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=1985301300]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro05" unique_id=972319093]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro05" unique_id=1202512673]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=101859213]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro06" unique_id=819439736]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro06" unique_id=384708149]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=2084393612]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro07" unique_id=713411745]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro07" unique_id=1854672561]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=1874897630]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro08" unique_id=197023929]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro08" unique_id=563976278]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=39269287]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro09" unique_id=1514892421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro09" unique_id=1553106683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=1301110813]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro10" unique_id=737212027]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro10" unique_id=197794395]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=1918875203]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro11" unique_id=207185846]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro11" unique_id=1938898584]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeLeste/Conjunto03" unique_id=1966745290]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro12" unique_id=1415639594]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto03/Quadro12" unique_id=1098287760]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto04" type="Node3D" parent="QuadrosParedeLeste" unique_id=2129739276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.038742, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1951788430]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro01" unique_id=1529876404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029994965, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro01" unique_id=1543140805]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1733311770]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro02" unique_id=2110694639]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro02" unique_id=1826679796]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1151668554]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro03" unique_id=1155302514]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro03" unique_id=2091109095]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=593056418]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro04" unique_id=911652832]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro04" unique_id=1193630731]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=126594997]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro05" unique_id=1530450877]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro05" unique_id=370694259]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1766597834]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro06" unique_id=267322632]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro06" unique_id=749775743]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1027749057]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro07" unique_id=389181209]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro07" unique_id=1246833889]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1299203462]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro08" unique_id=1282714301]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro08" unique_id=1781815763]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1399156967]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro09" unique_id=388193331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro09" unique_id=981914985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=2013163543]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro10" unique_id=440595712]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro10" unique_id=1839561501]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1591027698]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro11" unique_id=1861843076]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro11" unique_id=93592377]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeLeste/Conjunto04" unique_id=1125061835]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro12" unique_id=1804600664]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto04/Quadro12" unique_id=1174436949]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto05" type="Node3D" parent="QuadrosParedeLeste" unique_id=1098855496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.795536, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=1326156627]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro01" unique_id=1239726182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029994965, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro01" unique_id=592857936]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=4970882]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro02" unique_id=1300412079]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro02" unique_id=1694033842]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=1783711724]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro03" unique_id=1650620076]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro03" unique_id=1798936732]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=1397394063]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro04" unique_id=1148135478]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro04" unique_id=1427411639]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=2053327440]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro05" unique_id=1771374465]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro05" unique_id=1738925710]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=379458487]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro06" unique_id=1969380681]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro06" unique_id=1657301611]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=1766853629]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro07" unique_id=381237964]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro07" unique_id=1578752384]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=1289958137]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro08" unique_id=1248462381]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro08" unique_id=902236237]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=1396939504]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro09" unique_id=1787486595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro09" unique_id=1093707741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=971841921]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro10" unique_id=1643671565]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro10" unique_id=508132151]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=1270877430]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro11" unique_id=2056647130]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro11" unique_id=1233589469]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeLeste/Conjunto05" unique_id=851548888]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro12" unique_id=827320840]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto05/Quadro12" unique_id=25461326]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto06" type="Node3D" parent="QuadrosParedeLeste" unique_id=1788197440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.521727, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=1638273427]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro01" unique_id=1466453136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029994965, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro01" unique_id=356084370]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=316650675]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro02" unique_id=1820010554]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro02" unique_id=1174404300]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=257383460]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro03" unique_id=936155550]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro03" unique_id=702844053]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=19499188]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro04" unique_id=1094584977]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro04" unique_id=1952790504]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=1635143240]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro05" unique_id=1121317158]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro05" unique_id=2066044475]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=38731764]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro06" unique_id=750224872]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro06" unique_id=723225968]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=1553852026]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro07" unique_id=730821572]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro07" unique_id=255533009]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=476864152]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro08" unique_id=134651953]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro08" unique_id=753016181]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=1868943344]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro09" unique_id=1581753416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro09" unique_id=614186708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=1232004685]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro10" unique_id=1212854959]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro10" unique_id=519549072]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=326199534]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro11" unique_id=1585634580]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro11" unique_id=214716727]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeLeste/Conjunto06" unique_id=556379058]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro12" unique_id=1286080054]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto06/Quadro12" unique_id=1984471812]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto07" type="Node3D" parent="QuadrosParedeLeste" unique_id=1881008175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.234205, 0, -28.04449)
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeLeste/Conjunto07" unique_id=1222323981]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto07/Quadro02" unique_id=897969890]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto07/Quadro02" unique_id=664431967]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeLeste/Conjunto07" unique_id=531689949]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto07/Quadro04" unique_id=637432411]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto07/Quadro04" unique_id=624122536]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeLeste/Conjunto07" unique_id=1425523012]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto07/Quadro08" unique_id=574434527]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto07/Quadro08" unique_id=1007094848]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeLeste/Conjunto07" unique_id=2114174718]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto07/Quadro12" unique_id=1918047726]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeLeste/Conjunto07/Quadro12" unique_id=305635877]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="QuadrosParedeOeste" type="Node3D" parent="." unique_id=449940975]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -28.024614, -0.032910347, 0.1275158)
+
+[node name="Conjunto01" type="Node3D" parent="QuadrosParedeOeste" unique_id=1655042282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.103863, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=1096650421]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro01" unique_id=1511180362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034932137, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro01" unique_id=204088367]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=567709226]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro02" unique_id=1590266085]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro02" unique_id=884065750]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=721149450]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro03" unique_id=1257081898]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro03" unique_id=1045053047]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=443553547]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro04" unique_id=352412093]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro04" unique_id=389356823]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=1147894267]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro05" unique_id=1802101675]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro05" unique_id=624556606]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=332640341]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro06" unique_id=1745405156]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro06" unique_id=2146950862]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=2014476394]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro07" unique_id=1555191485]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro07" unique_id=2046804873]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=2137643787]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro08" unique_id=1110290935]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro08" unique_id=978753664]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=2065740644]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro09" unique_id=699345304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro09" unique_id=80890902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=1125706086]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro10" unique_id=1864538445]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro10" unique_id=263937239]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=1450011544]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro11" unique_id=1787571791]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro11" unique_id=514458015]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeOeste/Conjunto01" unique_id=1830471587]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro12" unique_id=152731329]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto01/Quadro12" unique_id=1596713387]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto02" type="Node3D" parent="QuadrosParedeOeste" unique_id=281262517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.408524, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=414436331]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro01" unique_id=1891774904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034932137, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro01" unique_id=559103938]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=1864402818]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro02" unique_id=1729684196]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro02" unique_id=1981076298]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=1943265366]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro03" unique_id=171732007]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro03" unique_id=64645264]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=1075206866]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro04" unique_id=1705138865]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro04" unique_id=296503801]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=1562103535]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro05" unique_id=1885417043]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro05" unique_id=1577130804]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=561870354]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro06" unique_id=1266096084]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro06" unique_id=2084407311]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=1749535837]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro07" unique_id=892483911]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro07" unique_id=666308524]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=9164259]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro08" unique_id=1462747784]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro08" unique_id=1414573060]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=222118065]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro09" unique_id=1794674011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro09" unique_id=1526332799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=1099765970]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro10" unique_id=733097211]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro10" unique_id=239244125]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=1297202065]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro11" unique_id=846144208]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro11" unique_id=497030375]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeOeste/Conjunto02" unique_id=1124559318]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro12" unique_id=933034258]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto02/Quadro12" unique_id=457054386]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto03" type="Node3D" parent="QuadrosParedeOeste" unique_id=805624116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.678356, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=2047029768]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro01" unique_id=1527710508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034932375, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro01" unique_id=1997038353]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=312740980]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro02" unique_id=1409718774]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro02" unique_id=927131883]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=1750737626]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro03" unique_id=920992861]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro03" unique_id=375072163]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=1306577316]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro04" unique_id=1360120178]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro04" unique_id=844798649]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=419813967]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro05" unique_id=974666915]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro05" unique_id=1442879141]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=1530873301]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro06" unique_id=565207776]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro06" unique_id=397532186]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=1602387700]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro07" unique_id=832728239]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro07" unique_id=1892101490]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=259225953]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro08" unique_id=1959537833]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro08" unique_id=781895301]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=761261291]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro09" unique_id=1344918006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro09" unique_id=1338246945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=1430920117]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro10" unique_id=1343979255]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro10" unique_id=474938361]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=1786858144]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro11" unique_id=565436492]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro11" unique_id=1866996211]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeOeste/Conjunto03" unique_id=1591255788]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro12" unique_id=108644683]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto03/Quadro12" unique_id=7274323]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto04" type="Node3D" parent="QuadrosParedeOeste" unique_id=1546794120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.038742, 0, -28.04449)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=500465193]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro01" unique_id=2084553326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034932375, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro01" unique_id=1161571107]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=236090543]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro02" unique_id=1620496861]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro02" unique_id=911779476]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=1967648407]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro03" unique_id=2117200485]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro03" unique_id=590466292]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=288176127]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro04" unique_id=1521598230]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro04" unique_id=1168835841]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=282740373]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro05" unique_id=233384662]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro05" unique_id=875391719]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=1123539578]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro06" unique_id=1956248962]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro06" unique_id=1837406984]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=83346152]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro07" unique_id=883000559]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro07" unique_id=1770295975]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=1628138777]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro08" unique_id=1763245330]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro08" unique_id=691303923]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=1677986414]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro09" unique_id=638549557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro09" unique_id=1540697960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=2123540749]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro10" unique_id=134870429]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro10" unique_id=232109672]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=1453937300]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro11" unique_id=2010072955]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro11" unique_id=1600763723]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeOeste/Conjunto04" unique_id=1325396062]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro12" unique_id=946991208]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto04/Quadro12" unique_id=2020393173]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto05" type="Node3D" parent="QuadrosParedeOeste" unique_id=921112785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.795536, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=1563580039]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro01" unique_id=678592845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034932137, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro01" unique_id=1338747152]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=1432862191]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro02" unique_id=77551187]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro02" unique_id=909462371]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=1552998505]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro03" unique_id=1445435836]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro03" unique_id=766712754]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=1263056152]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro04" unique_id=1808372724]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro04" unique_id=851634094]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=1822279478]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro05" unique_id=447820873]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro05" unique_id=1411748233]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=795869472]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro06" unique_id=1883548842]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro06" unique_id=1869560325]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=614571194]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro07" unique_id=391332440]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro07" unique_id=798706876]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=254244183]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro08" unique_id=183908027]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro08" unique_id=853905796]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=1545337973]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro09" unique_id=1149769525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro09" unique_id=1894514387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=1237443980]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro10" unique_id=2134173796]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro10" unique_id=1806055806]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=235166082]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro11" unique_id=1714284156]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro11" unique_id=1670945357]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeOeste/Conjunto05" unique_id=467054038]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro12" unique_id=1043045847]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto05/Quadro12" unique_id=582258183]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto06" type="Node3D" parent="QuadrosParedeOeste" unique_id=715980180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.521727, 0, -28.044489)
+
+[node name="Quadro01" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=438645280]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.877007, 2.1876006, 28.124367)
+
+[node name="Foto01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro01" unique_id=716906692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034932137, 0, 0)
+material_override = ExtResource("5_aw5la")
+mesh = ExtResource("5_l26w7")
+
+[node name="Frame01" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro01" unique_id=1620814759]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1uevc")
+mesh = ExtResource("6_l26w7")
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=1211580095]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro02" unique_id=1884745027]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro02" unique_id=451013397]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro03" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=594210214]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.6173072, 0.5214075, 28.124367)
+
+[node name="Foto03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro03" unique_id=1617687025]
+mesh = ExtResource("10_hassr")
+
+[node name="Frame03" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro03" unique_id=922311592]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_4fohd")
+mesh = ExtResource("11_gkh5h")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=1102024091]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro04" unique_id=574545383]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro04" unique_id=1929622435]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro05" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=171501]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -0.95195293, 0.9122336, 28.123352)
+
+[node name="Foto05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro05" unique_id=755397211]
+mesh = ExtResource("14_5byed")
+
+[node name="Frame05" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro05" unique_id=1400646283]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_1hem7")
+mesh = ExtResource("15_dexqw")
+
+[node name="Quadro06" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=268640417]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.318863, 2.29302, 28.123352)
+
+[node name="Foto06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro06" unique_id=238096786]
+mesh = ExtResource("16_0253n")
+
+[node name="Frame06" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro06" unique_id=2034714837]
+material_override = SubResource("StandardMaterial3D_h0nyq")
+mesh = ExtResource("17_4fohd")
+
+[node name="Quadro07" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=1056568405]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.2862086, 0.6249254, 28.123457)
+
+[node name="Foto07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro07" unique_id=365455615]
+mesh = ExtResource("18_750qq")
+
+[node name="Frame07" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro07" unique_id=1628014390]
+material_override = SubResource("StandardMaterial3D_y85ss")
+mesh = ExtResource("19_1hem7")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=2062223306]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro08" unique_id=598851860]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro08" unique_id=669650926]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro09" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=1435521703]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.5966699, 0.6122446, 28.087547)
+
+[node name="Foto09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro09" unique_id=1530631234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+mesh = ExtResource("21_acqam")
+
+[node name="Frame09" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro09" unique_id=794422603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.682209e-05, 0)
+material_override = SubResource("StandardMaterial3D_grq5g")
+mesh = ExtResource("22_fsgbc")
+
+[node name="Quadro10" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=1785283181]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, -3.7624435, 2.1725512, 28.093155)
+
+[node name="Foto10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro10" unique_id=2040748426]
+mesh = ExtResource("23_5byed")
+
+[node name="Frame10" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro10" unique_id=1466279004]
+material_override = SubResource("StandardMaterial3D_q325v")
+mesh = ExtResource("24_dexqw")
+
+[node name="Quadro11" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=680613503]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0.64246, 1.969101, 28.093155)
+
+[node name="Foto11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro11" unique_id=2058650934]
+mesh = ExtResource("25_5byed")
+
+[node name="Frame11" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro11" unique_id=94372360]
+material_override = SubResource("StandardMaterial3D_5bh17")
+mesh = ExtResource("26_dexqw")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeOeste/Conjunto06" unique_id=1453333269]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro12" unique_id=667059966]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto06/Quadro12" unique_id=456556853]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
+
+[node name="Conjunto07" type="Node3D" parent="QuadrosParedeOeste" unique_id=755428245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.234205, 0, -28.04449)
+
+[node name="Quadro02" type="Node3D" parent="QuadrosParedeOeste/Conjunto07" unique_id=384736509]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.2232096, 0.9718814, 28.124367)
+
+[node name="Foto02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro02" unique_id=1678231753]
+mesh = ExtResource("8_521d5")
+
+[node name="Frame02" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro02" unique_id=1566505977]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_0253n")
+mesh = ExtResource("9_d61fl")
+
+[node name="Quadro04" type="Node3D" parent="QuadrosParedeOeste/Conjunto07" unique_id=857370078]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 2.0735621, 2.1680467, 28.123352)
+
+[node name="Foto04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro04" unique_id=336690779]
+mesh = ExtResource("12_acqam")
+
+[node name="Frame04" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro04" unique_id=1768020759]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_750qq")
+mesh = ExtResource("13_fsgbc")
+
+[node name="Quadro08" type="Node3D" parent="QuadrosParedeOeste/Conjunto07" unique_id=752502851]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 3.4511824, 2.0264277, 28.087547)
+
+[node name="Foto08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro08" unique_id=785164482]
+mesh = ExtResource("20_h0nyq")
+
+[node name="Frame08" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro08" unique_id=1470063650]
+material_override = SubResource("StandardMaterial3D_avdna")
+mesh = ExtResource("21_y85ss")
+
+[node name="Quadro12" type="Node3D" parent="QuadrosParedeOeste/Conjunto07" unique_id=1385245964]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.7598386, 0.4849658, 28.119518)
+
+[node name="Foto12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro12" unique_id=1476819207]
+mesh = ExtResource("27_0253n")
+
+[node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro12" unique_id=1337763782]
+material_override = SubResource("StandardMaterial3D_6yhf7")
+mesh = ExtResource("28_4fohd")
