@@ -18,6 +18,6 @@ func _process(delta: float) -> void:
 			if collider == $"../options/start":
 				get_tree().change_scene_to_file(TUTORIAL_SCENE)
 			elif collider == $"../options/credits":
-				pass
+				get_tree().change_scene_to_file("res://Cenas/creditos_main.tscn")
 			elif collider == $"../options/tutorial":
 				get_tree().change_scene_to_file(TUTORIAL_SCENE)

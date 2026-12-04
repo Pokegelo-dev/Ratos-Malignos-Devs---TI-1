@@ -27,7 +27,7 @@ func _on_start_pressed() -> void:
 	get_tree().change_scene_to_file(TUTORIAL_SCENE)
 
 func _on_creditos_pressed() -> void:
-	pass
+	get_tree().change_scene_to_file("res://Cenas/creditos_main.tscn")
 
 func _on_tutorial_pressed() -> void:
 	get_tree().change_scene_to_file(TUTORIAL_SCENE)
