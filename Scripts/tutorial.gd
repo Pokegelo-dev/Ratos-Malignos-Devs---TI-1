@@ -25,7 +25,7 @@ func _process(_delta: float) -> void:
 		$TimerStopped.stop()
 		$CanvasLayer/Control/tutorial_mov_keyboard.visible = false
 	was_moving = is_moving
-	
+
 	if enemies_alive <= 0 and not _tutorial_finished:
 		_tutorial_finished = true
 		get_tree().change_scene_to_file("res://Cenas/fase_1.tscn")

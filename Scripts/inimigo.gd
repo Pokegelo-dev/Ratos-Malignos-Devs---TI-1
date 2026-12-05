@@ -20,6 +20,7 @@ var current_state: State = State.NOTHING
 @export var muzzle: Marker3D
 @export var look_pivot: Node3D
 @export var projectile_scene: PackedScene
+@onready var model:Resource
 
 func _ready() -> void:
 	pintor = _get_player()

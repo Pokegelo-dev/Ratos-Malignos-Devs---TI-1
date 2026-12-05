@@ -87,6 +87,19 @@ shape = SubResource("BoxShape3D_gjufb")
 [node name="boss" parent="Node3D" unique_id=1544174191 instance=ExtResource("7_wo8nk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -28.029741)
 
+[node name="Label" parent="Node3D/boss" index="0" unique_id=1189710227]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -66.0
+offset_top = -50.0
+offset_right = 66.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 0
+
 [node name="boss_hand" parent="Node3D/boss" index="3" unique_id=24031038]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.426355, -0.5, 2.3198853)
 

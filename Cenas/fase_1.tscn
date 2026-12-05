@@ -7,8 +7,9 @@
 [ext_resource type="Script" uid="uid://cux78ikv5fs7w" path="res://Scripts/paint_select_down.gd" id="5_e3ho8"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="5_wddeb"]
 [ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="6_gegaf"]
-[ext_resource type="PackedScene" uid="uid://bhcu0hqsyb3ka" path="res://Cenas/inimigo_aero.tscn" id="7_i08y3"]
 [ext_resource type="PackedScene" uid="uid://c1b28j05amf6a" path="res://Cenas/room_1.tscn" id="8_hhpk5"]
+[ext_resource type="PackedScene" uid="uid://c34fk31c8ghlx" path="res://Cenas/aero_enemy_fase_01.tscn" id="8_kagu5"]
+[ext_resource type="PackedScene" uid="uid://bl1rv5m4wnit8" path="res://Cenas/brutal_enemy_fase01.tscn" id="9_wddeb"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="10_e3ho8"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
@@ -46,12 +47,26 @@ environment = SubResource("Environment_4xowi")
 [node name="Pintor" parent="Node3D" unique_id=143868935 instance=ExtResource("5_wddeb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
+[node name="Skeleton3D" parent="Node3D/Pintor/player/CharacterArmature" parent_id_path=PackedInt32Array(143868935, 778846411) index="0" unique_id=699496048]
+bones/1/position = Vector3(0.0018206456, 0.6978659, 0.0025019282)
+bones/1/rotation = Quaternion(-0.743321, 0.19296116, 0.24181789, 0.593097)
+bones/2/rotation = Quaternion(0.17331825, -9.620813e-06, 2.0749746e-06, 0.9848659)
+bones/3/position = Vector3(0.015235341, 0.5789097, 0.023656307)
+bones/3/rotation = Quaternion(0.950672, 0.0011187916, -0.31019446, -0.0010189146)
+bones/4/rotation = Quaternion(0.070404135, 0.043114655, -0.820814, 0.565198)
+bones/5/rotation = Quaternion(0.13205573, 0.0077379667, -0.24858946, 0.9595336)
+bones/6/rotation = Quaternion(0.8466623, -0.08224148, 0.35926327, 0.3838352)
+bones/8/rotation = Quaternion(-0.3699442, 0.2506627, 0.74646014, 0.4930586)
+bones/9/rotation = Quaternion(-0.113671675, -0.22253832, 0.28907594, 0.92411613)
+bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748135)
+
 [node name="enemy_spawner" parent="Node3D" unique_id=456815071 groups=["spawner"] instance=ExtResource("6_gegaf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -42.018703)
+enemy = ExtResource("8_kagu5")
 
 [node name="enemy_spawner2" parent="Node3D" unique_id=1440125119 groups=["spawner"] instance=ExtResource("6_gegaf")]
 transform = Transform3D(0.99681497, 0.0014540594, -0.07973573, -0.001456089, 0.9999989, 3.2691518e-05, 0.079735704, 8.351531e-05, 0.99681604, -15, 0, -44)
-enemy = ExtResource("7_i08y3")
+enemy = ExtResource("9_wddeb")
 
 [node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("8_hhpk5")]
 
