@@ -21,7 +21,7 @@ func attack_red_slam() -> void:
 	await slam()
 	if not is_inside_tree():
 		return
-	await get_tree().create_timer(1.5).timeout
+	await get_tree().create_timer(0.5).timeout
 	if not is_inside_tree():
 		return
 	await return_to_starting_position()

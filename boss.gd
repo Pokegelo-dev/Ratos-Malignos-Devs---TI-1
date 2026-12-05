@@ -57,10 +57,10 @@ func attack(num: int) -> void:
 				return
 
 func take_damage() -> void:
-	print("takedamage")
 	health -=1
 	health_depleted.emit()
 	$Label.text = "Vida do boss: " + str(health) 
+	$bossMesh.damage_animation()
 	if(health <= 0):
 		die()
 
@@ -68,8 +68,7 @@ func die() -> void:
 	get_tree().change_scene_to_file("res://Cenas/you_won.tscn")
 	pass
 
+
 func _on_area_entered(area: Area3D) -> void:
-	print("areaentered")
 	if(area.is_in_group("bullet")):
-		print(" group bullet")
 		take_damage()

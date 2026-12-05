@@ -637,6 +637,7 @@ script = ExtResource("5_sh00t")
 selected_paint = 4
 health_component = NodePath("../PlayerHealthComponent")
 bullet_scene = ExtResource("6_b4l4b")
+fire_cooldown = 1.0
 
 [node name="player" type="Node3D" parent="." unique_id=6062003]
 transform = Transform3D(-1.545, 0, -2.332885e-07, 0, 1.545, 0, 2.332885e-07, 0, -1.545, 0, -0.88825697, 0)
