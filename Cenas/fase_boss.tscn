@@ -13,10 +13,10 @@
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
 size = Vector3(58, 4.2147827, 2.0932617)
-
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ayasy"]
 size = Vector3(1, 4.0421143, 4.2285156)
@@ -62,13 +62,7 @@ bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748
 [node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("6_j4kxb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.2263083, 0)
 
-[node name="Parede_Norte" parent="Node3D/room_1" index="0" unique_id=40166534]
-transform = Transform3D(0.375, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -2.3682222)
-
-[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Norte" index="1" unique_id=166587958]
-shape = SubResource("BoxShape3D_gjufb")
-
-[node name="doorNextLevel" parent="Node3D/room_1" index="1" unique_id=1402081829]
+[node name="doorNextLevel" parent="Node3D/room_1" index="0" unique_id=1402081829]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -3.2235909)
 
 [node name="MeshInstance3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="0" unique_id=1333082427]
@@ -76,6 +70,12 @@ transform = Transform3D(13.725, 0, 0, 0, 13.725, 0, 0, 0, 13.725, 0, 0, 5.640101
 
 [node name="CollisionShape3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="1" unique_id=235273085]
 shape = SubResource("WorldBoundaryShape3D_jpixk")
+
+[node name="Parede_Norte" parent="Node3D/room_1" index="2" unique_id=40166534]
+transform = Transform3D(0.375, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -2.3682222)
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Norte" index="1" unique_id=166587958]
+shape = SubResource("BoxShape3D_gjufb")
 
 [node name="Parede_Sul" parent="Node3D/room_1" index="3" unique_id=1226619474]
 transform = Transform3D(0.36, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 15.215015)
@@ -89,14 +89,8 @@ transform = Transform3D(-1.4206201e-08, 0, 1, 0, 1, 0, -0.325, 0, -4.371139e-08,
 [node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste" index="1" unique_id=409479253]
 shape = SubResource("BoxShape3D_gjufb")
 
-[node name="Parede_Leste2" parent="Node3D/room_1" index="5" unique_id=1141982420]
+[node name="Parede_Oeste" parent="Node3D/room_1" index="5" unique_id=1141982420]
 transform = Transform3D(-1.5298985e-08, 0, 1, 0, 1, 0, -0.35, 0, -4.371139e-08, -9.240385, 0, 5.0036383)
-
-[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Leste2" index="1" unique_id=761916347]
-shape = SubResource("BoxShape3D_gjufb")
-
-[node name="PaintingFrames" parent="Node3D/room_1" index="6" unique_id=362503988]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.38649, 0, -3)
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("8_kv31n")]
 

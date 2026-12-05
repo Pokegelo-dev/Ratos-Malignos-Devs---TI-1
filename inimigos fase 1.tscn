@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cddbo8xjjbhnp"]
+
+[ext_resource type="PackedScene" uid="uid://br1q0tjnxq2hm" path="res://InimigosFase1.glb" id="1_xeu8e"]
+
+[node name="Node3D" type="Node3D" unique_id=1880799583]
+
+[node name="InimigosFase1" parent="." unique_id=1722345325 instance=ExtResource("1_xeu8e")]

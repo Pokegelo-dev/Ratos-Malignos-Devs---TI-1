@@ -15,12 +15,14 @@
 
 [node name="fase2" type="Node" unique_id=49560712]
 script = ExtResource("1_mvsrr")
-NEXT_LEVEL = "\"res://Cenas/fase_boss.tscn\""
+door_path = NodePath("Node3D/room_2/doorNextLevel")
+NEXT_LEVEL = "uid://ocvcel76okat"
 
 [node name="UI" parent="." unique_id=1752803730 instance=ExtResource("2_f7siq")]
 
-[node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input") instance=ExtResource("3_o7qfa")]
+[node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input", "shooter") instance=ExtResource("3_o7qfa")]
 player_input = NodePath("../Node3D/Pintor/PlayerInput")
+shooter = NodePath("../Node3D/Pintor/PlayerShooter")
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 
@@ -49,9 +51,19 @@ enemy = ExtResource("8_ueqr2")
 
 [node name="room_2" parent="Node3D" unique_id=263881644 instance=ExtResource("9_mvsrr")]
 
+[node name="doorNextLevel" parent="Node3D/room_2" index="1" unique_id=1402081829]
+collision_mask = 2
+
+[node name="CollisionShape3D" parent="Node3D/room_2/doorNextLevel" index="1" unique_id=1854876948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44464684, 1.5, -1.9435788e-08)
+
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("10_f7siq")]
+
+[connection signal="player_entered" from="Node3D/room_2/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
 
 [editable path="UI"]
 [editable path="Control"]
 [editable path="Node3D/Camera3D"]
 [editable path="Node3D/Pintor"]
+[editable path="Node3D/room_2"]
+[editable path="Node3D/room_2/doorNextLevel"]

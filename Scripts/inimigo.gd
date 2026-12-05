@@ -2,7 +2,7 @@
 extends CharacterBody3D
 
 @export var speed: float = 3.0
-@export var prefered_distance: float = 15.0
+@export var prefered_distance: float = 10.0
 @export var band: float = 1.4
 @export var fire_cooldown: float = 2.0
 @export var projectile_speed: float = 10.0
@@ -109,6 +109,7 @@ func _position_bullet(bullet: Bullet) -> void:
 	get_parent().add_child(bullet)
 	bullet.global_position = muzzle.global_position
 	bullet.global_rotation = muzzle.global_rotation
+	(bullet.get_node("HurtBox") as Hitbox).bullet_owner = self
 
 func _on_hurt_box_damage_received(_source: DamageSource) -> void:
 	var projectile = projectile_scene.instantiate()
@@ -118,8 +119,9 @@ func _on_hurt_box_damage_received(_source: DamageSource) -> void:
 	projectile.queue_free()
 
 func die() -> void:
-	if get_parent().has_method("add_point()"):
+	if get_parent().has_method("add_point"):
 		get_parent().add_point()
 	var tween = get_tree().create_tween()
 	tween.tween_property(self,"scale",Vector3(0,0,0),0.3)
 	tween.tween_callback(self.queue_free)
+	

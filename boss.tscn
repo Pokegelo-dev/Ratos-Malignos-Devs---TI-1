@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://b32xpqdxffbbt" path="res://boss.gd" id="1_0bnu1"]
 [ext_resource type="PackedScene" uid="uid://ckisv4cgyt2a0" path="res://boss_hand.tscn" id="2_6xxrv"]
-[ext_resource type="ArrayMesh" uid="uid://ctlefmuways0j" path="res://Assets/BossPainting.res" id="2_lnbgr"]
-[ext_resource type="ArrayMesh" uid="uid://bhm3lfjoxu8l7" path="res://Assets/maoEsquerdaBoss.res" id="3_skx2t"]
+[ext_resource type="ArrayMesh" uid="uid://cngbg3f7aaiqo" path="res://Assets/BossPainting.res" id="2_lnbgr"]
+[ext_resource type="ArrayMesh" uid="uid://ciyu5af6m6km5" path="res://Assets/maoEsquerdaBoss.res" id="3_skx2t"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lnbgr"]
 font_size = 25
@@ -15,10 +15,10 @@ size = Vector3(0.1538086, 3.4539795, 4.552704)
 
 [node name="boss" type="Area3D" unique_id=1544174191]
 collision_layer = 4
-collision_mask = 0
+collision_mask = 10
 script = ExtResource("1_0bnu1")
 health = 20
-cooldown = 3
+cooldown = 1
 
 [node name="Label" type="Label" parent="." unique_id=1189710227]
 offset_left = 515.0

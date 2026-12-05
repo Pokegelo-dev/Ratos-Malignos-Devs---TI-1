@@ -11,15 +11,21 @@ signal health_depleted
 func _ready() -> void:
 	$Label.text = "Vida do boss: " + str(health) 
 	await get_tree().create_timer(cooldown).timeout
+	if not is_inside_tree():
+		return
 	start_attacking()
 
 func start_attacking() -> void:
 	while health>0:
 		var chosen_attack = choose_attack()
 		await attack(chosen_attack)
-		
+		if not is_inside_tree():
+			return
+
 		current_state = State.WAITING
 		await get_tree().create_timer(cooldown).timeout
+		if not is_inside_tree():
+			return
 
 func choose_hand() -> int:
 	return randi_range(1,2)
@@ -35,16 +41,23 @@ func attack(num: int) -> void:
 			current_state = State.RED_SLAM
 			if chosen_hand == 1: await $boss_hand.attack_red_slam()
 			else: await $boss_hand2.attack_red_slam()
+			if not is_inside_tree():
+				return
 		2:
 			current_state = State.BLUE_SHOTS
 			if chosen_hand == 1: await $boss_hand.attack_blue_shots()
 			else: await $boss_hand2.attack_blue_shots()
+			if not is_inside_tree():
+				return
 		3:
 			current_state = State.GREEN_GRAB
 			if chosen_hand == 1: await $boss_hand2.attack_green_grab()
 			else: await $boss_hand2.attack_green_grab()
+			if not is_inside_tree():
+				return
 
 func take_damage() -> void:
+	print("takedamage")
 	health -=1
 	health_depleted.emit()
 	$Label.text = "Vida do boss: " + str(health) 
@@ -52,12 +65,8 @@ func take_damage() -> void:
 		die()
 
 func die() -> void:
-	#botar mecanicas de morte quaisquer q sejam
+	get_tree().change_scene_to_file("res://Cenas/you_won.tscn")
 	pass
-
-func _on_boss_hand_body_entered(body: Node3D) -> void:
-	if body.is_in_group("player"):
-		pass
 
 func _on_area_entered(area: Area3D) -> void:
 	print("areaentered")

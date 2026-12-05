@@ -8,6 +8,7 @@ const STOPPED_WAIT_TIME := 30.0
 var was_moving := false
 var enemy_presented := false
 var enemies_alive := 2
+var _tutorial_finished := false
 
 func _ready() -> void:
 	$Pintor.GameOverScene = "res://Cenas/tutorial.tscn"
@@ -25,7 +26,8 @@ func _process(_delta: float) -> void:
 		$CanvasLayer/Control/tutorial_mov_keyboard.visible = false
 	was_moving = is_moving
 	
-	if enemies_alive == 0:
+	if enemies_alive <= 0 and not _tutorial_finished:
+		_tutorial_finished = true
 		get_tree().change_scene_to_file("res://Cenas/fase_1.tscn")
 	
 	if Input.is_action_just_pressed("scroll_up") or Input.is_action_just_pressed("scroll_down"):
@@ -64,10 +66,10 @@ func _spawn_enemy(scene: PackedScene, placeholder: Node3D) -> Node3D:
 	enemy.global_position = placeholder.global_position
 	placeholder.queue_free()
 
-	enemy.tree_exited.connect(_on_enemy_died.bind(enemy.name))
+	enemy.tree_exited.connect(_on_enemy_died.bind(scene))
 	return enemy
 
-const PAINT_GIVEN := 6.0
+const PAINT_GIVEN := 12.0
 
 func _on_enemy_died(dead_scene: PackedScene) -> void:
 	enemies_alive -= 1

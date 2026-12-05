@@ -20,6 +20,7 @@ size = Vector3(58, 4.2147827, 2.0932617)
 
 [node name="fase1" type="Node" unique_id=49560712]
 script = ExtResource("1_k6662")
+door_path = NodePath("Node3D/room_1/doorNextLevel")
 NEXT_LEVEL = "uid://bpm44u6fwild5"
 
 [node name="UI" parent="." unique_id=1752803730 instance=ExtResource("2_65ygv")]
@@ -53,6 +54,9 @@ transform = Transform3D(0.99681497, 0.0014540594, -0.07973573, -0.001456089, 0.9
 enemy = ExtResource("7_i08y3")
 
 [node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("8_hhpk5")]
+
+[node name="doorNextLevel" parent="Node3D/room_1" index="0" unique_id=1402081829]
+collision_mask = 2
 
 [node name="CollisionShape3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="1" unique_id=235273085]
 shape = SubResource("WorldBoundaryShape3D_jpixk")

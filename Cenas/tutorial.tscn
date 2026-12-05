@@ -763,7 +763,7 @@ shadow_enabled = true
 
 [node name="Pintor" type="CharacterBody3D" parent="." unique_id=210426496 groups=["player"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3731537, 22.510271)
-collision_layer = 3
+collision_layer = 2
 script = ExtResource("6_lkytv")
 GameOverScene = "uid://lw02f7hus558"
 
@@ -781,8 +781,8 @@ max_health = 20.0
 shape = SubResource("CapsuleShape3D_tqxan")
 
 [node name="HurtBoxPlayer" type="Area3D" parent="Pintor" unique_id=1441490074]
-collision_layer = 18
-collision_mask = 2
+collision_layer = 4
+collision_mask = 8
 monitoring = false
 script = ExtResource("13_cvpui")
 metadata/_custom_type_script = "uid://bkaax71n3lxy1"

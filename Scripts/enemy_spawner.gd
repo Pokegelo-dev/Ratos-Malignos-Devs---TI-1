@@ -19,7 +19,6 @@ func start_spawning() -> void:
 		get_tree().current_scene.add_child(inimigo)
 		var timer = get_tree().create_timer(time)
 		await timer.timeout
-		print("timeout")
 
 func pick_random_position() -> Vector3:
 	var x = randf_range(-27,27)

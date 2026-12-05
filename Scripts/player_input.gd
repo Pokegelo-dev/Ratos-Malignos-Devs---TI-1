@@ -131,7 +131,7 @@ func _is_controller_event(event: InputEvent) -> bool:
 	if event is InputEventJoypadButton:
 		return true
 	if event is InputEventJoypadMotion:
-		return abs((event as InputEventJoypadMotion).axis_value) >= 0
+		return abs((event as InputEventJoypadMotion).axis_value) > 0.2
 	return false
 
 func _set_input_method(value: InputMethod) -> void:

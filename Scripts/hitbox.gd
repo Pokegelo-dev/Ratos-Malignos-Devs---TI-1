@@ -22,4 +22,6 @@ func _on_area_entered(area: Area3D) -> void:
 	get_parent().queue_free()
 
 func _on_body_entered(body: Node3D) -> void:
+	if body == bullet_owner or body is CharacterBody3D:
+		return
 	get_parent().queue_free()

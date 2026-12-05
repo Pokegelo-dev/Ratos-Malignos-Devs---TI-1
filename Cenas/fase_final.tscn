@@ -11,10 +11,10 @@
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
 size = Vector3(58, 4.2147827, 2.0932617)
-
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
 
 [node name="fase_final" type="Node" unique_id=49560712]
 script = ExtResource("1_sa7q3")
@@ -57,14 +57,14 @@ bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748
 
 [node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("6_yl3xy")]
 
-[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Norte" parent_id_path=PackedInt32Array(263881644, 40166534) index="1" unique_id=166587958]
-shape = SubResource("BoxShape3D_gjufb")
-
-[node name="doorNextLevel" parent="Node3D/room_1" index="1" unique_id=1402081829]
+[node name="doorNextLevel" parent="Node3D/room_1" index="0" unique_id=1402081829]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -29.741936)
 
 [node name="CollisionShape3D" parent="Node3D/room_1/floor" parent_id_path=PackedInt32Array(263881644, 1851105963) index="1" unique_id=235273085]
 shape = SubResource("WorldBoundaryShape3D_jpixk")
+
+[node name="CollisionShape3D" parent="Node3D/room_1/Parede_Norte" parent_id_path=PackedInt32Array(263881644, 40166534) index="1" unique_id=166587958]
+shape = SubResource("BoxShape3D_gjufb")
 
 [node name="Parede_Sul" parent="Node3D/room_1" index="3" unique_id=1226619474]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 3.542389)
@@ -83,9 +83,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16,
 
 [node name="CollisionShape3D" parent="Node3D/room_1/Parede_Oeste" index="1" unique_id=761916347]
 shape = SubResource("BoxShape3D_gjufb")
-
-[node name="PaintingFrames" parent="Node3D/room_1" index="6" unique_id=362503988]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.38649, 0, -3)
 
 [node name="boss" parent="Node3D" unique_id=1544174191 instance=ExtResource("7_wo8nk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -28.029741)
