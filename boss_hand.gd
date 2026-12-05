@@ -9,15 +9,17 @@ var fire_current_cooldown = 0.0
 var initial_position : Vector3
 var initial_rotation : Vector3
 func _ready() -> void:
+	$ModelosMaoBoss/AnimationPlayer.play("DefaultMao")
 	initial_position = global_position
 	initial_rotation = global_rotation
 
 func attack_red_slam() -> void:
 	current_damage.damage_type = DamageSource.DamageType.PAINT_RED
-	current_damage.damage = 5
+	current_damage.damage = 7
 	await hover_player()
 	if not is_inside_tree():
 		return
+	await get_tree().create_timer(1).timeout
 	await slam()
 	if not is_inside_tree():
 		return
@@ -67,12 +69,13 @@ func attack_green_grab() -> void:
 	await return_to_starting_position()
 
 func hover_player() -> void:
+	$ModelosMaoBoss/AnimationPlayer.play("FecharMao")
 	var timer = 0.0
 
 	while timer < hover_time:
 		var target = $"../../Pintor".global_position + Vector3(0, 8, 0)
 		global_position = global_position.move_toward(target, 20.0 * get_process_delta_time())
-
+		
 		timer += get_process_delta_time()
 		await get_tree().process_frame
 		if not is_inside_tree():
@@ -106,6 +109,7 @@ func _position_bullet(bullet: Bullet) -> void:
 	bullet.global_rotation = $Muzzle.global_rotation
 
 func look_at_player() -> void:
+	$ModelosMaoBoss/AnimationPlayer.play("AtirarMao", -1, 2)
 	var target = $"../../Pintor".global_position
 	look_at(target, Vector3.UP)
 
@@ -138,6 +142,7 @@ func move_to_position(target: Vector3) -> void:
 		return
 
 func return_to_starting_position() -> void:
+	$ModelosMaoBoss/AnimationPlayer.play("DefaultMao")
 	var tween = create_tween()
 	tween.set_parallel(true)
 	tween.tween_property(self, "global_position", initial_position, 1)
