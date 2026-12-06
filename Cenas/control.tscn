@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bvtchovncflx2" path="res://Images/UIAssets/MiddleShootButtonNoColor.png" id="5_kjhie"]
 [ext_resource type="Texture2D" uid="uid://biybe5lwg0sq6" path="res://Images/UIAssets/MiddleShootButton.png" id="6_ukyxu"]
 [ext_resource type="Texture2D" uid="uid://bbphabje8j5bx" path="res://Images/UIAssets/ChangeButtonColorful.png" id="8_cxj8x"]
-[ext_resource type="Script" path="res://Scripts/paint_select_down.gd" id="9_paint"]
+[ext_resource type="Script" uid="uid://cux78ikv5fs7w" path="res://Scripts/paint_select_down.gd" id="9_paint"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_byijb"]
 texture = ExtResource("2_iijyc")
@@ -39,7 +39,6 @@ layer = 20
 script = ExtResource("1_crttf")
 
 [node name="MovementJoystick" type="VirtualJoystick" parent="." unique_id=1082526912]
-layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
@@ -60,7 +59,6 @@ action_up = &"move_up"
 action_down = &"move_down"
 
 [node name="AimJoystick" type="VirtualJoystick" parent="." unique_id=1915569118]
-layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
@@ -83,7 +81,6 @@ action_up = &"aim_up"
 action_down = &"aim_down"
 
 [node name="ShootButton" type="Button" parent="." unique_id=1075339407]
-layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
 anchor_top = 1.0
@@ -100,7 +97,6 @@ expand_icon = true
 script = ExtResource("2_40h0n")
 
 [node name="PaintSelectDown" type="Button" parent="." unique_id=1671330634]
-layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
@@ -117,4 +113,3 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 script = ExtResource("9_paint")
-

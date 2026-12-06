@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://s0uqmng5x1cx" path="res://assets02_b1d5a4c473fbb0a2c5ed48954c1531c5.jpg" id="4_eo4s3"]
 [ext_resource type="Texture2D" uid="uid://h3poau4jc36d" path="res://assets02_Untitled.png" id="5_xl1l1"]
 [ext_resource type="Texture2D" uid="uid://bkfxkgi88sf0d" path="res://assets02_54ea5473f1038c14ce17da1fb35a4c27.jpg" id="6_vsbeb"]
+[ext_resource type="Script" uid="uid://cb6afcarx10gk" path="res://Cenas/not_spawn_area.gd" id="8_vsbeb"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gjufb"]
 size = Vector3(58, 4.2147827, 2.0932617)
@@ -374,6 +375,9 @@ height = 0.35131836
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_0xyuf"]
 height = 0.36535645
 
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_x060g"]
+radius = 0.45361328
+
 [node name="room_2" type="Node3D" unique_id=263881644]
 
 [node name="Parede_Norte" type="StaticBody3D" parent="." unique_id=40166534]
@@ -470,26 +474,42 @@ mesh = SubResource("ArrayMesh_ghpwq")
 transform = Transform3D(2.1975985, 0, -2.277671, 0, 3.165, 0, 2.277671, 0, 2.1975985, 19.184155, 0.05906582, 19.801287)
 mesh = SubResource("ArrayMesh_ghpwq")
 
-[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1257087587]
+[node name="Pilar" type="RigidBody3D" parent="." unique_id=1257087587]
 transform = Transform3D(12.935, 0, 0, 0, 12.935, 0, 0, 0, 12.935, -14.483749, -9.086992, -0.01815033)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=220856287]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pilar" unique_id=220856287]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.82434094, 0)
 mesh = SubResource("CylinderMesh_0xyuf")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=1435805843]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilar" unique_id=1435805843]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8173219, 0)
 shape = SubResource("CylinderShape3D_0xyuf")
 
-[node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=1942130113]
-transform = Transform3D(12.935, 0, 0, 0, 12.935, 0, 0, 0, 12.935, 16.545975, -9.086992, -0.042004585)
+[node name="notSpawnArea" type="Area3D" parent="Pilar" unique_id=351730718]
+script = ExtResource("8_vsbeb")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D2" unique_id=948346303]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilar/notSpawnArea" unique_id=1540528946]
+shape = SubResource("CylinderShape3D_x060g")
+
+[node name="Pilar2" type="RigidBody3D" parent="." unique_id=1843705762]
+transform = Transform3D(12.935, 0, 0, 0, 12.935, 0, 0, 0, 12.935, 16, -9.087, -0.018)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pilar2" unique_id=1248529425]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.82434094, 0)
 mesh = SubResource("CylinderMesh_0xyuf")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D2" unique_id=440359406]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilar2" unique_id=1777927056]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8173219, 0)
 shape = SubResource("CylinderShape3D_0xyuf")
+
+[node name="notSpawnArea" type="Area3D" parent="Pilar2" unique_id=1722832261]
+collision_layer = 0
+script = ExtResource("8_vsbeb")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilar2/notSpawnArea" unique_id=1687228570]
+shape = SubResource("CylinderShape3D_x060g")
+
+[connection signal="body_entered" from="Pilar/notSpawnArea" to="Pilar/notSpawnArea" method="_on_body_entered"]
+[connection signal="body_entered" from="Pilar2/notSpawnArea" to="Pilar2/notSpawnArea" method="_on_body_entered"]
 
 [editable path="doorNextLevel"]

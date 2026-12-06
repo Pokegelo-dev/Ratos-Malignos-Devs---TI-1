@@ -16,16 +16,16 @@ func _ready() -> void:
 func attack_red_slam() -> void:
 	current_damage.damage_type = DamageSource.DamageType.PAINT_RED
 	current_damage.damage = 7
-	await hover_player()
-	if not is_inside_tree():
-		return
-	await get_tree().create_timer(1).timeout
-	await slam()
-	if not is_inside_tree():
-		return
-	await get_tree().create_timer(0.5).timeout
-	if not is_inside_tree():
-		return
+	
+	for i in range(3):
+		await hover_player()
+		if not is_inside_tree():
+			return
+		await slam()
+		if not is_inside_tree():
+			return
+		await get_tree().create_timer(0.5).timeout
+		
 	await return_to_starting_position()
 
 func attack_blue_shots() -> void:
@@ -74,7 +74,7 @@ func hover_player() -> void:
 
 	while timer < hover_time:
 		var target = $"../../Pintor".global_position + Vector3(0, 8, 0)
-		global_position = global_position.move_toward(target, 20.0 * get_process_delta_time())
+		global_position = global_position.move_toward(target, 30.0 * get_process_delta_time())
 		
 		timer += get_process_delta_time()
 		await get_tree().process_frame

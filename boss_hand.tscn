@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/bala_aero.tscn" id="2_vreq3"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_vreq3"]
+radius = 0.6
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rtog7"]
 vertex_color_use_as_albedo = true
@@ -2111,7 +2112,7 @@ transform = Transform3D(1.295, 0, 0, 0, 1.295, 0, 0, 0, 1.295, -0.123626165, -0.
 shape = SubResource("SphereShape3D_vreq3")
 
 [node name="Muzzle" type="Marker3D" parent="." unique_id=995861418]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17188387, 0, -2.3682907)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21590364, 0.42056262, -1.9307921)
 
 [node name="ModelosMaoBoss" type="Node3D" parent="." unique_id=1182917361]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -1.7221766, 0, -2.4878025)
