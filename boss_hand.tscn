@@ -2108,7 +2108,7 @@ script = ExtResource("1_j75kk")
 blue_projectile_scene = ExtResource("2_vreq3")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1132165693]
-transform = Transform3D(1.295, 0, 0, 0, 1.295, 0, 0, 0, 1.295, -0.123626165, -0.08166528, -0.96880317)
+transform = Transform3D(1.295, 0, 0, 0, 1.295, 0, 0, 0, 1.295, -0.12362615, -0.08166528, -0.77047896)
 shape = SubResource("SphereShape3D_vreq3")
 
 [node name="Muzzle" type="Marker3D" parent="." unique_id=995861418]

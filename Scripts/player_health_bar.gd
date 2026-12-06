@@ -90,7 +90,7 @@ func _draw_overload(x: float, type: DamageSource.DamageType) -> float:
 	var ratio: float = _get_ratio(health_component.get_overload(type))
 	var color = DamageSource.get_damage_color(type)
 
-	if type == shooter.selected_paint:
+	if type == shooter.selected_paint and health_component.get_overload(type) > shooter.overload_required:
 		color = color.darkened(0.1)
 	else:
 		color = color.lightened(0.4)
