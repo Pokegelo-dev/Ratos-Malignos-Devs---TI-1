@@ -10,7 +10,7 @@ extends CharacterBody3D
 enum State {NOTHING, FOLLOWING, RUNNING, SHOOTING}
 
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
-var fire_current_cooldown: float = 0.0
+var fire_current_cooldown: float = 0.5
 var pintor: Pintor
 var morreu = false
 var ui_pos

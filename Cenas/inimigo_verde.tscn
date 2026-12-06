@@ -11,7 +11,7 @@
 
 [node name="Enemy3" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot") groups=["enemy"]]
 script = ExtResource("1_xr1y3")
-fire_cooldown = 3.0
+fire_cooldown = 1.0
 muzzle = NodePath("LookPivot/Muzzle")
 look_pivot = NodePath("LookPivot")
 projectile_scene = ExtResource("2_t4fmb")

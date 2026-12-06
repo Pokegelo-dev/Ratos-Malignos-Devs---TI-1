@@ -12,6 +12,7 @@ height = 1.1030884
 
 [node name="BrutalEnemy" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot") groups=["enemy"]]
 script = ExtResource("1_s8stg")
+fire_cooldown = 1.4
 muzzle = NodePath("LookPivot/Muzzle")
 look_pivot = NodePath("LookPivot")
 projectile_scene = ExtResource("2_s8stg")
