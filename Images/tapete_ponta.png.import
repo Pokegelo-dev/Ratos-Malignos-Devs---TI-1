@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cb08lca1gqe60"
 path.s3tc="res://.godot/imported/tapete_ponta.png-58caffc751633b3555bba1f95afbb642.s3tc.ctex"
+path.etc2="res://.godot/imported/tapete_ponta.png-58caffc751633b3555bba1f95afbb642.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://Images/tapete_ponta.png"
-dest_files=["res://.godot/imported/tapete_ponta.png-58caffc751633b3555bba1f95afbb642.s3tc.ctex"]
+dest_files=["res://.godot/imported/tapete_ponta.png-58caffc751633b3555bba1f95afbb642.s3tc.ctex", "res://.godot/imported/tapete_ponta.png-58caffc751633b3555bba1f95afbb642.etc2.ctex"]
 
 [params]
 

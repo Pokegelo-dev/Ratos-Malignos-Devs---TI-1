@@ -1,8 +1,8 @@
 class_name TouchControls
-extends Control
+extends CanvasLayer
 
 @export var player_input: PlayerInput
-@export var shooter:Node3D
+@export var shooter: Node3D
 @onready var color
 
 func _ready() -> void:
@@ -25,4 +25,4 @@ func _on_input_method_changed() -> void:
 	_update_visibility(player_input.input_method)
 
 func _update_visibility(method: PlayerInput.InputMethod) -> void:
-	visible = method == PlayerInput.InputMethod.TOUCH
+	visible = method == PlayerInput.InputMethod.TOUCH and player_input.is_running_on_mobile()

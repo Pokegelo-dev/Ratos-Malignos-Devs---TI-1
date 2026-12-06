@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkfxkgi88sf0d"
 path.s3tc="res://.godot/imported/assets02_54ea5473f1038c14ce17da1fb35a4c27.jpg-2e7422d0b23b1e567082ef9562f2eeec.s3tc.ctex"
+path.etc2="res://.godot/imported/assets02_54ea5473f1038c14ce17da1fb35a4c27.jpg-2e7422d0b23b1e567082ef9562f2eeec.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://assets02_54ea5473f1038c14ce17da1fb35a4c27.jpg"
-dest_files=["res://.godot/imported/assets02_54ea5473f1038c14ce17da1fb35a4c27.jpg-2e7422d0b23b1e567082ef9562f2eeec.s3tc.ctex"]
+dest_files=["res://.godot/imported/assets02_54ea5473f1038c14ce17da1fb35a4c27.jpg-2e7422d0b23b1e567082ef9562f2eeec.s3tc.ctex", "res://.godot/imported/assets02_54ea5473f1038c14ce17da1fb35a4c27.jpg-2e7422d0b23b1e567082ef9562f2eeec.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cy3uptr0sjpww"
 path.s3tc="res://.godot/imported/Paredes e Pisos_WhatsApp Image 2026-11-15 at 19.40.jpg-1cc72b444c658b5c6b489ff122affc96.s3tc.ctex"
+path.etc2="res://.godot/imported/Paredes e Pisos_WhatsApp Image 2026-11-15 at 19.40.jpg-1cc72b444c658b5c6b489ff122affc96.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://textures/Paredes e Pisos_WhatsApp Image 2026-11-15 at 19.40.jpg"
-dest_files=["res://.godot/imported/Paredes e Pisos_WhatsApp Image 2026-11-15 at 19.40.jpg-1cc72b444c658b5c6b489ff122affc96.s3tc.ctex"]
+dest_files=["res://.godot/imported/Paredes e Pisos_WhatsApp Image 2026-11-15 at 19.40.jpg-1cc72b444c658b5c6b489ff122affc96.s3tc.ctex", "res://.godot/imported/Paredes e Pisos_WhatsApp Image 2026-11-15 at 19.40.jpg-1cc72b444c658b5c6b489ff122affc96.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ixp85edw8pxu"
 path.s3tc="res://.godot/imported/QuadrosPintura_P07.jpg-5546182d9e4c3f4b72bcbe513a5f81c7.s3tc.ctex"
+path.etc2="res://.godot/imported/QuadrosPintura_P07.jpg-5546182d9e4c3f4b72bcbe513a5f81c7.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://Assets/Quadros/QuadrosPintura_P07.jpg"
-dest_files=["res://.godot/imported/QuadrosPintura_P07.jpg-5546182d9e4c3f4b72bcbe513a5f81c7.s3tc.ctex"]
+dest_files=["res://.godot/imported/QuadrosPintura_P07.jpg-5546182d9e4c3f4b72bcbe513a5f81c7.s3tc.ctex", "res://.godot/imported/QuadrosPintura_P07.jpg-5546182d9e4c3f4b72bcbe513a5f81c7.etc2.ctex"]
 
 [params]
 

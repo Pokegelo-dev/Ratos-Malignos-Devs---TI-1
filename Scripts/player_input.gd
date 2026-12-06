@@ -17,17 +17,24 @@ func _process(delta: float) -> void:
 	_process_aim(delta)
 
 func _input(event: InputEvent) -> void:
-	input_method = _get_input_method_from_event(event)
+	var new_method: InputMethod = _get_input_method_from_event(event)
+	if new_method == InputMethod.UNKNOWN:
+		return
+	# Toque no celular (e mouse→touch no editor) também gera mouse sintético.
+	# Se sair de TOUCH por causa disso, a HUD some e o joystick para de receber o arraste.
+	if input_method == InputMethod.TOUCH and event is InputEventMouse:
+		return
+	input_method = new_method
 
 func _get_input_method_from_event(event: InputEvent) -> InputMethod:
-	if _is_touch_event(event):
+	# No PC o projeto emula toque a partir do mouse; isso não deve ligar a HUD mobile.
+	if _is_touch_event(event) and is_running_on_mobile():
 		return InputMethod.TOUCH
-	elif _is_keyboard_mouse_event(event):
+	if _is_keyboard_mouse_event(event):
 		return InputMethod.KEYBOARD_MOUSE
-	elif _is_controller_event(event):
+	if _is_controller_event(event):
 		return InputMethod.CONTROLLER
-	else:
-		return InputMethod.UNKNOWN
+	return InputMethod.UNKNOWN
 
 func _process_aim(delta: float) -> void:
 	if _is_keyboard_aim_active():
@@ -80,7 +87,24 @@ func get_aim_rotation() -> float:
 	return _cached_aim_rotation
 
 func is_shooting() -> bool:
-	return Input.is_action_pressed("shoot")
+	if not Input.is_action_pressed("shoot"):
+		return false
+	# "shoot" inclui o botão esquerdo do mouse. No celular o toque vira clique,
+	# então trocar tinta / arrastar o joystick também disparava o tiro.
+	if not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+		return true
+	var hovered: Control = get_viewport().gui_get_hovered_control()
+	return not _is_hud_blocking_mouse_shoot(hovered)
+
+func _is_hud_blocking_mouse_shoot(control: Control) -> bool:
+	var current: Node = control
+	while current != null:
+		if current is VirtualJoystick:
+			return true
+		if current is BaseButton:
+			return current.name != "ShootButton"
+		current = current.get_parent()
+	return false
 	
 
 func _set_aim(new_aim: Vector2) -> void:
@@ -145,13 +169,13 @@ func _set_input_method(value: InputMethod) -> void:
 
 func _get_default_input_method() -> InputMethod:
 	##return InputMethod.TOUCH
-	if _is_running_on_mobile():
+	if is_running_on_mobile():
 		return InputMethod.TOUCH
 	if _has_connected_controller():
 		return InputMethod.CONTROLLER
 	return InputMethod.KEYBOARD_MOUSE
 
-func _is_running_on_mobile() -> bool:
+func is_running_on_mobile() -> bool:
 	return OS.has_feature("mobile") || OS.has_feature("web_android") || OS.has_feature("web_ios")
 
 func _has_connected_controller() -> bool:

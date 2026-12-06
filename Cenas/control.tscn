@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bvtchovncflx2" path="res://Images/UIAssets/MiddleShootButtonNoColor.png" id="5_kjhie"]
 [ext_resource type="Texture2D" uid="uid://biybe5lwg0sq6" path="res://Images/UIAssets/MiddleShootButton.png" id="6_ukyxu"]
 [ext_resource type="Texture2D" uid="uid://bbphabje8j5bx" path="res://Images/UIAssets/ChangeButtonColorful.png" id="8_cxj8x"]
+[ext_resource type="Script" path="res://Scripts/paint_select_down.gd" id="9_paint"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_byijb"]
 texture = ExtResource("2_iijyc")
@@ -33,13 +34,8 @@ texture = ExtResource("4_up77i")
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xicxg"]
 texture = ExtResource("5_kjhie")
 
-[node name="Control" type="Control" unique_id=404384454]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="Control" type="CanvasLayer" unique_id=404384454]
+layer = 20
 script = ExtResource("1_crttf")
 
 [node name="MovementJoystick" type="VirtualJoystick" parent="." unique_id=1082526912]
@@ -120,5 +116,5 @@ icon = ExtResource("8_cxj8x")
 flat = true
 icon_alignment = 1
 expand_icon = true
+script = ExtResource("9_paint")
 
-[connection signal="pressed" from="PaintSelectDown" to="." method="_on_paint_select_down_pressed"]

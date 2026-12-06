@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://btxm6skxfavlm"
 path.s3tc="res://.godot/imported/BossPainting_AtumPainting.png-e79fe641a2897c78482d63c8b47e0678.s3tc.ctex"
+path.etc2="res://.godot/imported/BossPainting_AtumPainting.png-e79fe641a2897c78482d63c8b47e0678.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={
@@ -15,7 +16,7 @@ generator_parameters={
 [deps]
 
 source_file="res://BossPainting_AtumPainting.png"
-dest_files=["res://.godot/imported/BossPainting_AtumPainting.png-e79fe641a2897c78482d63c8b47e0678.s3tc.ctex"]
+dest_files=["res://.godot/imported/BossPainting_AtumPainting.png-e79fe641a2897c78482d63c8b47e0678.s3tc.ctex", "res://.godot/imported/BossPainting_AtumPainting.png-e79fe641a2897c78482d63c8b47e0678.etc2.ctex"]
 
 [params]
 
