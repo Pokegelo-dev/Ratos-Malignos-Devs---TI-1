@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://dk12mi7a4d82r" path="res://Cenas/ui.tscn" id="2_65ygv"]
 [ext_resource type="PackedScene" uid="uid://iq3ib1erjohn" path="res://Cenas/control.tscn" id="3_e3ho8"]
 [ext_resource type="PackedScene" uid="uid://b32pmhyhe8rdl" path="res://Cenas/camera.tscn" id="4_kagu5"]
-[ext_resource type="Script" uid="uid://cux78ikv5fs7w" path="res://Scripts/paint_select_down.gd" id="5_e3ho8"]
 [ext_resource type="PackedScene" uid="uid://cxkl2wi1x8pnu" path="res://Cenas/pintor.tscn" id="5_wddeb"]
 [ext_resource type="PackedScene" uid="uid://chpkxhjhudh5t" path="res://Cenas/enemy_spawner.tscn" id="6_gegaf"]
 [ext_resource type="PackedScene" uid="uid://c1b28j05amf6a" path="res://Cenas/room_1.tscn" id="8_hhpk5"]
@@ -29,9 +28,6 @@ NEXT_LEVEL = "uid://bpm44u6fwild5"
 [node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input", "shooter") instance=ExtResource("3_e3ho8")]
 player_input = NodePath("../Node3D/Pintor/PlayerInput")
 shooter = NodePath("../Node3D/Pintor/PlayerShooter")
-
-[node name="PaintSelectDown" parent="Control" index="3" unique_id=1671330634]
-script = ExtResource("5_e3ho8")
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
 
@@ -59,6 +55,9 @@ bones/6/rotation = Quaternion(0.8466623, -0.08224148, 0.35926327, 0.3838352)
 bones/8/rotation = Quaternion(-0.3699442, 0.2506627, 0.74646014, 0.4930586)
 bones/9/rotation = Quaternion(-0.113671675, -0.22253832, 0.28907594, 0.92411613)
 bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748135)
+
+[node name="PlayerHealthBar" parent="Node3D/Pintor/TextureRect" parent_id_path=PackedInt32Array(143868935, 793292760) index="0" unique_id=417620307 node_paths=PackedStringArray("shooter")]
+shooter = NodePath("../../PlayerShooter")
 
 [node name="enemy_spawner" parent="Node3D" unique_id=456815071 groups=["spawner"] instance=ExtResource("6_gegaf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -42.018703)

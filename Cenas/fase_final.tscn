@@ -51,6 +51,9 @@ bones/8/rotation = Quaternion(-0.3699442, 0.2506627, 0.74646014, 0.4930586)
 bones/9/rotation = Quaternion(-0.113671675, -0.22253832, 0.28907594, 0.92411613)
 bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748135)
 
+[node name="PlayerHealthBar" parent="Node3D/Pintor/TextureRect" parent_id_path=PackedInt32Array(143868935, 793292760) index="0" unique_id=417620307 node_paths=PackedStringArray("shooter")]
+shooter = NodePath("../../PlayerShooter")
+
 [node name="room_1" parent="Node3D" unique_id=263881644 instance=ExtResource("6_yl3xy")]
 
 [node name="doorNextLevel" parent="Node3D/room_1" index="0" unique_id=1402081829]

@@ -12,7 +12,8 @@ height = 1.0
 
 [node name="AeroEnemy" type="CharacterBody3D" unique_id=1222600723 node_paths=PackedStringArray("muzzle", "look_pivot")]
 script = ExtResource("1_1smvs")
-fire_cooldown = 1.0
+prefered_distance = 10.0
+fire_cooldown = 0.3
 muzzle = NodePath("LookPivot/Muzzle")
 look_pivot = NodePath("LookPivot")
 projectile_scene = ExtResource("2_1smvs")

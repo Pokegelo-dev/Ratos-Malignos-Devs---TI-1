@@ -2,15 +2,15 @@
 extends CharacterBody3D
 
 @export var speed: float = 3.0
-@export var prefered_distance: float = 10.0
+@export var prefered_distance: float = 5.0
 @export var band: float = 1.4
-@export var fire_cooldown: float = 2.0
+@export var fire_cooldown: float
 @export var projectile_speed: float = 10.0
 
 enum State {NOTHING, FOLLOWING, RUNNING, SHOOTING}
 
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
-var fire_current_cooldown: float = 0.6
+var fire_current_cooldown: float = 0.0
 var pintor: Pintor
 var morreu = false
 var ui_pos

@@ -753,7 +753,6 @@ stretch_mode = 4
 
 [node name="PlayerHealthBar" type="Control" parent="TextureRect" unique_id=417620307 node_paths=PackedStringArray("health_component")]
 show_behind_parent = true
-mouse_filter = 2
 layout_mode = 1
 anchor_left = 0.098000005
 anchor_top = 0.72300005
@@ -765,6 +764,7 @@ offset_right = 375.1596
 offset_bottom = 7.4049377
 grow_vertical = 2
 scale = Vector2(0.9206897, 0.9206897)
+mouse_filter = 2
 script = ExtResource("4_g0xss")
 health_component = NodePath("../../PlayerHealthComponent")
 background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)

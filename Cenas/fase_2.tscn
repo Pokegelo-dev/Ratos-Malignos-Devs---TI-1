@@ -38,6 +38,9 @@ environment = SubResource("Environment_4xowi")
 [node name="Pintor" parent="Node3D" unique_id=143868935 instance=ExtResource("5_csihj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
+[node name="PlayerHealthBar" parent="Node3D/Pintor/TextureRect" parent_id_path=PackedInt32Array(143868935, 793292760) index="0" unique_id=417620307 node_paths=PackedStringArray("shooter")]
+shooter = NodePath("../../PlayerShooter")
+
 [node name="enemy_spawner" parent="Node3D" unique_id=456815071 groups=["spawner"] instance=ExtResource("6_ymtww")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -48)
 

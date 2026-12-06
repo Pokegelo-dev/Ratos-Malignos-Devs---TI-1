@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://ckisv4cgyt2a0" path="res://boss_hand.tscn" id="2_6xxrv"]
 [ext_resource type="ArrayMesh" uid="uid://cngbg3f7aaiqo" path="res://Assets/BossPainting.res" id="2_lnbgr"]
 [ext_resource type="Script" uid="uid://b27162dwmya5l" path="res://boss_mesh.gd" id="3_o1i15"]
-[ext_resource type="ArrayMesh" uid="uid://ciyu5af6m6km5" path="res://Assets/maoEsquerdaBoss.res" id="3_skx2t"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lnbgr"]
 font_size = 25
@@ -43,15 +42,8 @@ script = ExtResource("3_o1i15")
 [node name="boss_hand" parent="." unique_id=24031038 instance=ExtResource("2_6xxrv")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.488657, 0, 3.2525177)
 
-[node name="MeshInstance3D" parent="boss_hand" index="0" unique_id=1276593055]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.9999995, 0, -2)
-
 [node name="boss_hand2" parent="." unique_id=1860413794 instance=ExtResource("2_6xxrv")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 4.511343, 0, 3.2525177)
-
-[node name="MeshInstance3D" parent="boss_hand2" index="0" unique_id=1276593055]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.0000002, 0, -2.0000002)
-mesh = ExtResource("3_skx2t")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="body_entered" from="boss_hand" to="." method="_on_boss_hand_body_entered"]

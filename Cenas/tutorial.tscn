@@ -917,7 +917,6 @@ stretch_mode = 4
 
 [node name="PlayerHealthBar" type="Control" parent="Node3D2/Pintor/TextureRect" unique_id=417620307 node_paths=PackedStringArray("health_component")]
 show_behind_parent = true
-mouse_filter = 2
 layout_mode = 1
 anchor_left = 0.098000005
 anchor_top = 0.72300005
@@ -929,6 +928,7 @@ offset_right = 375.1596
 offset_bottom = 7.4049377
 grow_vertical = 2
 scale = Vector2(0.9206897, 0.9206897)
+mouse_filter = 2
 script = ExtResource("15_tci5k")
 health_component = NodePath("../../PlayerHealthComponent")
 background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
@@ -1020,6 +1020,10 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = -9.0
+offset_right = 2.0
+offset_bottom = -9.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
@@ -1045,7 +1049,7 @@ theme_override_font_sizes/font_size = 31
 text = "AHHHH, INIMIGOS!!!
 para derrotá-los, você precisa receber suas tintas e acertá-los com cores diferentes."
 label_settings = SubResource("LabelSettings_ayasy")
-horizontal_alignment = 2
+horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Button" type="Button" parent="Node3D2/CanvasLayer/Control" unique_id=752586809]
