@@ -4,6 +4,7 @@
 [ext_resource type="FontFile" uid="uid://lq1cgvwxu86a" path="res://Artemesio.ttf" id="2_adfkx"]
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="2_font"]
 [ext_resource type="Texture2D" uid="uid://dk0fiqai6silv" path="res://Images/UIAssets/menu.png" id="3_dokru"]
+[ext_resource type="Texture2D" uid="uid://dxw6qxka3xb51" path="res://Images/Screenshot from 2026-09-27 10-18-47.png" id="4_8514u"]
 
 [node name="PauseMenu" type="CanvasLayer" unique_id=1271886569]
 process_mode = 3
@@ -108,16 +109,17 @@ autowrap_mode = 3
 
 [node name="ResumeButton" type="Button" parent="Root/Center/Panel/Margin/VBox" unique_id=1922087655]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 102.615)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_adfkx")
 theme_override_font_sizes/font_size = 50
-text = "Continuar"
+icon = ExtResource("4_8514u")
 icon_alignment = 1
 expand_icon = true
 
 [node name="MainMenuButton" type="Button" parent="Root/Center/Panel/Margin/VBox" unique_id=1654256416]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 123.285)
+custom_minimum_size = Vector2(0, 102.615)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
 theme_override_font_sizes/font_size = 36
