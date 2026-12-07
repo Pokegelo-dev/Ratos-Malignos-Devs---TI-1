@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://cwktndqh7y0vw"]
 
+[ext_resource type="Script" uid="uid://c3ai2thf1ceuq" path="res://Cenas/creditos_main.gd" id="1_ut0ea"]
 [ext_resource type="PackedScene" uid="uid://dqgipob3jl3oj" path="res://Cenas/creditos_texto.tscn" id="2_e1n88"]
+[ext_resource type="Texture2D" uid="uid://dk0fiqai6silv" path="res://Images/UIAssets/menu.png" id="2_eenc4"]
 
 [node name="Créditos" type="Control" unique_id=1835860022]
 layout_mode = 3
@@ -9,7 +11,24 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ut0ea")
 
 [node name="Créditos" parent="." unique_id=1148602915 instance=ExtResource("2_e1n88")]
 layout_mode = 1
 scroll_vertical = 100
+
+[node name="Button" type="Button" parent="." unique_id=1700719019]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -138.0
+offset_right = 334.0
+grow_vertical = 0
+theme_override_colors/icon_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+theme_override_colors/icon_hover_color = Color(1.353256, 1.353256, 1.353256, 1)
+icon = ExtResource("2_eenc4")
+flat = true
+expand_icon = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
