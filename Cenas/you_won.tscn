@@ -2,11 +2,10 @@
 
 [ext_resource type="Script" uid="uid://c5o3arqvq8ddd" path="res://Scripts/game_over.gd" id="1_j5gld"]
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="2_18rha"]
-[ext_resource type="Texture2D" uid="uid://dryab7q58auvx" path="res://Images/UIAssets/Pasted Image.png" id="2_ylwfu"]
+[ext_resource type="Texture2D" uid="uid://dery8x035xtix" path="res://Images/Screenshot_2026-12-07_13-10-20.png" id="2_ptfq2"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="4_dtkd5"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_x060g"]
-font_size = 87
+[ext_resource type="Texture2D" uid="uid://dk0fiqai6silv" path="res://Images/UIAssets/menu.png" id="4_h3pum"]
+[ext_resource type="Texture2D" uid="uid://bhudvvoe0lji7" path="res://Images/UIAssets/fases.png" id="5_c0dvb"]
 
 [node name="YouWon" type="Control" unique_id=1081382171]
 layout_mode = 3
@@ -22,52 +21,60 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -72.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_ylwfu")
+texture = ExtResource("2_ptfq2")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Label" type="Label" parent="." unique_id=70408111]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.29000002
-anchor_top = 0.321
-anchor_right = 0.70900005
-anchor_bottom = 0.5
-offset_left = -0.08001709
-offset_top = -40.00801
-offset_right = 0.2319336
-offset_bottom = 29.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/font = ExtResource("2_18rha")
-theme_override_font_sizes/font_size = 552
-text = "Você Venceu!"
-label_settings = SubResource("LabelSettings_x060g")
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="Button" type="Button" parent="." unique_id=1395827055]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.43100002
-anchor_top = 0.54
-anchor_right = 0.624
-anchor_bottom = 0.665
-offset_left = -0.5120239
-offset_top = 0.07998657
-offset_right = 0.15197754
-offset_bottom = 0.07998657
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -214.0
+offset_top = -164.0
+offset_right = 73.1676
+offset_bottom = -61.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/font_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
-theme_override_colors/font_hover_color = Color(0.9019608, 0.9019608, 0.1254902, 1)
+scale = Vector2(1.3490913, 1.3490913)
+theme_override_colors/icon_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+theme_override_colors/icon_hover_color = Color(1.353256, 1.353256, 1.353256, 1)
 theme_override_fonts/font = ExtResource("2_18rha")
 theme_override_font_sizes/font_size = 34
-text = "Voltar ao menu"
+icon = ExtResource("4_h3pum")
 flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Fases" type="Button" parent="." unique_id=1208481638]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -24.999939
+offset_top = -88.999985
+offset_right = 267.01874
+offset_bottom = 126.176025
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.0413938, 1.0413938)
+theme_override_colors/icon_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+theme_override_colors/icon_hover_color = Color(1.353256, 1.353256, 1.353256, 1)
+theme_override_fonts/font = ExtResource("2_18rha")
+theme_override_font_sizes/font_size = 15
+icon = ExtResource("5_c0dvb")
+flat = true
+icon_alignment = 1
+expand_icon = true
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("4_dtkd5")]
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Fases" to="." method="_on_fases_pressed"]

@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://lw02f7hus558"]
 
 [ext_resource type="Script" uid="uid://c5o3arqvq8ddd" path="res://Scripts/game_over.gd" id="1_y26ei"]
-[ext_resource type="Texture2D" uid="uid://dwj27wl16lkvp" path="res://Images/UIAssets/Pasted Image (Copy 1).png" id="2_glpug"]
+[ext_resource type="Texture2D" uid="uid://xfeo46ru17uv" path="res://Images/Screenshot_2026-12-07_12-58-10.png" id="2_qmc8d"]
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="3_vpsjw"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="4_vpsjw"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_x060g"]
-font_size = 66
+[ext_resource type="Texture2D" uid="uid://dk0fiqai6silv" path="res://Images/UIAssets/menu.png" id="4_x26pc"]
+[ext_resource type="Texture2D" uid="uid://ykdkms6wnwvu" path="res://Images/UIAssets/replay.png" id="5_dxp6y"]
+[ext_resource type="Texture2D" uid="uid://bhudvvoe0lji7" path="res://Images/UIAssets/fases.png" id="6_vc4jh"]
 
 [node name="GameOver" type="Control" unique_id=1081382171]
 layout_mode = 3
@@ -22,73 +22,84 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -73.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_glpug")
+texture = ExtResource("2_qmc8d")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Label" type="Label" parent="." unique_id=70408111]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.37500003
-anchor_top = 0.42200002
-anchor_right = 0.65800005
-anchor_bottom = 0.56
-offset_left = -46.00003
-offset_top = -49.456024
-offset_right = 45.983948
-offset_bottom = 43.119995
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/font = ExtResource("3_vpsjw")
-theme_override_font_sizes/font_size = 356
-text = "Game Over!"
-label_settings = SubResource("LabelSettings_x060g")
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="VoltarTitulo" type="Button" parent="." unique_id=1395827055]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.38900003
-anchor_top = 0.67200005
-anchor_right = 0.49
-anchor_bottom = 0.739
-offset_left = -0.12802124
-offset_top = 2.5439758
-offset_right = 0.52001953
-offset_bottom = 0.12799072
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -238.0
+offset_top = -124.0
+offset_right = 55.138794
+offset_bottom = 13.583984
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/font_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
-theme_override_colors/font_hover_color = Color(0.9019608, 0.9019608, 0.1254902, 1)
+scale = Vector2(0.893546, 0.893546)
+theme_override_colors/icon_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+theme_override_colors/icon_hover_color = Color(1.353256, 1.353256, 1.353256, 1)
 theme_override_fonts/font = ExtResource("3_vpsjw")
 theme_override_font_sizes/font_size = 15
-text = "Voltar ao menu"
+icon = ExtResource("4_x26pc")
 flat = true
+icon_alignment = 1
+expand_icon = true
 
 [node name="JogarNovamente" type="Button" parent="." unique_id=1891270230]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.48100004
-anchor_top = 0.57600003
-anchor_right = 0.58100003
-anchor_bottom = 0.63900006
-offset_left = -0.11206055
-offset_top = -0.24801636
-offset_right = -0.31201172
-offset_bottom = -0.072052
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 13.0
+offset_top = -174.0
+offset_right = 297.99426
+offset_bottom = 36.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/font_pressed_color = Color(0.41215247, 0.41215247, 0.41215247, 1)
-theme_override_colors/font_hover_color = Color(0.903876, 0.90145653, 0.123826765, 1)
+scale = Vector2(0.893546, 0.893546)
+theme_override_colors/icon_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+theme_override_colors/icon_hover_color = Color(1.353256, 1.353256, 1.353256, 1)
 theme_override_fonts/font = ExtResource("3_vpsjw")
 theme_override_font_sizes/font_size = 15
-text = "Jogar Novamente"
+icon = ExtResource("5_dxp6y")
 flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Fases" type="Button" parent="." unique_id=713432436]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -112.0
+offset_top = -53.0
+offset_right = 180.01868
+offset_bottom = 162.17603
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.893546, 0.893546)
+theme_override_colors/icon_pressed_color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+theme_override_colors/icon_hover_color = Color(1.353256, 1.353256, 1.353256, 1)
+theme_override_fonts/font = ExtResource("3_vpsjw")
+theme_override_font_sizes/font_size = 15
+icon = ExtResource("6_vc4jh")
+flat = true
+icon_alignment = 1
+expand_icon = true
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("4_vpsjw")]
 
 [connection signal="pressed" from="VoltarTitulo" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="JogarNovamente" to="." method="_on_jogar_novamente_pressed"]
+[connection signal="pressed" from="Fases" to="." method="_on_fases_pressed"]

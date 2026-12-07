@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://37gcjhbxmwir"]
 
 [ext_resource type="Script" uid="uid://bcemin0wbgxh4" path="res://Scripts/pause_menu.gd" id="1_pause"]
+[ext_resource type="FontFile" uid="uid://lq1cgvwxu86a" path="res://Artemesio.ttf" id="2_adfkx"]
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="2_font"]
+[ext_resource type="Texture2D" uid="uid://dk0fiqai6silv" path="res://Images/UIAssets/menu.png" id="3_dokru"]
 
 [node name="PauseMenu" type="CanvasLayer" unique_id=1271886569]
 process_mode = 3
@@ -10,7 +12,6 @@ script = ExtResource("1_pause")
 
 [node name="Root" type="Control" parent="." unique_id=1072521906]
 unique_name_in_owner = true
-visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -52,8 +53,8 @@ theme_override_constants/separation = 28
 
 [node name="Title" type="Label" parent="Root/Center/Panel/Margin/VBox" unique_id=861073514]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 56
+theme_override_fonts/font = ExtResource("2_adfkx")
+theme_override_font_sizes/font_size = 93
 text = "Pausado"
 horizontal_alignment = 1
 
@@ -63,8 +64,8 @@ theme_override_constants/separation = 16
 
 [node name="VolumeLabel" type="Label" parent="Root/Center/Panel/Margin/VBox/VolumeRow" unique_id=983752913]
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 32
+theme_override_fonts/font = ExtResource("2_adfkx")
+theme_override_font_sizes/font_size = 50
 text = "Volume"
 
 [node name="VolumeSlider" type="HSlider" parent="Root/Center/Panel/Margin/VBox/VolumeRow" unique_id=629546956]
@@ -81,7 +82,7 @@ value = 1.0
 unique_name_in_owner = true
 custom_minimum_size = Vector2(90, 0)
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_font")
+theme_override_fonts/font = ExtResource("2_adfkx")
 theme_override_font_sizes/font_size = 32
 text = "100%"
 horizontal_alignment = 2
@@ -89,8 +90,8 @@ horizontal_alignment = 2
 [node name="KeyboardAimCheck" type="CheckButton" parent="Root/Center/Panel/Margin/VBox" unique_id=479852879]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 32
+theme_override_fonts/font = ExtResource("2_adfkx")
+theme_override_font_sizes/font_size = 50
 text = "Controle sem mouse"
 
 [node name="KeyboardHint" type="Label" parent="Root/Center/Panel/Margin/VBox" unique_id=403550304]
@@ -108,13 +109,19 @@ autowrap_mode = 3
 [node name="ResumeButton" type="Button" parent="Root/Center/Panel/Margin/VBox" unique_id=1922087655]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_fonts/font = ExtResource("2_font")
-theme_override_font_sizes/font_size = 36
+theme_override_fonts/font = ExtResource("2_adfkx")
+theme_override_font_sizes/font_size = 50
 text = "Continuar"
+icon_alignment = 1
+expand_icon = true
 
 [node name="MainMenuButton" type="Button" parent="Root/Center/Panel/Margin/VBox" unique_id=1654256416]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 123.285)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_font")
 theme_override_font_sizes/font_size = 36
-text = "Menu principal"
+icon = ExtResource("3_dokru")
+flat = true
+icon_alignment = 1
+expand_icon = true

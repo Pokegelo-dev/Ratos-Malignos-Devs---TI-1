@@ -751,7 +751,7 @@ texture = ExtResource("7_ajpkx")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="PlayerHealthBar" type="Control" parent="TextureRect" unique_id=417620307 node_paths=PackedStringArray("health_component")]
+[node name="PlayerHealthBar" type="Control" parent="TextureRect" unique_id=417620307 node_paths=PackedStringArray("shooter", "health_component")]
 show_behind_parent = true
 layout_mode = 1
 anchor_left = 0.098000005
@@ -766,9 +766,24 @@ grow_vertical = 2
 scale = Vector2(0.9206897, 0.9206897)
 mouse_filter = 2
 script = ExtResource("4_g0xss")
+shooter = NodePath("../../PlayerShooter")
 health_component = NodePath("../../PlayerHealthComponent")
 background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
 metadata/_custom_type_script = "uid://ca584c6sfcj8q"
+
+[node name="ColorRect" type="ColorRect" parent="TextureRect" unique_id=1550133981]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.777
+anchor_top = 0.096
+anchor_right = 0.777
+anchor_bottom = 0.096
+offset_left = -5.8410034
+offset_top = 2.0294018
+offset_right = -1.7463379
+offset_bottom = 85.93777
+color = Color(0.42572796, 0.67192805, 0.59741604, 1)
 
 [connection signal="health_depleted" from="PlayerHealthComponent" to="." method="_on_player_health_depleted"]
 [connection signal="overload_changed" from="PlayerHealthComponent" to="PlayerShooter" method="_on_player_health_component_overload_changed"]

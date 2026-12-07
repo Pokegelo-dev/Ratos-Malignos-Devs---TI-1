@@ -47,7 +47,7 @@ shadow_mesh = SubResource("ArrayMesh_ou16x")
 
 [sub_resource type="Resource" id="Resource_q6n7r"]
 script = ExtResource("3_4q5hi")
-damage = 2.0
+damage = 3.001
 damage_type = 0
 metadata/_custom_type_script = "uid://ch7utnwrj5tip"
 

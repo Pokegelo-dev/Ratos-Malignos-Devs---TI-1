@@ -21,6 +21,8 @@
 [ext_resource type="Texture2D" uid="uid://cvcwxeao3v6gy" path="res://Images/UIAssets/Container.png" id="14_t2cye"]
 [ext_resource type="Script" uid="uid://ca584c6sfcj8q" path="res://Scripts/player_health_bar.gd" id="15_tci5k"]
 [ext_resource type="Texture2D" uid="uid://bbphabje8j5bx" path="res://Images/UIAssets/ChangeButtonColorful.png" id="18_ow8iq"]
+[ext_resource type="Material" uid="uid://dy4h1wo7oipnf" path="res://Materials/PisoGrama.tres" id="18_t2cye"]
+[ext_resource type="Texture2D" uid="uid://jos0ifdosfqe" path="res://ParedesPisosNovos_WhatsApp Image 2026-11-29 at 19.59.jpg" id="19_tci5k"]
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="21_njjea"]
 [ext_resource type="ArrayMesh" uid="uid://be8c8b4y6uqyi" path="res://Assets/InimigoVermelho.res" id="21_ou6yu"]
 [ext_resource type="ArrayMesh" uid="uid://cq8wr2ied85li" path="res://Assets/ProtecaoVermelha.res" id="22_ow8iq"]
@@ -637,6 +639,45 @@ size = Vector3(58, 4.2147827, 2.0932617)
 [sub_resource type="BoxShape3D" id="BoxShape3D_r6pgv"]
 size = Vector3(58, 4.2147827, 2.0932617)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mbn1l"]
+resource_name = "GramaBaixa"
+cull_mode = 2
+albedo_texture = ExtResource("19_tci5k")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_c2dk3"]
+_surfaces = [{
+"aabb": AABB(-5, 0, -5, 10, 1e-05, 10),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"name": "GramaBaixa",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAP//AAD//wAAAAAAAP//AAD//wAAAAAAAAAAAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_382ra"]
+resource_name = "ParedesPisosNovos_GramaBaixa_002"
+_surfaces = [{
+"aabb": AABB(-5, 0, -5, 10, 1e-05, 10),
+"attribute_data": PackedByteArray("AAD/////AAD/////AAAAAA=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"material": SubResource("StandardMaterial3D_mbn1l"),
+"name": "GramaBaixa",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAP///7///wAAAAD/v///AAD///+/AAAAAAAA/7////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_c2dk3")
+
 [sub_resource type="Animation" id="Animation_lkytv"]
 length = 0.001
 tracks/0/type = "value"
@@ -935,12 +976,26 @@ health_component = NodePath("../../PlayerHealthComponent")
 background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
 metadata/_custom_type_script = "uid://ca584c6sfcj8q"
 
+[node name="ColorRect" type="ColorRect" parent="Node3D2/Pintor/TextureRect" unique_id=2121181908]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.777
+anchor_top = 0.096
+anchor_right = 0.777
+anchor_bottom = 0.096
+offset_left = -4.769684
+offset_top = 2.0294018
+offset_right = -0.6750183
+offset_bottom = 85.93777
+color = Color(0.42572796, 0.67192805, 0.59741604, 1)
+
 [node name="world" type="Node3D" parent="Node3D2" unique_id=1930218360]
 
 [node name="floor" type="StaticBody3D" parent="Node3D2/world" unique_id=1695463268]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D2/world/floor" unique_id=1027175080]
-transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
+transform = Transform3D(11.83333, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
 material_override = ExtResource("1_qfgdv")
 mesh = ExtResource("2_e3bl8")
 
@@ -948,7 +1003,7 @@ mesh = ExtResource("2_e3bl8")
 shape = SubResource("WorldBoundaryShape3D_x7rsr")
 
 [node name="Parede_Sul" type="StaticBody3D" parent="Node3D2/world" unique_id=919402260]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 29)
+transform = Transform3D(0.36602753, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 29)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D2/world/Parede_Sul" unique_id=329161174]
 transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
@@ -981,7 +1036,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5617886, 2.0867157, 0)
 shape = SubResource("BoxShape3D_3hjn2")
 
 [node name="Parede_Norte" type="StaticBody3D" parent="Node3D2/world" unique_id=1049549707]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -29)
+transform = Transform3D(0.3661433, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -29)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D2/world/Parede_Norte" unique_id=1043013914]
 transform = Transform3D(15, 0, 6.486264e-09, 0, 1, 0, -9.729399e-08, 0, 1, 0, 0, 0)
@@ -990,6 +1045,11 @@ mesh = ExtResource("3_hk3ng")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D2/world/Parede_Norte" unique_id=2101556403]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.087, 0)
 shape = SubResource("BoxShape3D_r6pgv")
+
+[node name="GramaBaixa_002" type="MeshInstance3D" parent="Node3D2/world" unique_id=508109466]
+transform = Transform3D(23.343536, 0, 0, 0, 1, 0, 0, 0, 23.343536, 0, -0.15308571, 0)
+material_override = ExtResource("18_t2cye")
+mesh = SubResource("ArrayMesh_382ra")
 
 [node name="Camera3D" parent="Node3D2" unique_id=1577347782 instance=ExtResource("6_x7rsr")]
 transform = Transform3D(1, 0, 0, 0, 0.34202015, 0.9396926, 0, -0.9396926, 0.34202015, 0, 2.9743633, 24.29618)
@@ -1034,23 +1094,20 @@ metadata/_edit_use_anchors_ = true
 visible = false
 custom_minimum_size = Vector2(1.715, 0.955)
 layout_mode = 1
-anchors_preset = 3
+anchors_preset = 1
 anchor_left = 1.0
-anchor_top = 1.0
 anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -748.0
-offset_top = -225.0
-offset_right = -26.0
-offset_bottom = 1.0
+offset_left = -739.0
+offset_top = 17.0
+offset_right = -17.0
+offset_bottom = 306.0
 grow_horizontal = 0
-grow_vertical = 0
 theme_override_fonts/font = ExtResource("21_njjea")
 theme_override_font_sizes/font_size = 31
 text = "AHHHH, INIMIGOS!!!
 para derrotá-los, você precisa receber suas tintas e acertá-los com cores diferentes."
 label_settings = SubResource("LabelSettings_ayasy")
-horizontal_alignment = 1
+horizontal_alignment = 2
 autowrap_mode = 2
 
 [node name="Button" type="Button" parent="Node3D2/CanvasLayer/Control" unique_id=752586809]
