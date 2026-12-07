@@ -1,0 +1,146 @@
+[gd_scene format=4 uid="uid://buj00b6uhm55s"]
+
+[ext_resource type="Texture2D" uid="uid://p1udbs4scar2" path="res://ParedesPisosNovos_1795990148965_image.png" id="1_ukumo"]
+[ext_resource type="Material" uid="uid://dy4h1wo7oipnf" path="res://Materials/PisoGrama.tres" id="2_m8gw2"]
+[ext_resource type="Texture2D" uid="uid://jos0ifdosfqe" path="res://ParedesPisosNovos_WhatsApp Image 2026-11-29 at 19.59.jpg" id="3_m8gw2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0ajtv"]
+resource_name = "ParedeTijoloMusgo"
+cull_mode = 2
+albedo_texture = ExtResource("1_ukumo")
+roughness = 0.85
+uv1_scale = Vector3(2.715, 1, 1)
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tw3gi"]
+resource_name = "BaseCinza"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.58823526, 0.5411765, 0.5176471, 1)
+roughness = 0.9
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_7xdyk"]
+_surfaces = [{
+"aabb": AABB(-5, 0.20000005, -0.56, 10, 3.6, 1.12),
+"format": 34896613377,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAAAAIAAwAFAAEABAACAAYAAwAHAAUABwAEAAYABwAGAAUA"),
+"name": "ParedeTijoloMusgo",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD//wAA//8AAP////8AAAAA////////AAD//wAAAAAAAA==")
+}, {
+"aabb": AABB(-5, 0.01999998, -0.67200005, 10, 3.96, 1.3440001),
+"format": 34896613377,
+"index_count": 156,
+"index_data": PackedByteArray("AAAYAAIAGAADAAIAAgADAAQAAgAEAAUAAwAGAAQABQAEAAYAAwABAAYAGAABAAMAGQAGAAEAGQABABgABQAGABkABQAZABoAGAAaABkABQAaAAcAAAAbABgAGAAbABoABwAIAAAAGwALABoAGgAKAAcABwAKAAgAGgALAAoAAAAIAAkAAAAJABsACgAJAAgAGwAJAAsACgALAAkADAANAA4ADAAPAA0ADgANABAADwAQAA0AHAAPAAwADwARABAAHAARAA8AHQAQABEADgAQAB0AHQARABwADgAdAB4AHgAdABwADgAeABQAEgAcAAwAFAAVABIAHgAcAB8AEgAfABwAHgAWABQAFAAWABUAHwATAB4AHgATABYAEgAXAB8AEgAVABcAHwAXABMAFgAXABUAFgATABcA"),
+"lods": [0.0020711177, PackedByteArray("AAABAAIAAQADAAIAAgADAAQAAgAEAAUAAwAGAAQABQAEAAYAAwABAAYABQAGAAcABwAIAAAAAAAJAAEAAAAIAAkAAQAJAAYABwAKAAgACgAJAAgABgAKAAcACgALAAkACQALAAYABgALAAoADAANAA4ADAAPAA0ADgANABAADwAQAA0AEQAPAAwADwARABAAEgARAAwADgAQABMAEwAQABEADgATABQAFAAVABIAEwAWABQAFAAWABUAEQAXABMAFgATABcAEgAXABEAFgAXABUAEgAVABcA")],
+"name": "BaseCinza",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("AACiC6nqAAAAAAAAAAAAAAAAogtVFQAAAACiCwAAAAD//6ILAAAAAP//ogtVFQAA//8AAAAAAAD//6ILqeoAAAAAogv//wAAAAAAAP//AAD//6IL//8AAP//AAD//wAAAABc9KnqAAD//1z0//8AAP//XPSp6gAAAABc9P//AAD///////8AAAAA/////wAAAABc9FUVAAD/////AAAAAP//XPRVFQAAAABc9AAAAAD//1z0AAAAAAAA//8AAAAAAAAAAFUVAAD//wAAVRUAAP//AACp6gAAAAAAAKnqAAAAAP//qeoAAP////+p6gAA/////1UVAAAAAP//VRUAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_6d7ey"]
+resource_name = "ParedesPisosNovos_ParedeTijoloMusgo"
+_surfaces = [{
+"aabb": AABB(-5, 0.20000005, -0.56, 10, 3.6, 1.12),
+"attribute_data": PackedByteArray("/////yPlTEn/////7M8AAP////8j5QAA/////+zPTEn/////N8wWoP////9wgMpW/////zfMylb/////cIAWoP///////0xJ/////8fqAAD//////v8AAP/////H6kxJ/////5jMsVX/////0YBkDP////+YzGQM/////9GAsVU="),
+"format": 34896613407,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0A"),
+"material": SubResource("StandardMaterial3D_0ajtv"),
+"name": "ParedeTijoloMusgo",
+"primitive": 3,
+"uv_scale": Vector4(8.445647, 7.858144, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("AAAAAP///78AAP//AAD/vwAA//////+/AAAAAAAA/78AAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAP+//////////7//////AAD/v///AAD///+///8AAP//AIAAAP////8AgP///////wCAAAAAAP//AID/f/7//3/+//9/////f/7//3////9/////f////3////9/AAD/fwAA/38AAP9/AAD/f////3////9/////f///")
+}, {
+"aabb": AABB(-5, 0.01999998, -0.67200005, 10, 3.96, 1.3440001),
+"attribute_data": PackedByteArray("/////0zUaUz/////2MDeT/////+cwmlM/////9jAaUz/////ENbeT/////8Q1mlM////////AAD/////1sAmAv/////WwAAA////////JgL/////6dZ3Uf////8i7HdR/////+nWRZ7/////IuxFnv////8Q1kWe/////9jARZ7/////2MB3Uf////8Q1ndR/////67qaUz/////c+zeT///////2GlM/////3PsaUz/////OtdpTP////86195P///////YSgf/////c+zVA/////+u6koH/////3PsSgf/////OtfVA/////8610oH/////37xFJ7/////ue9GUf////9+8UZR/////7nvFJ7/////nMJKB/////8Q1tUD/////0zUSgf/////ENZKB//////YwNUD/////9jASgf/////hYBsDf////+uv/cJ/////66/bA3/////hYD3Cf////8ngQYS/////0/AkQ7/////T8AGEv////8ngZEO/////66/XgX/////hYDSCP////+FgF4F/////66/0gj/////rr/EAP////+FgDkE/////4WAxAD/////rr85BP////807UZR//////juFJ7/////NO0Unv/////47kZR/////wT0FJ7/////P/JGUf////8E9EZR/////z/yFJ7/////nMLeT/////9M1N5P/////67Yd1H/////XepFnv////+u2EWe/////13qd1H/////TNRFnv////+cwndR/////0zUd1H/////nMJFnv//////2N5P/////67q3k//////rurVA///////2NUD/////0zU1QP/////nMLVAw=="),
+"format": 34896613407,
+"index_count": 156,
+"index_data": PackedByteArray("AABAAAIAQAADAAIAQAABAAMAAABBAEAAAAAEAEEAAAAFAAQABgAHAAgABgAJAAcAQgBDAEQARAAKAEIARAAMAAoAQgBFAEMARQANAEMARQALAA0ARgBHAEgASAAOAEYASAARAA4ARgBJAEcASQAQAEcASQAPABAAEgBKABQASgAWABQASgAXABYAEgBLAEoAEgATAEsAEgAVABMAGABMABoATAAbABoATAAZABsAGABNAEwAGAAcAE0AGAAdABwAHgAfACAAHgAhAB8AIgBOACQATgAlACQATgAjACUAIgBPAE4AIgAmAE8AIgAnACYAKAApACoAKAArACkALAAtAC4ALAAvAC0AMAAxADIAMAAzADEANAA1ADYANAA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0A"),
+"lods": [0.0020711177, PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAAAFAAQABgAHAAgABgAJAAcACgALAAwACwANAAwADgAPABAAEAARAA4AEgATABQAEgAVABMAEwAWABQAEwAXABYAGAAZABoAGQAbABoAGAAcABkAGAAdABwAHgAfACAAHgAhAB8AIgAjACQAIwAlACQAIgAmACMAIgAnACYAKAApACoAKAArACkALAAtAC4ALAAvAC0AMAAxADIAMAAzADEANAA1ADYANAA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0A")],
+"material": SubResource("StandardMaterial3D_tw3gi"),
+"name": "BaseCinza",
+"primitive": 3,
+"uv_scale": Vector4(10.13306, 8.332727, 0, 0),
+"vertex_count": 80,
+"vertex_data": PackedByteArray("AACiC6nq/78AAAAAAAD/vwAAogtVFf+/AACiCwAA/78AAAAA////vwAAogv///+/AABc9Knq/////1z0////////XPSp6v//AABc9P////8AAAAAAABU1QAAAAD//1TV//8AAAAAVNX//wAA//9U1f////8AAFTV////////VNUAAP////9U1QAA//8AAFTV//+iC1UV/7///wAAAAD/v///ogup6v+///+iCwAA/7///6IL////v///AAD///+///9c9Knq/7//////AAD/v///XPRVFf+///9c9AAA/7//////////v///XPT///+///+iC6nqVNUAAKIL//9U1QAAogup6lTV//+iC///VNUAAFz0VRX/vwAA//////+/AABc9Knq/78AAFz0////vwAA//8AAP+/AABc9AAA/78AAFz0//8AgP///////wCA//9c9P//AIAAAP////8AgP//XPQAAP//AAD//wAA//8AAFz0AAD///////8AAP////+iC///AIAAAAAA//8AgAAAogv//wCA//8AAP//AIAAAKILAAD/////AAAAAP////+iCwAA//8AAAAAAAD//wAAogtVFVTV//+iCwAAVNX//6ILVRVU1QAAogsAAFTV//9c9FUVVNUAAFz0AABU1QAAXPRVFVTV//9c9AAAVNUAAAAAVRX/vwAAAACp6v+/AAAAAFUVVNX//wAAqepU1f//AABVFVTVAAAAAKnqVNX/////VRVU1QAA//+p6lTVAAD//1UVVNX/////qepU1f//AACp6v+///8AAFUV/7//////VRX/v/////+p6v+/AAD//6nq/78AAP//VRX/v/9//v//f/7//3/+//9//v//f/7//3/+//9//z//f/8//3//P/9//z+qKlTVqipU1aoqVNWqKlTVVNWqKlTVqipU1aoqVNWqKv9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAFTVqipU1aoqVNWqKlTVqir/f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f///VNWqKlTVqipU1aoqVNWqKqoqVNWqKlTVqipU1aoqVNX/f/7//3/+/6oqVNWqKlTVqipU1aoqVNVU1aoqVNWqKlTVqipU1aoq/38AAP9/AAD/fwAA/38AAP9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_7xdyk")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mbn1l"]
+resource_name = "GramaBaixa"
+cull_mode = 2
+albedo_texture = ExtResource("3_m8gw2")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_iygtf"]
+_surfaces = [{
+"aabb": AABB(-5, 0, -5, 10, 1e-05, 10),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"name": "GramaBaixa",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAP//AAD//wAAAAAAAP//AAD//wAAAAAAAAAAAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_suc02"]
+resource_name = "ParedesPisosNovos_GramaBaixa_002"
+_surfaces = [{
+"aabb": AABB(-5, 0, -5, 10, 1e-05, 10),
+"attribute_data": PackedByteArray("AAD/////AAD/////AAAAAA=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAAADAAEA"),
+"material": SubResource("StandardMaterial3D_mbn1l"),
+"name": "GramaBaixa",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("AAAAAP///7///wAAAAD/v///AAD///+/AAAAAAAA/7////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_iygtf")
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_4xr8t"]
+
+[node name="room_final" type="Node3D" unique_id=1200465652]
+
+[node name="ParedeTijoloMusgo" type="MeshInstance3D" parent="." unique_id=1741012655]
+transform = Transform3D(-9.266814e-08, 0, -1, 0, 1, 0, 2.12, 0, -4.371139e-08, -12, 0, 0)
+mesh = SubResource("ArrayMesh_6d7ey")
+
+[node name="ParedeTijoloMusgo2" type="MeshInstance3D" parent="." unique_id=1862714878]
+transform = Transform3D(-9.266814e-08, 0, -1, 0, 1, 0, 2.12, 0, -4.371139e-08, 12, 0, 0)
+mesh = SubResource("ArrayMesh_6d7ey")
+
+[node name="ParedeTijoloMusgo3" type="MeshInstance3D" parent="." unique_id=1338321622]
+transform = Transform3D(2.53, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10)
+mesh = SubResource("ArrayMesh_6d7ey")
+
+[node name="ParedeTijoloMusgo4" type="MeshInstance3D" parent="." unique_id=1564836646]
+transform = Transform3D(2.53, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
+mesh = SubResource("ArrayMesh_6d7ey")
+
+[node name="floor" type="StaticBody3D" parent="." unique_id=362506951]
+transform = Transform3D(3.45, 0, 0, 0, 1, 0, 0, 0, 3.45, 0, 0, 0)
+
+[node name="GramaBaixa_002" type="MeshInstance3D" parent="floor" unique_id=1270448155]
+transform = Transform3D(2.6579604, 0, 0, 0, 1, 0, 0, 0, 2.6579604, 0, 0, 0)
+material_override = ExtResource("2_m8gw2")
+mesh = SubResource("ArrayMesh_suc02")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=1724369220]
+shape = SubResource("WorldBoundaryShape3D_4xr8t")

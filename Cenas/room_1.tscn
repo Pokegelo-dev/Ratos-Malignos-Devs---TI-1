@@ -29,6 +29,8 @@
 [ext_resource type="ArrayMesh" uid="uid://buaw6ohemuos0" path="res://Assets/Quadros/Quadro11/Frame11.res" id="26_dexqw"]
 [ext_resource type="ArrayMesh" uid="uid://d48tji011w8t" path="res://Assets/Quadros/Quadro12/Foto12.res" id="27_0253n"]
 [ext_resource type="ArrayMesh" uid="uid://b65ssdcr176ik" path="res://Assets/Quadros/Quadro12/Frame12.res" id="28_4fohd"]
+[ext_resource type="Material" uid="uid://dy4h1wo7oipnf" path="res://Materials/PisoGrama.tres" id="30_750qq"]
+[ext_resource type="Texture2D" uid="uid://jos0ifdosfqe" path="res://ParedesPisosNovos_WhatsApp Image 2026-11-29 at 19.59.jpg" id="31_1hem7"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jpixk"]
 
@@ -70,6 +72,54 @@ vertex_color_use_as_albedo = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6yhf7"]
 vertex_color_use_as_albedo = true
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_k0oco"]
+top_radius = 2.0
+bottom_radius = 2.0
+height = 3.8901367
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ayasy"]
+height = 3.8208008
+radius = 2.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mbn1l"]
+resource_name = "GramaBaixa"
+cull_mode = 2
+albedo_texture = ExtResource("31_1hem7")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_iygtf"]
+_surfaces = [{
+"aabb": AABB(-5, 0, -5, 10, 1e-05, 10),
+"format": 34896613377,
+"index_count": 6,
+"index_data": PackedByteArray(0, 0, 1, 0, 2, 0, 0, 0, 3, 0, 1, 0),
+"name": "GramaBaixa",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray(0, 0, 0, 0, 255, 255, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 255, 255, 0, 0, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_h0nyq"]
+resource_name = "ParedesPisosNovos_GramaBaixa_002"
+_surfaces = [{
+"aabb": AABB(-5, 0, -5, 10, 1e-05, 10),
+"attribute_data": PackedByteArray(0, 0, 255, 255, 255, 255, 0, 0, 255, 255, 255, 255, 0, 0, 0, 0),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray(0, 0, 1, 0, 2, 0, 0, 0, 3, 0, 1, 0),
+"material": SubResource("StandardMaterial3D_mbn1l"),
+"name": "GramaBaixa",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray(0, 0, 0, 0, 255, 255, 255, 191, 255, 255, 0, 0, 0, 0, 255, 191, 255, 255, 0, 0, 255, 255, 255, 191, 0, 0, 0, 0, 0, 0, 255, 191, 255, 255, 255, 127, 255, 255, 255, 127, 255, 255, 255, 127, 255, 255, 255, 127)
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_iygtf")
 
 [node name="room_1" type="Node3D" unique_id=263881644]
 
@@ -3447,3 +3497,76 @@ mesh = ExtResource("27_0253n")
 [node name="Frame12" type="MeshInstance3D" parent="QuadrosParedeOeste/Conjunto07/Quadro12" unique_id=1337763782]
 material_override = SubResource("StandardMaterial3D_6yhf7")
 mesh = ExtResource("28_4fohd")
+
+[node name="Pilares" type="Node3D" parent="." unique_id=419487912]
+
+[node name="Pilares" type="StaticBody3D" parent="Pilares" unique_id=190658656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.359205, 0.9723387, 14.758423)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pilares/Pilares" unique_id=1612363424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94506836, 0)
+mesh = SubResource("CylinderMesh_k0oco")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilares/Pilares" unique_id=350845365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("CylinderShape3D_ayasy")
+
+[node name="Pilares2" type="StaticBody3D" parent="Pilares" unique_id=433588851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.180304, 0.9723387, 14.758423)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pilares/Pilares2" unique_id=269762189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94506836, 0)
+mesh = SubResource("CylinderMesh_k0oco")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilares/Pilares2" unique_id=796841761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("CylinderShape3D_ayasy")
+
+[node name="Pilares3" type="StaticBody3D" parent="Pilares" unique_id=136482234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.359205, 0.9723387, -14.97356)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pilares/Pilares3" unique_id=670793862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94506836, 0)
+mesh = SubResource("CylinderMesh_k0oco")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilares/Pilares3" unique_id=638921203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("CylinderShape3D_ayasy")
+
+[node name="Pilares4" type="StaticBody3D" parent="Pilares" unique_id=712431862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.180304, 0.9723387, -14.97356)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pilares/Pilares4" unique_id=1802679819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94506836, 0)
+mesh = SubResource("CylinderMesh_k0oco")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilares/Pilares4" unique_id=1765552133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("CylinderShape3D_ayasy")
+
+[node name="Pilares5" type="StaticBody3D" parent="Pilares" unique_id=1292183450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.359205, 0.9723387, -0.28245926)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pilares/Pilares5" unique_id=12267080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94506836, 0)
+mesh = SubResource("CylinderMesh_k0oco")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilares/Pilares5" unique_id=823813243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("CylinderShape3D_ayasy")
+
+[node name="Pilares6" type="StaticBody3D" parent="Pilares" unique_id=1674496968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.180304, 0.9723387, -0.28245926)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pilares/Pilares6" unique_id=1757777860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94506836, 0)
+mesh = SubResource("CylinderMesh_k0oco")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pilares/Pilares6" unique_id=839372015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9104004, 0)
+shape = SubResource("CylinderShape3D_ayasy")
+
+[node name="GramaBaixa_002" type="MeshInstance3D" parent="." unique_id=962723461]
+transform = Transform3D(23.343536, 0, 0, 0, 1, 0, 0, 0, 23.343536, 0, -0.06376982, 0)
+material_override = ExtResource("30_750qq")
+mesh = SubResource("ArrayMesh_h0nyq")

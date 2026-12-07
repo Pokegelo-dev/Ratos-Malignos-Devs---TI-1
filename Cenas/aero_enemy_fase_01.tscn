@@ -521,4 +521,11 @@ skeleton = NodePath("..")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="InimigosFase1" unique_id=1213536478]
 libraries/ = SubResource("AnimationLibrary_6645n")
 
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=511694960]
+transform = Transform3D(1, 0, 0, 0, -0.2514673, 0.9678658, 0, -0.9678658, -0.2514673, 0, 4.4279194, -0.9459839)
+light_color = Color(3.047, 3.047, 3.047, 1)
+light_energy = 16.0
+spot_range = 4.391302
+spot_angle = 9.104529
+
 [connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]

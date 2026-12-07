@@ -915,7 +915,7 @@ texture = ExtResource("14_t2cye")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="PlayerHealthBar" type="Control" parent="Node3D2/Pintor/TextureRect" unique_id=417620307 node_paths=PackedStringArray("health_component")]
+[node name="PlayerHealthBar" type="Control" parent="Node3D2/Pintor/TextureRect" unique_id=417620307 node_paths=PackedStringArray("shooter", "health_component")]
 show_behind_parent = true
 layout_mode = 1
 anchor_left = 0.098000005
@@ -930,6 +930,7 @@ grow_vertical = 2
 scale = Vector2(0.9206897, 0.9206897)
 mouse_filter = 2
 script = ExtResource("15_tci5k")
+shooter = NodePath("../../PlayerShooter")
 health_component = NodePath("../../PlayerHealthComponent")
 background_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
 metadata/_custom_type_script = "uid://ca584c6sfcj8q"
