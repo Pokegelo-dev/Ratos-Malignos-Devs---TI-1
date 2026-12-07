@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://78fe6543rihd" path="res://Cenas/inimigo_bruto.tscn" id="8_ueqr2"]
 [ext_resource type="PackedScene" uid="uid://c6lpjqrj3yriv" path="res://Cenas/room_2.tscn" id="9_mvsrr"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="10_f7siq"]
+[ext_resource type="Script" uid="uid://crn2fnvwq7avt" path="res://Cenas/node_3d_2a.gd" id="11_o7qfa"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
@@ -38,9 +39,6 @@ environment = SubResource("Environment_4xowi")
 [node name="Pintor" parent="Node3D" unique_id=143868935 instance=ExtResource("5_csihj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
-[node name="PlayerHealthBar" parent="Node3D/Pintor/TextureRect" parent_id_path=PackedInt32Array(143868935, 793292760) index="0" unique_id=417620307 node_paths=PackedStringArray("shooter")]
-shooter = NodePath("../../PlayerShooter")
-
 [node name="enemy_spawner" parent="Node3D" unique_id=456815071 groups=["spawner"] instance=ExtResource("6_ymtww")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -48)
 
@@ -61,6 +59,9 @@ collision_mask = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44464684, 1.5, -1.9435788e-08)
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("10_f7siq")]
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=1691849486]
+script = ExtResource("11_o7qfa")
 
 [connection signal="player_entered" from="Node3D/room_2/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
 

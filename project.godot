@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 GameSettings="*res://Scripts/game_settings.gd"
 PauseMenu="*res://Cenas/pause_menu.tscn"
+Global="*uid://dju8onu4cdupk"
 
 [debug]
 

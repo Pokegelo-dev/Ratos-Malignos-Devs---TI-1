@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://c34fk31c8ghlx" path="res://Cenas/aero_enemy_fase_01.tscn" id="8_kagu5"]
 [ext_resource type="PackedScene" uid="uid://bl1rv5m4wnit8" path="res://Cenas/brutal_enemy_fase01.tscn" id="9_wddeb"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="10_e3ho8"]
+[ext_resource type="Script" uid="uid://c3lmprlnynypm" path="res://Cenas/node_3d_2.gd" id="11_kagu5"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
@@ -56,9 +57,6 @@ bones/8/rotation = Quaternion(-0.3699442, 0.2506627, 0.74646014, 0.4930586)
 bones/9/rotation = Quaternion(-0.113671675, -0.22253832, 0.28907594, 0.92411613)
 bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748135)
 
-[node name="PlayerHealthBar" parent="Node3D/Pintor/TextureRect" parent_id_path=PackedInt32Array(143868935, 793292760) index="0" unique_id=417620307 node_paths=PackedStringArray("shooter")]
-shooter = NodePath("../../PlayerShooter")
-
 [node name="enemy_spawner" parent="Node3D" unique_id=456815071 groups=["spawner"] instance=ExtResource("6_gegaf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -42.018703)
 enemy = ExtResource("8_kagu5")
@@ -88,6 +86,9 @@ shape = SubResource("BoxShape3D_gjufb")
 shape = SubResource("BoxShape3D_gjufb")
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("10_e3ho8")]
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=185293400]
+script = ExtResource("11_kagu5")
 
 [connection signal="player_entered" from="Node3D/room_1/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
 

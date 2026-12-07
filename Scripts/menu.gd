@@ -16,7 +16,7 @@ func _process(delta: float) -> void:
 			const TUTORIAL_SCENE: String = "res://Cenas/tutorial.tscn"
 			var collider = result.collider
 			if collider == $"../options/start":
-				get_tree().change_scene_to_file(TUTORIAL_SCENE)
+				get_tree().change_scene_to_file(Global.checkpoint)
 			elif collider == $"../options/credits":
 				get_tree().change_scene_to_file("res://Cenas/creditos_main.tscn")
 			elif collider == $"../options/tutorial":

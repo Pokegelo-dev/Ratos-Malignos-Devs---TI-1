@@ -52,8 +52,7 @@ bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748
 [node name="TextureRect" parent="Node3D/Pintor" index="6" unique_id=793292760]
 metadata/_edit_use_anchors_ = true
 
-[node name="PlayerHealthBar" parent="Node3D/Pintor/TextureRect" index="0" unique_id=417620307 node_paths=PackedStringArray("shooter")]
-shooter = NodePath("../../PlayerShooter")
+[node name="PlayerHealthBar" parent="Node3D/Pintor/TextureRect" index="0" unique_id=417620307]
 metadata/_edit_use_anchors_ = true
 
 [node name="boss" parent="Node3D" unique_id=1544174191 instance=ExtResource("7_wo8nk")]

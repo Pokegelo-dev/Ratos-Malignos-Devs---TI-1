@@ -11,6 +11,7 @@ func _ready() -> void:
 	reload_points_label()
 	for spawner in spawners:
 		spawner.start_spawning()
+	
 
 func reload_points_label() -> void:
 	$UI/Points.text = "Pontos:" + str(points)
