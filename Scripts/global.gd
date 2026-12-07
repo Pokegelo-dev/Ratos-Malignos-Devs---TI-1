@@ -1,3 +1,3 @@
 extends Node
 
-var checkpoint = load("res://Cenas/tutorial.tscn")
+var checkpoint = "res://Cenas/tutorial.tscn"

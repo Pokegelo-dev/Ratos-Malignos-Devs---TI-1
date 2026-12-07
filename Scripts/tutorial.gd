@@ -14,6 +14,7 @@ func _ready() -> void:
 	$Pintor.GameOverScene = "res://Cenas/tutorial.tscn"
 	$TimerStopped.wait_time = 5
 	$TimerStopped.one_shot = true
+	Global.checkpoint = "res://Cenas/tutorial.tscn"
 
 func _process(_delta: float) -> void:
 	var is_moving: bool = not %PlayerInput.get_movement().is_zero_approx()
