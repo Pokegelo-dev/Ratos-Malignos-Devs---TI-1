@@ -114,6 +114,7 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("2_adfkx")
 theme_override_font_sizes/font_size = 50
 icon = ExtResource("4_8514u")
+flat = true
 icon_alignment = 1
 expand_icon = true
 

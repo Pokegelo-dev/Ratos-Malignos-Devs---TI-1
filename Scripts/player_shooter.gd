@@ -63,6 +63,12 @@ func select_paint_up() -> void:
 		selected_index = (selected_index + 1) % avaliable_paints.size()
 		selected_paint = avaliable_paints[selected_index]
 	$"../TextureRect/PlayerHealthBar".queue_redraw()
+	if selected_paint == 1:
+		Input.set_custom_mouse_cursor(vermelho)
+	elif selected_paint == 3:
+		Input.set_custom_mouse_cursor(verde)
+	elif selected_paint == 0:
+		Input.set_custom_mouse_cursor(azul)
 
 func select_paint_down() -> void:
 	if(!avaliable_paints.is_empty()):
