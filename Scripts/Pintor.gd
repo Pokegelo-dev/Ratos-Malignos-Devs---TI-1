@@ -8,6 +8,7 @@ extends CharacterBody3D
 @onready var _player_shooter: PlayerShooter = %PlayerShooter
 var SPEED: float = 5.0
 var not_shooting = true
+var primeiro_dano = false
 
 func _ready() -> void:
 	$player/AnimationPlayer.play("Idle")
@@ -51,6 +52,8 @@ func look_towards(direction: Vector2) -> void:
 
 ##tomou dano
 func _on_hurt_box_damage_received(source: DamageSource) -> void:
+	if primeiro_dano == false:
+		primeiro_dano = true
 	_player_health_component.overload(source)
 	$player/CharacterArmature/Skeleton3D/Character.damage_animation()
 	$player/AnimationPlayer.play("Hit")

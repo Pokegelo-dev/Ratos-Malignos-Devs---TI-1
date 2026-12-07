@@ -27,6 +27,7 @@
 [ext_resource type="ArrayMesh" uid="uid://be8c8b4y6uqyi" path="res://Assets/InimigoVermelho.res" id="21_ou6yu"]
 [ext_resource type="ArrayMesh" uid="uid://cq8wr2ied85li" path="res://Assets/ProtecaoVermelha.res" id="22_ow8iq"]
 [ext_resource type="PackedScene" uid="uid://iq3ib1erjohn" path="res://Cenas/control.tscn" id="25_51f8p"]
+[ext_resource type="PackedScene" uid="uid://67tus53l57yx" path="res://Cenas/door_next_level.tscn" id="28_382ra"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_x7rsr"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -631,6 +632,10 @@ _data = {
 &"Walking": SubResource("Animation_kqjtv")
 }
 
+[sub_resource type="LabelSettings" id="LabelSettings_fnnkv"]
+font = ExtResource("21_njjea")
+font_size = 36
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tci5k"]
 resource_name = "PisoMadeira"
 cull_mode = 2
@@ -780,10 +785,6 @@ font_size = 47
 font = ExtResource("21_njjea")
 font_size = 26
 
-[sub_resource type="LabelSettings" id="LabelSettings_fnnkv"]
-font = ExtResource("21_njjea")
-font_size = 36
-
 [sub_resource type="LabelSettings" id="LabelSettings_8n74j"]
 font = ExtResource("21_njjea")
 font_size = 36
@@ -799,13 +800,16 @@ font_size = 36
 [node name="Tutorial" type="Node" unique_id=574244162]
 
 [node name="Control" parent="." unique_id=404384454 node_paths=PackedStringArray("player_input", "shooter") instance=ExtResource("25_51f8p")]
+visible = false
 player_input = NodePath("../Node3D2/Pintor/PlayerInput")
 shooter = NodePath("../Node3D2/Pintor/PlayerShooter")
 
 [node name="Node3D2" type="Node3D" parent="." unique_id=152387273]
+unique_name_in_owner = true
 script = ExtResource("1_3hjn2")
 aero = ExtResource("2_x2ki4")
 bruto = ExtResource("3_51f8p")
+door_path = NodePath("doorNextLevel")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Node3D2" unique_id=1468240268]
 environment = SubResource("Environment_r6pgv")
@@ -952,6 +956,21 @@ script = ExtResource("13_xicxg")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Node3D2/Pintor/player" unique_id=1857514226]
 libraries/ = SubResource("AnimationLibrary_v6m32")
 
+[node name="ButtonTutorialChange" type="Button" parent="Node3D2/Pintor" unique_id=1744918386]
+process_mode = 3
+visible = false
+modulate = Color(0, 0, 0, 0.5764706)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = -9.0
+offset_right = 2.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_icon = true
+
 [node name="TextureRect" type="TextureRect" parent="Node3D2/Pintor" unique_id=793292760]
 offset_left = 107.73103
 offset_top = 7.410343
@@ -963,6 +982,26 @@ mouse_filter = 2
 texture = ExtResource("14_t2cye")
 expand_mode = 1
 stretch_mode = 4
+
+[node name="LabelExitInstruction2" type="Label" parent="Node3D2/Pintor/TextureRect" unique_id=517488089]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.767
+anchor_top = 0.066
+anchor_right = 0.767
+anchor_bottom = 0.066
+offset_left = 1.7029724
+offset_top = -38.057953
+offset_right = 490.703
+offset_bottom = 38.942047
+grow_horizontal = 2
+grow_vertical = 0
+rotation = -1.5707964
+pivot_offset = Vector2(-1, 39)
+text = "<- mínimo necessário para atirar"
+label_settings = SubResource("LabelSettings_fnnkv")
+horizontal_alignment = 1
 
 [node name="PlayerHealthBar" type="Control" parent="Node3D2/Pintor/TextureRect" unique_id=417620307 node_paths=PackedStringArray("shooter", "health_component")]
 show_behind_parent = true
@@ -1083,8 +1122,11 @@ root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_ou6yu")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="Node3D2" unique_id=1549157363]
+unique_name_in_owner = true
+process_mode = 3
 
 [node name="Control" type="Control" parent="Node3D2/CanvasLayer" unique_id=70436934]
+unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -1113,12 +1155,13 @@ grow_horizontal = 0
 theme_override_fonts/font = ExtResource("21_njjea")
 theme_override_font_sizes/font_size = 31
 text = "AHHHH, INIMIGOS!!!
-para derrotá-los, você precisa receber suas tintas e acertá-los com cores diferentes."
+para derrotá-los, você precisa ser atingido por seus tiros e acertá-los com cores diferentes."
 label_settings = SubResource("LabelSettings_ayasy")
 horizontal_alignment = 2
 autowrap_mode = 2
 
 [node name="Button" type="Button" parent="Node3D2/CanvasLayer/Control" unique_id=752586809]
+unique_name_in_owner = true
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -1149,14 +1192,16 @@ horizontal_alignment = 1
 [node name="LabelExitInstruction" type="Label" parent="Node3D2/CanvasLayer/Control" unique_id=498542027]
 visible = false
 layout_mode = 1
-anchors_preset = 5
+anchors_preset = 7
 anchor_left = 0.5
+anchor_top = 1.0
 anchor_right = 0.5
+anchor_bottom = 1.0
 offset_left = -218.0
-offset_top = 26.0
+offset_top = -77.0
 offset_right = 218.0
-offset_bottom = 103.0
 grow_horizontal = 2
+grow_vertical = 0
 text = "Clique na tela para continuar"
 label_settings = SubResource("LabelSettings_fnnkv")
 horizontal_alignment = 1
@@ -1168,9 +1213,8 @@ anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -198.0
-offset_top = 26.0
 offset_right = 198.0
-offset_bottom = 103.0
+offset_bottom = 77.0
 grow_horizontal = 2
 text = "Use     para trocar de tinta"
 label_settings = SubResource("LabelSettings_8n74j")
@@ -1247,15 +1291,37 @@ mesh = ExtResource("22_ow8iq")
 [node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="Node3D2/Node3D" unique_id=1692162591]
 
 [node name="TimerStopped" type="Timer" parent="Node3D2" unique_id=258011846]
+process_mode = 3
 wait_time = 5.0
 one_shot = true
 autostart = true
 
 [node name="TimerInstructions" type="Timer" parent="Node3D2" unique_id=1586905676]
+process_mode = 3
 wait_time = 7.0
 one_shot = true
 
 [node name="TimerChange" type="Timer" parent="Node3D2" unique_id=1012391319]
+process_mode = 3
+
+[node name="doorNextLevel" parent="Node3D2" unique_id=1402081829 instance=ExtResource("28_382ra")]
+transform = Transform3D(194.47, 0, 0, 0, 194.47, 0, 0, 0, 194.47, 0, 0, -27.402494)
+collision_mask = 2
+
+[node name="MeshInstance3D" parent="Node3D2/doorNextLevel" index="0" unique_id=342035140]
+transform = Transform3D(0.005142178, 0, 5.4806102e-17, 0, 0.005142178, 0, -5.4806102e-17, 0, 0.005142178, 0.0009484983, 0, 0.004935175)
+
+[node name="CollisionShape3D" parent="Node3D2/doorNextLevel" index="1" unique_id=1854876948]
+transform = Transform3D(-2.2477137e-10, 0, -0.005142178, 0, 0.005142178, 0, 0.005142178, 0, -2.2477137e-10, 0.0009484983, 0.007713273, 0.0093795955)
+
+[node name="MeshInstance3D2" parent="Node3D2/doorNextLevel" index="2" unique_id=565590231]
+transform = Transform3D(0.005142178, 0, 5.4806102e-17, 0, 0.005142178, 0, -5.4806102e-17, 0, 0.005142178, 0.0009484983, 0, 0.004935175)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Node3D2/doorNextLevel" unique_id=694659749]
+transform = Transform3D(1, 0, 0, 0, 0.49132785, 0.8709747, 0, -0.8709747, 0.49132785, 0, 0.035957042, 0.022976473)
+light_energy = 3.0
+spot_range = 10.348415
+spot_angle = 17.457073
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("4_e3bl8")]
 
@@ -1263,6 +1329,7 @@ one_shot = true
 [connection signal="overload_changed" from="Node3D2/Pintor/PlayerHealthComponent" to="Node3D2/Pintor/PlayerShooter" method="_on_player_health_component_overload_changed"]
 [connection signal="body_entered" from="Node3D2/Pintor/HurtBoxPlayer" to="Node3D2/Pintor" method="_on_hurt_box_body_entered"]
 [connection signal="damage_received" from="Node3D2/Pintor/HurtBoxPlayer" to="Node3D2/Pintor" method="_on_hurt_box_damage_received"]
+[connection signal="pressed" from="Node3D2/Pintor/ButtonTutorialChange" to="Node3D2" method="_on_button_tutorial_change_pressed"]
 [connection signal="timeout" from="Node3D2/enemy_presentation" to="." method="_on_enemy_presentation_timeout"]
 [connection signal="timeout" from="Node3D2/enemy_presentation" to="Node3D2" method="_on_enemy_presentation_timeout"]
 [connection signal="pressed" from="Node3D2/CanvasLayer/Control/Button" to="." method="_on_button_pressed"]
@@ -1273,5 +1340,7 @@ one_shot = true
 [connection signal="timeout" from="Node3D2/TimerStopped" to="Node3D2" method="_on_timer_stopped_timeout"]
 [connection signal="timeout" from="Node3D2/TimerInstructions" to="." method="_on_timer_instructions_timeout"]
 [connection signal="timeout" from="Node3D2/TimerInstructions" to="Node3D2" method="_on_timer_instructions_timeout"]
+[connection signal="player_entered" from="Node3D2/doorNextLevel" to="Node3D2" method="_on_door_next_level_player_entered"]
 
 [editable path="Control"]
+[editable path="Node3D2/doorNextLevel"]
