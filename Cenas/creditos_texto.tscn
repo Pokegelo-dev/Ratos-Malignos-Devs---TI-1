@@ -27,7 +27,12 @@ theme_override_font_sizes/bold_font_size = 39
 bbcode_enabled = true
 text = "
 
-[font_size=55][b]Créditos[/b][/font_size]
+[font_size=70
+][b]Créditos[/b][/font_size]
+
+[b]Gerência[/b]
+Diogo Crepaldi
+Murilo Rezende
 
 [b]Game Design[/b]
 Murilo Rezende
