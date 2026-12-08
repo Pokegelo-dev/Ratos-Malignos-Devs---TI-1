@@ -11,6 +11,9 @@
 [ext_resource type="PackedScene" uid="uid://c6lpjqrj3yriv" path="res://Cenas/room_2.tscn" id="9_mvsrr"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="10_f7siq"]
 [ext_resource type="Script" uid="uid://crn2fnvwq7avt" path="res://Cenas/node_3d_2a.gd" id="11_o7qfa"]
+[ext_resource type="AudioStream" uid="uid://cxnyx4ak0y63s" path="res://Menu Selection Click.wav" id="12_41b7u"]
+[ext_resource type="AudioStream" uid="uid://b73ctxfu2hahj" path="res://faseConcluida.wav" id="13_csihj"]
+[ext_resource type="AudioStream" uid="uid://bpaflp7ngvlns" path="res://Space Sprinkles.mp3" id="14_ymtww"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
@@ -62,6 +65,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44464684, 1.5, -1.9435788e-
 
 [node name="Node3D2" type="Node3D" parent="." unique_id=1691849486]
 script = ExtResource("11_o7qfa")
+
+[node name="MenuSelectionClick" type="AudioStreamPlayer" parent="." unique_id=1091659522]
+process_mode = 3
+stream = ExtResource("12_41b7u")
+
+[node name="FaseConcluida" type="AudioStreamPlayer" parent="." unique_id=1004200895]
+stream = ExtResource("13_csihj")
+
+[node name="SpaceSprinkles" type="AudioStreamPlayer" parent="." unique_id=823621949]
+stream = ExtResource("14_ymtww")
+volume_db = -6.596
 
 [connection signal="player_entered" from="Node3D/room_2/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
 

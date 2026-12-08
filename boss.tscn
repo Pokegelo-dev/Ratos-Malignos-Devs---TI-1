@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://ckisv4cgyt2a0" path="res://boss_hand.tscn" id="2_6xxrv"]
 [ext_resource type="ArrayMesh" uid="uid://cngbg3f7aaiqo" path="res://Assets/BossPainting.res" id="2_lnbgr"]
 [ext_resource type="Script" uid="uid://b27162dwmya5l" path="res://boss_mesh.gd" id="3_o1i15"]
+[ext_resource type="AudioStream" uid="uid://bo4p8e4trmt12" path="res://Dark Long Hits.mp3" id="5_o1i15"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lnbgr"]
 font_size = 25
@@ -44,6 +45,9 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.4
 
 [node name="boss_hand2" parent="." unique_id=1860413794 instance=ExtResource("2_6xxrv")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 4.511343, 0, 3.2525177)
+
+[node name="DarkLongHits" type="AudioStreamPlayer" parent="." unique_id=1844054980]
+stream = ExtResource("5_o1i15")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="body_entered" from="boss_hand" to="." method="_on_boss_hand_body_entered"]

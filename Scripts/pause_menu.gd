@@ -55,8 +55,9 @@ func open() -> void:
 	get_tree().paused = true
 	_resume_button.grab_focus()
 
-
 func close() -> void:
+	$Root/MenuSelectionClick.play()
+	await get_tree().create_timer(0.1).timeout
 	_root.visible = false
 	get_tree().paused = false
 
@@ -86,4 +87,6 @@ func _on_keyboard_aim_toggled(pressed: bool) -> void:
 
 func _on_main_menu_pressed() -> void:
 	close() 
+	$Root/MenuSelectionClick.play()
+	await get_tree().create_timer(0.1).timeout
 	get_tree().change_scene_to_file(MAIN_MENU_SCENE)

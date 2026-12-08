@@ -24,10 +24,16 @@ func _process(delta: float) -> void:
 
 
 func _on_start_pressed() -> void:
+	$"../MenuSelectionClick".play()
+	await get_tree().create_timer(0.1).timeout
 	get_tree().change_scene_to_file(Global.checkpoint)
 
 func _on_creditos_pressed() -> void:
+	$"../MenuSelectionClick".play()
+	await get_tree().create_timer(0.1).timeout
 	get_tree().change_scene_to_file("res://Cenas/creditos_main.tscn")
 
 func _on_tutorial_pressed() -> void:
+	$"../MenuSelectionClick".play()
+	await get_tree().create_timer(0.1).timeout
 	get_tree().change_scene_to_file(TUTORIAL_SCENE)

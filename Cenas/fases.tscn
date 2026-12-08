@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://dfys8sam4hljj" path="res://Images/Screenshot_2026-12-07_13-44-30.png" id="6_ajgue"]
 [ext_resource type="Texture2D" uid="uid://bdus5l5uipxli" path="res://Images/Screenshot_2026-12-07_13-47-09.png" id="7_324w0"]
 [ext_resource type="Texture2D" uid="uid://basur0c3cyovq" path="res://Images/Screenshot_2026-12-07_13-51-16.png" id="8_771sb"]
+[ext_resource type="AudioStream" uid="uid://cxnyx4ak0y63s" path="res://Menu Selection Click.wav" id="10_ajgue"]
 
 [node name="fases" type="Control" unique_id=241645269]
 layout_mode = 3
@@ -168,6 +169,9 @@ expand_mode = 1
 stretch_mode = 6
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("5_mioqm")]
+
+[node name="MenuSelectionClick" type="AudioStreamPlayer" parent="." unique_id=742174097]
+stream = ExtResource("10_ajgue")
 
 [connection signal="pressed" from="menu" to="." method="_on_menu_pressed"]
 [connection signal="pressed" from="Fase_1" to="." method="_on_fase_1_pressed"]

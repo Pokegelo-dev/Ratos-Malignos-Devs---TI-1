@@ -16,8 +16,14 @@ func _process(delta: float) -> void:
 			const TUTORIAL_SCENE: String = "res://Cenas/tutorial.tscn"
 			var collider = result.collider
 			if collider == $"../options/start":
+				$"../MenuSelectionClick".play()
+				await get_tree().create_timer(0.1).timeout
 				get_tree().change_scene_to_file(Global.checkpoint)
 			elif collider == $"../options/credits":
+				$"../MenuSelectionClick".play()
+				await get_tree().create_timer(0.1).timeout
 				get_tree().change_scene_to_file("res://Cenas/creditos_main.tscn")
 			elif collider == $"../options/tutorial":
+				$"../MenuSelectionClick".play()
+				await get_tree().create_timer(0.1).timeout
 				get_tree().change_scene_to_file(TUTORIAL_SCENE)

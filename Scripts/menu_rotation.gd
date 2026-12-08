@@ -2,6 +2,9 @@ extends Node3D
 
 var alvo = 0
 
+func _ready() -> void:
+	$Harp.play()
+
 func _process(delta: float) -> void:
 	if not $options/MeshInstance3D3/AnimationPlayer.is_playing():
 		if Input.is_action_just_pressed("ui_right"):
@@ -28,6 +31,7 @@ func _process(delta: float) -> void:
 	
 
 func _on_button_pressed() -> void:
+	$"MenuSelectionClick".play()
 	if not $options/MeshInstance3D3/AnimationPlayer.is_playing():
 		if alvo == 0:
 			$options/MeshInstance3D3/AnimationPlayer.play_backwards("tutorial>iniciar")
@@ -40,6 +44,7 @@ func _on_button_pressed() -> void:
 			alvo = 2
 
 func _on_button_2_pressed() -> void:
+	$"MenuSelectionClick".play()
 	if not $options/MeshInstance3D3/AnimationPlayer.is_playing():
 			if alvo == 0:
 				$options/MeshInstance3D3/AnimationPlayer.play("iniciar>creditos")

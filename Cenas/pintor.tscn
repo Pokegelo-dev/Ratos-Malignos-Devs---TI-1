@@ -11,6 +11,8 @@
 [ext_resource type="Script" uid="uid://qt3xj2ujcaxq" path="res://Scripts/player_input.gd" id="7_pl1np"]
 [ext_resource type="AudioStream" uid="uid://k7skuxgsvn4k" path="res://WetSplat2.wav" id="7_q3aem"]
 [ext_resource type="Texture2D" uid="uid://bj2bdmts0dwis" path="res://player_characterTexture.png" id="10_4hhxd"]
+[ext_resource type="AudioStream" uid="uid://cfpk6lu4x1sqj" path="res://Metal Hit.mp3" id="12_uhjyo"]
+[ext_resource type="AudioStream" uid="uid://dorqo25u0sftd" path="res://cystern_wav.mp3" id="13_kej7j"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tqxan"]
 
@@ -788,6 +790,13 @@ offset_top = 2.0294018
 offset_right = -1.7463379
 offset_bottom = 85.93777
 color = Color(0.42572796, 0.67192805, 0.59741604, 1)
+
+[node name="MetalHit" type="AudioStreamPlayer" parent="." unique_id=415920502]
+process_mode = 3
+stream = ExtResource("12_uhjyo")
+
+[node name="CysternWav" type="AudioStreamPlayer" parent="." unique_id=1798654959]
+stream = ExtResource("13_kej7j")
 
 [connection signal="health_depleted" from="PlayerHealthComponent" to="." method="_on_player_health_depleted"]
 [connection signal="overload_changed" from="PlayerHealthComponent" to="PlayerShooter" method="_on_player_health_component_overload_changed"]

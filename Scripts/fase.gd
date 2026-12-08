@@ -22,6 +22,7 @@ func add_point() -> void:
 	reload_points_label()
 	if(points >= 10):
 		unlock_next_level_door()
+		$FaseConcluida.play()
 
 func unlock_next_level_door() -> void:
 	get_node(door_path).unlock()

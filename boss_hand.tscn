@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cposwcc0d4ymn" path="res://boss_hand.gd" id="1_j75kk"]
 [ext_resource type="PackedScene" uid="uid://b6cj8oj0b7yw2" path="res://Cenas/bala_aero.tscn" id="2_vreq3"]
+[ext_resource type="AudioStream" uid="uid://cjgyx5xy3h8ty" path="res://WetSplat11.wav" id="3_gr0gh"]
+[ext_resource type="AudioStream" uid="uid://bd3nt4qhy2khn" path="res://explodemini.wav" id="4_ynnp2"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_vreq3"]
 radius = 0.6
@@ -2262,5 +2264,12 @@ skeleton = NodePath("..")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ModelosMaoBoss" unique_id=1352252317]
 libraries/ = SubResource("AnimationLibrary_fx7cq")
+
+[node name="WetSplat11" type="AudioStreamPlayer" parent="." unique_id=1735741768]
+stream = ExtResource("3_gr0gh")
+
+[node name="Explodemini" type="AudioStreamPlayer" parent="." unique_id=2084947608]
+stream = ExtResource("4_ynnp2")
+volume_db = 6.595
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="4_dtkd5"]
 [ext_resource type="Texture2D" uid="uid://dk0fiqai6silv" path="res://Images/UIAssets/menu.png" id="4_h3pum"]
 [ext_resource type="Texture2D" uid="uid://bhudvvoe0lji7" path="res://Images/UIAssets/fases.png" id="5_c0dvb"]
+[ext_resource type="AudioStream" uid="uid://cxnyx4ak0y63s" path="res://Menu Selection Click.wav" id="7_h3pum"]
 
 [node name="YouWon" type="Control" unique_id=1081382171]
 layout_mode = 3
@@ -75,6 +76,9 @@ icon_alignment = 1
 expand_icon = true
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("4_dtkd5")]
+
+[node name="MenuSelectionClick" type="AudioStreamPlayer" parent="." unique_id=869541463]
+stream = ExtResource("7_h3pum")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Fases" to="." method="_on_fases_pressed"]

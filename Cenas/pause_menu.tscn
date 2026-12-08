@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://vwhcn4ppw0cm" path="res://flatory-serif-semi-condensed.ttf" id="2_font"]
 [ext_resource type="Texture2D" uid="uid://dk0fiqai6silv" path="res://Images/UIAssets/menu.png" id="3_dokru"]
 [ext_resource type="Texture2D" uid="uid://dxw6qxka3xb51" path="res://Images/Screenshot from 2026-09-27 10-18-47.png" id="4_8514u"]
+[ext_resource type="AudioStream" uid="uid://cxnyx4ak0y63s" path="res://Menu Selection Click.wav" id="6_wdnpe"]
 
 [node name="PauseMenu" type="CanvasLayer" unique_id=1271886569]
 process_mode = 3
@@ -128,3 +129,7 @@ icon = ExtResource("3_dokru")
 flat = true
 icon_alignment = 1
 expand_icon = true
+
+[node name="MenuSelectionClick" type="AudioStreamPlayer" parent="Root" unique_id=1564195790]
+process_mode = 3
+stream = ExtResource("6_wdnpe")

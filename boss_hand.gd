@@ -24,8 +24,10 @@ func attack_red_slam() -> void:
 		await slam()
 		if not is_inside_tree():
 			return
+		$Explodemini.play()
+		await get_tree().create_timer(3).timeout
 		await get_tree().create_timer(0.5).timeout
-		
+
 	await return_to_starting_position()
 
 func attack_blue_shots() -> void:
@@ -50,7 +52,7 @@ func attack_blue_shots() -> void:
 
 func attack_green_grab() -> void:
 	current_damage.damage_type = DamageSource.DamageType.EGIPCIAN_MAGIC
-	current_damage.damage = 3
+	current_damage.damage = 6
 
 	var start_positions = $"../HandPositions/StartingPositions".get_children()
 	var finish_positions = $"../HandPositions/FinishingPosition".get_children()
@@ -75,7 +77,6 @@ func hover_player() -> void:
 	while timer < hover_time:
 		var target = $"../../Pintor".global_position + Vector3(0, 8, 0)
 		global_position = global_position.move_toward(target, 30.0 * get_process_delta_time())
-		
 		timer += get_process_delta_time()
 		await get_tree().process_frame
 		if not is_inside_tree():
@@ -102,6 +103,7 @@ func try_shoot() -> void:
 	fire_current_cooldown = fire_cooldown
 	var bullet: Bullet = Factory.create_bullet(blue_projectile_scene)
 	_position_bullet(bullet)
+	$WetSplat11.play()
 
 func _position_bullet(bullet: Bullet) -> void:
 	get_parent().add_child(bullet)
@@ -136,7 +138,6 @@ func move_to_position(target: Vector3) -> void:
 
 	tween.tween_property(self, "global_position", target, 0.8)
 	tween.tween_property(self, "global_rotation", target_rotation, 0.3)
-
 	await tween.finished
 	if not is_inside_tree():
 		return

@@ -11,6 +11,9 @@
 [ext_resource type="PackedScene" uid="uid://bl1rv5m4wnit8" path="res://Cenas/brutal_enemy_fase01.tscn" id="9_wddeb"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="10_e3ho8"]
 [ext_resource type="Script" uid="uid://c3lmprlnynypm" path="res://Cenas/node_3d_2.gd" id="11_kagu5"]
+[ext_resource type="AudioStream" uid="uid://cxnyx4ak0y63s" path="res://Menu Selection Click.wav" id="12_wddeb"]
+[ext_resource type="AudioStream" uid="uid://b73ctxfu2hahj" path="res://faseConcluida.wav" id="13_gegaf"]
+[ext_resource type="AudioStream" uid="uid://bu0g2hrnfoy4v" path="res://Battle in the winter.mp3" id="14_i08y3"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
 
@@ -57,6 +60,10 @@ bones/8/rotation = Quaternion(-0.3699442, 0.2506627, 0.74646014, 0.4930586)
 bones/9/rotation = Quaternion(-0.113671675, -0.22253832, 0.28907594, 0.92411613)
 bones/10/rotation = Quaternion(-0.07091203, 0.00076737243, 0.0014364395, 0.99748135)
 
+[node name="CysternWav" parent="Node3D/Pintor" index="8" unique_id=1798654959]
+volume_db = 6.596
+pitch_scale = 1.49
+
 [node name="enemy_spawner" parent="Node3D" unique_id=456815071 groups=["spawner"] instance=ExtResource("6_gegaf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -42.018703)
 enemy = ExtResource("8_kagu5")
@@ -89,6 +96,17 @@ shape = SubResource("BoxShape3D_gjufb")
 
 [node name="Node3D2" type="Node3D" parent="." unique_id=185293400]
 script = ExtResource("11_kagu5")
+
+[node name="MenuSelectionClick" type="AudioStreamPlayer" parent="." unique_id=1433896899]
+process_mode = 3
+stream = ExtResource("12_wddeb")
+
+[node name="FaseConcluida" type="AudioStreamPlayer" parent="." unique_id=2041687752]
+stream = ExtResource("13_gegaf")
+
+[node name="BattleInTheWinter" type="AudioStreamPlayer" parent="." unique_id=288426416]
+stream = ExtResource("14_i08y3")
+autoplay = true
 
 [connection signal="player_entered" from="Node3D/room_1/doorNextLevel" to="." method="_on_door_next_level_player_entered"]
 

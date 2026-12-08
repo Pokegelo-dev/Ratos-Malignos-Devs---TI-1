@@ -11,12 +11,12 @@
 [ext_resource type="ArrayMesh" uid="uid://b4i3rtjvvi50q" path="res://Assets/PlantasBoss/BlueMushrooms.res" id="11_tauqe"]
 [ext_resource type="ArrayMesh" uid="uid://gwgjyiso7f2a" path="res://Assets/PlantasBoss/BrownMushroom.res" id="12_5rxho"]
 [ext_resource type="ArrayMesh" uid="uid://cl77mkav3hjab" path="res://Assets/PlantasBoss/FlatMushroom.res" id="13_mtjxr"]
-[ext_resource type="ArrayMesh" uid="uid://cjhuikwgffi1v" path="res://Assets/PlantasBoss/Flores.res" id="14_ltdxo"]
-[ext_resource type="ArrayMesh" uid="uid://g7btaum2wb0n" path="res://Assets/PlantasBoss/FlorGrande.res" id="15_5u2ex"]
-[ext_resource type="ArrayMesh" uid="uid://bkwfxsrix6cao" path="res://Assets/PlantasBoss/GolemJardim.res" id="16_lnptw"]
-[ext_resource type="ArrayMesh" uid="uid://b7uloi5d8asj6" path="res://Assets/PlantasBoss/LongMushrooms.res" id="17_ic571"]
-[ext_resource type="ArrayMesh" uid="uid://doqgm36imhakm" path="res://Assets/PlantasBoss/RedMushroom.res" id="18_mbq12"]
-[ext_resource type="ArrayMesh" uid="uid://cyb1dyywr8t5o" path="res://Assets/PlantasBoss/Tronco.res" id="19_d0cub"]
+[ext_resource type="ArrayMesh" uid="uid://bxj1euw1p5umv" path="res://Assets/PlantasBoss/Flores.res" id="14_ltdxo"]
+[ext_resource type="ArrayMesh" uid="uid://cmeuc62nk2yma" path="res://Assets/PlantasBoss/FlorGrande.res" id="15_5u2ex"]
+[ext_resource type="ArrayMesh" uid="uid://8jdssyllm817" path="res://Assets/PlantasBoss/GolemJardim.res" id="16_lnptw"]
+[ext_resource type="ArrayMesh" uid="uid://c1cd8oaiauwj2" path="res://Assets/PlantasBoss/LongMushrooms.res" id="17_ic571"]
+[ext_resource type="ArrayMesh" uid="uid://cdl3qpppib8qf" path="res://Assets/PlantasBoss/RedMushroom.res" id="18_mbq12"]
+[ext_resource type="ArrayMesh" uid="uid://dww84iy1531vd" path="res://Assets/PlantasBoss/Tronco.res" id="19_d0cub"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0ajtv"]
 resource_name = "ParedeTijoloMusgo"
@@ -88,6 +88,18 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_7xdyk")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b1v3r"]
+size = Vector3(20.413769, 4.2147827, 0.6422119)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rr0if"]
+size = Vector3(20.604198, 4.2147827, 0.6422119)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h4bcu"]
+size = Vector3(25.165478, 4.2147827, 0.6422119)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dxb0q"]
+size = Vector3(9.743942, 4.2147827, 0.6422119)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mbn1l"]
 resource_name = "GramaBaixa"
@@ -174,21 +186,40 @@ vertex_color_use_as_albedo = true
 
 [node name="room_final" type="Node3D" unique_id=1200465652]
 
-[node name="ParedeTijoloMusgo" type="MeshInstance3D" parent="." unique_id=1741012655]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=232800532]
+collision_mask = 2
+
+[node name="ParedeTijoloMusgo" type="MeshInstance3D" parent="StaticBody3D" unique_id=1741012655]
 transform = Transform3D(-9.266814e-08, 0, -1, 0, 1, 0, 2.12, 0, -4.371139e-08, -12, 0, 0)
 mesh = SubResource("ArrayMesh_6d7ey")
 
-[node name="ParedeTijoloMusgo2" type="MeshInstance3D" parent="." unique_id=1862714878]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1978780532]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -11.597725, 2.0867157, 0.41018105)
+shape = SubResource("BoxShape3D_b1v3r")
+
+[node name="ParedeTijoloMusgo2" type="MeshInstance3D" parent="StaticBody3D" unique_id=1862714878]
 transform = Transform3D(-9.266814e-08, 0, -1, 0, 1, 0, 2.12, 0, -4.371139e-08, 12, 0, 0)
 mesh = SubResource("ArrayMesh_6d7ey")
 
-[node name="ParedeTijoloMusgo3" type="MeshInstance3D" parent="." unique_id=1338321622]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" unique_id=2030980975]
+transform = Transform3D(5.2453615e-09, 0, -2.12, 0, 1, 0, 1, 0, -1.416249e-07, 12.03415, 2.0867157, 0.04501629)
+shape = SubResource("BoxShape3D_rr0if")
+
+[node name="ParedeTijoloMusgo3" type="MeshInstance3D" parent="StaticBody3D" unique_id=1338321622]
 transform = Transform3D(2.53, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10)
 mesh = SubResource("ArrayMesh_6d7ey")
 
-[node name="ParedeTijoloMusgo4" type="MeshInstance3D" parent="." unique_id=1564836646]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D" unique_id=128415513]
+transform = Transform3D(0.99999994, 0, 9.282549e-08, 0, 0.99999994, 0, -5.698215e-08, 0, 5.3635993, 0.13308406, 2.0867157, 10.859808)
+shape = SubResource("BoxShape3D_h4bcu")
+
+[node name="ParedeTijoloMusgo4" type="MeshInstance3D" parent="StaticBody3D" unique_id=1564836646]
 transform = Transform3D(2.53, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
 mesh = SubResource("ArrayMesh_6d7ey")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D" unique_id=999177068]
+transform = Transform3D(2.5299997, 0, 2.3484849e-07, 0, 0.99999994, 0, -5.698215e-08, 0, 5.3635993, -0.092923164, 2.0867157, -10.781206)
+shape = SubResource("BoxShape3D_dxb0q")
 
 [node name="floor" type="StaticBody3D" parent="." unique_id=362506951]
 transform = Transform3D(3.45, 0, 0, 0, 1, 0, 0, 0, 3.45, 0, 0, 0)

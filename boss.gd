@@ -64,6 +64,8 @@ func take_damage() -> void:
 		die()
 
 func die() -> void:
+	$DarkLongHits.play()
+	await get_tree().create_timer(1).timeout
 	get_tree().change_scene_to_file("res://Cenas/you_won.tscn")
 	pass
 

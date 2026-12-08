@@ -13,6 +13,7 @@ var primeiro_dano = false
 func _ready() -> void:
 	$player/AnimationPlayer.play("Idle")
 
+
 func _physics_process(delta: float) -> void:
 	_process_gravity(delta)
 	_process_aim()
@@ -57,7 +58,16 @@ func _on_hurt_box_damage_received(source: DamageSource) -> void:
 	_player_health_component.overload(source)
 	$player/CharacterArmature/Skeleton3D/Character.damage_animation()
 	$player/AnimationPlayer.play("Hit")
+	if %PlayerHealthComponent.get_health() <= 5:
+		$CysternWav.play()
+	else:
+		$CysternWav.stop()
 
 ##morreu
 func _on_player_health_depleted() -> void:
+	get_tree().paused = true
+	$MetalHit.play()
+	await get_tree().create_timer(0.9).timeout
+	get_tree().paused = false
 	get_tree().change_scene_to_file("res://Cenas/game_over.tscn")
+	

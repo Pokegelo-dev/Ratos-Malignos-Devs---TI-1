@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dk0fiqai6silv" path="res://Images/UIAssets/menu.png" id="4_x26pc"]
 [ext_resource type="Texture2D" uid="uid://ykdkms6wnwvu" path="res://Images/UIAssets/replay.png" id="5_dxp6y"]
 [ext_resource type="Texture2D" uid="uid://bhudvvoe0lji7" path="res://Images/UIAssets/fases.png" id="6_vc4jh"]
+[ext_resource type="AudioStream" uid="uid://cxnyx4ak0y63s" path="res://Menu Selection Click.wav" id="8_x26pc"]
 
 [node name="GameOver" type="Control" unique_id=1081382171]
 layout_mode = 3
@@ -99,6 +100,9 @@ icon_alignment = 1
 expand_icon = true
 
 [node name="Cursor" parent="." unique_id=136905590 instance=ExtResource("4_vpsjw")]
+
+[node name="MenuSelectionClick" type="AudioStreamPlayer" parent="." unique_id=1604206440]
+stream = ExtResource("8_x26pc")
 
 [connection signal="pressed" from="VoltarTitulo" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="JogarNovamente" to="." method="_on_jogar_novamente_pressed"]

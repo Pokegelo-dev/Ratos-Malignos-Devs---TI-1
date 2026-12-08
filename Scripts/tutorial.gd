@@ -17,6 +17,8 @@ func _ready() -> void:
 	$TimerStopped.wait_time = 5
 	$TimerStopped.one_shot = true
 	Global.checkpoint = "res://Cenas/tutorial.tscn"
+	$"../Snowland".play()
+	
 
 func _process(_delta: float) -> void:
 	var is_moving: bool = not %PlayerInput.get_movement().is_zero_approx()
@@ -32,6 +34,8 @@ func _process(_delta: float) -> void:
 	if enemies_alive <= 0 and not _tutorial_finished:
 		_tutorial_finished = true
 		get_node(door_path).unlock()
+		get_node(door_path).show_arrow()
+		$"../FaseConcluida".play()
 
 	if $Pintor.primeiro_dano == true and change_inst == true:
 		get_tree().paused = true

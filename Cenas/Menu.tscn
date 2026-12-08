@@ -28,6 +28,8 @@
 [ext_resource type="ArrayMesh" uid="uid://ccruhcc3qentw" path="res://Assets/Quadros/Quadro10/Frame10.res" id="26_l4bv8"]
 [ext_resource type="ArrayMesh" uid="uid://b1b7uexve5w4c" path="res://Assets/Quadros/Quadro04/Foto04.res" id="27_y4gap"]
 [ext_resource type="ArrayMesh" uid="uid://cjx44u2qik6kd" path="res://Assets/Quadros/Quadro04/Frame04.res" id="28_kd56v"]
+[ext_resource type="AudioStream" uid="uid://cxnyx4ak0y63s" path="res://Menu Selection Click.wav" id="29_kd56v"]
+[ext_resource type="AudioStream" uid="uid://c7i8kvtl23dmb" path="res://Harp.mp3" id="30_wjjsi"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -749,7 +751,6 @@ mesh = ExtResource("9_lvv8i")
 
 [node name="paredeOeste2" type="MeshInstance3D" parent="decoration" unique_id=702587655]
 transform = Transform3D(-2.0697334e-07, 0, 9.877183, 0, 0.15999995, 0, -4.734998, 0, -4.3174538e-07, 0, 6, 0)
-visible = false
 mesh = ExtResource("9_lvv8i")
 
 [node name="Node3D" type="Node3D" parent="decoration" unique_id=465047388]
@@ -1052,6 +1053,12 @@ mesh = ExtResource("23_8vo1r")
 [node name="Frame06" type="MeshInstance3D" parent="RedFrame03" unique_id=1708319981]
 material_override = SubResource("StandardMaterial3D_y4gap")
 mesh = ExtResource("24_mm3si")
+
+[node name="MenuSelectionClick" type="AudioStreamPlayer" parent="." unique_id=1828378255]
+stream = ExtResource("29_kd56v")
+
+[node name="Harp" type="AudioStreamPlayer" parent="." unique_id=249184536]
+stream = ExtResource("30_wjjsi")
 
 [connection signal="pressed" from="CanvasLayer/Control/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/Control/Button2" to="." method="_on_button_2_pressed"]
