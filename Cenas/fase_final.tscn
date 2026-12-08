@@ -7,12 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://buj00b6uhm55s" path="res://Cenas/room_final.tscn" id="7_5dk8m"]
 [ext_resource type="PackedScene" uid="uid://dr1gfwcvubgah" path="res://boss.tscn" id="7_wo8nk"]
 [ext_resource type="PackedScene" uid="uid://bhoyaxygljb7l" path="res://Cenas/Cursor.tscn" id="8_c1blg"]
-[ext_resource type="ArrayMesh" uid="uid://dxaea0caf4ipq" path="res://Assets/PlantasBoss/ArbustoGrande.res" id="8_sa7q3"]
 
 [sub_resource type="Environment" id="Environment_4xowi"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e573c"]
-vertex_color_use_as_albedo = true
 
 [node name="fase_final" type="Node" unique_id=49560712]
 script = ExtResource("1_sa7q3")
@@ -22,7 +18,6 @@ player_input = NodePath("../Node3D/Pintor/PlayerInput")
 shooter = NodePath("../Node3D/Pintor/PlayerShooter")
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1593366764]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 18.737682)
 
 [node name="Camera3D" parent="Node3D" unique_id=1577347782 instance=ExtResource("4_vhf5j")]
 transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 17, -9)
@@ -78,10 +73,10 @@ grow_vertical = 0
 metadata/_edit_use_anchors_ = true
 
 [node name="boss_hand" parent="Node3D/boss" index="3" unique_id=24031038]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.0999207, -0.5, 2.3198853)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.426355, -0.5, 2.3198853)
 
 [node name="boss_hand2" parent="Node3D/boss" index="4" unique_id=1860413794]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 4.1262603, -0.5, 2.4041748)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.7998261, -0.5, 2.4041748)
 hover_time = 1.0
 
 [node name="CollisionShape3D" parent="Node3D/boss/boss_hand2" index="0" unique_id=1132165693]
@@ -122,71 +117,22 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 17)
 [node name="room_final" parent="." unique_id=1200465652 instance=ExtResource("7_5dk8m")]
 
 [node name="ParedeTijoloMusgo" parent="room_final" index="0" unique_id=1741012655]
-transform = Transform3D(-9.266814e-08, 0, -1, 0, 1, 0, 2.12, 0, -4.371139e-08, -12, 0, 0.07660389)
+transform = Transform3D(-9.266814e-08, 0, -1, 0, 1, 0, 2.12, 0, -4.371139e-08, -12, 0, -18.72634)
 
 [node name="ParedeTijoloMusgo2" parent="room_final" index="1" unique_id=1862714878]
-transform = Transform3D(-9.266814e-08, 0, -1, 0, 1, 0, 2.12, 0, -4.371139e-08, 12, 0, 0.07660389)
+transform = Transform3D(-9.266814e-08, 0, -1, 0, 1, 0, 2.12, 0, -4.371139e-08, 12, 0, -18.72634)
 
 [node name="ParedeTijoloMusgo3" parent="room_final" index="2" unique_id=1338321622]
-transform = Transform3D(2.53, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10.076602)
+transform = Transform3D(2.53, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8.726339)
 
 [node name="ParedeTijoloMusgo4" parent="room_final" index="3" unique_id=1564836646]
-transform = Transform3D(2.53, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.923396)
+transform = Transform3D(2.53, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -28.72634)
 
-[node name="floor" parent="room_final" index="4" unique_id=362506951]
-transform = Transform3D(3.45, 0, 0, 0, 1, 0, 0, 0, 3.45, 0, 0, 18.802944)
-
-[node name="GramaBaixa_002" parent="room_final/floor" index="0" unique_id=1270448155]
+[node name="GramaBaixa_002" parent="room_final/floor" parent_id_path=PackedInt32Array(1200465652, 362506951) index="0" unique_id=1270448155]
 transform = Transform3D(2.657961, 0, 0, 0, 1, 0, 0, 0, 2.657961, 0, 0, -6.095)
 
-[node name="CollisionShape3D" parent="room_final/floor" index="1" unique_id=1724369220]
+[node name="CollisionShape3D" parent="room_final/floor" parent_id_path=PackedInt32Array(1200465652, 362506951) index="1" unique_id=1724369220]
 transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1.0000002, 0, 0, -6.095)
-
-[node name="GolemJardim" parent="room_final" index="5" unique_id=124818920]
-transform = Transform3D(3.546284, 0, -4.8398213, 0, 6, 0, 4.8398213, 0, 3.546284, 7.191351, 0.014834642, -4.810957)
-
-[node name="Arbustos" parent="room_final" index="6" unique_id=1021851621]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="RedMushrooms" parent="room_final" index="7" unique_id=54945372]
-transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 7.0292654, 0.014834642, -3.9324048)
-
-[node name="BrownMushrooms" parent="room_final" index="8" unique_id=1635644357]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="LongMushrooms" parent="room_final" index="9" unique_id=1668362701]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="BlueMushrooms" parent="room_final" index="10" unique_id=2131686066]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="FlatMushrooms" parent="room_final" index="11" unique_id=1166464296]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="Aglaonemas" parent="room_final" index="12" unique_id=999248813]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="Anoes" parent="room_final" index="13" unique_id=86033354]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="Troncos" parent="room_final" index="14" unique_id=1270852599]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="FloresGrandes" parent="room_final" index="15" unique_id=1711638027]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="Florzinhas" parent="room_final" index="16" unique_id=1439308430]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.057556868)
-
-[node name="ArbustoGrande14" type="MeshInstance3D" parent="room_final" unique_id=995035221]
-transform = Transform3D(1.2737956, 0, -1.0561521, 0, 2, 0, 0.7921141, 0, 1.6983943, -10.168875, 0.014834642, -7.6531696)
-material_override = SubResource("StandardMaterial3D_e573c")
-mesh = ExtResource("8_sa7q3")
-
-[node name="ArbustoGrande15" type="MeshInstance3D" parent="room_final" unique_id=1080904876]
-transform = Transform3D(1.1209751, 0, -0.5710268, 0, 1.6000003, 0, 0.4282702, 0, 1.4946334, -10.77074, 0.014834642, -5.5056953)
-material_override = SubResource("StandardMaterial3D_e573c")
-mesh = ExtResource("8_sa7q3")
 
 [editable path="Control"]
 [editable path="Node3D/Camera3D"]

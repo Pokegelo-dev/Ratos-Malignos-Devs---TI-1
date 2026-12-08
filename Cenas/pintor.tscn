@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://cw6br4nc4b4l4" path="res://Cenas/bala_branca.tscn" id="6_b4l4b"]
 [ext_resource type="Texture2D" uid="uid://cvcwxeao3v6gy" path="res://Images/UIAssets/Container.png" id="7_ajpkx"]
 [ext_resource type="Script" uid="uid://qt3xj2ujcaxq" path="res://Scripts/player_input.gd" id="7_pl1np"]
+[ext_resource type="AudioStream" uid="uid://k7skuxgsvn4k" path="res://WetSplat2.wav" id="7_q3aem"]
 [ext_resource type="Texture2D" uid="uid://bj2bdmts0dwis" path="res://player_characterTexture.png" id="10_4hhxd"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tqxan"]
@@ -638,6 +639,9 @@ selected_paint = 4
 health_component = NodePath("../PlayerHealthComponent")
 bullet_scene = ExtResource("6_b4l4b")
 fire_cooldown = 1.0
+
+[node name="ShootSound" type="AudioStreamPlayer" parent="PlayerShooter" unique_id=1582850736]
+stream = ExtResource("7_q3aem")
 
 [node name="player" type="Node3D" parent="." unique_id=6062003]
 transform = Transform3D(-1.545, 0, -2.332885e-07, 0, 1.545, 0, 2.332885e-07, 0, -1.545, 0, -0.88825697, 0)

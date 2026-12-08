@@ -12,9 +12,11 @@ extends Node3D
 var selected_index: int
 var _shoot_cooldown: float = 0.0
 
-var azul:CompressedTexture2D = load("res://Images/UIAssets/blueCursor.png")
-var verde:CompressedTexture2D = load("res://Images/UIAssets/greenCursor.png")
-var vermelho:CompressedTexture2D = load("res://Images/UIAssets/redCursor.png")
+var azul: CompressedTexture2D = load("res://Images/UIAssets/blueCursor.png")
+var verde: CompressedTexture2D = load("res://Images/UIAssets/greenCursor.png")
+var vermelho: CompressedTexture2D = load("res://Images/UIAssets/redCursor.png")
+
+@onready var shoot_sound: AudioStreamPlayer = $ShootSound
 
 func _ready() -> void:
 	avaliable_paints.append(DamageSource.DamageType.NONE)
@@ -29,13 +31,21 @@ func _process_cooldowns(delta: float) -> void:
 
 func try_shoot() -> void:
 	var type: DamageSource.DamageType = selected_paint
-	
+
 	if _is_in_cool_down() or not _is_overloaded(type):
 		return
 
 	_shoot_cooldown = fire_cooldown
 	health_component.relieve_overload(type, overload_required)
 	_spawn_bullet(type)
+	_play_shoot_sound()
+
+func _play_shoot_sound() -> void:
+	if shoot_sound == null:
+		print("TOCANDO SOM: ")
+		return
+	shoot_sound.pitch_scale = randf_range(0.95, 1.05)
+	shoot_sound.play()
 
 func _is_in_cool_down() -> bool:
 	return _shoot_cooldown > 0.0
@@ -53,13 +63,13 @@ func _spawn_bullet(type: DamageSource.DamageType) -> void:
 	bullet.paint(type)
 
 func _process(delta: float) -> void:
-	if(Input.is_action_just_pressed("scroll_up")):
+	if Input.is_action_just_pressed("scroll_up"):
 		select_paint_up()
-	elif(Input.is_action_just_pressed("scroll_down")):
+	elif Input.is_action_just_pressed("scroll_down"):
 		select_paint_down()
 
 func select_paint_up() -> void:
-	if(!avaliable_paints.is_empty()):
+	if !avaliable_paints.is_empty():
 		selected_index = (selected_index + 1) % avaliable_paints.size()
 		selected_paint = avaliable_paints[selected_index]
 	$"../TextureRect/PlayerHealthBar".queue_redraw()
@@ -71,7 +81,7 @@ func select_paint_up() -> void:
 		Input.set_custom_mouse_cursor(azul)
 
 func select_paint_down() -> void:
-	if(!avaliable_paints.is_empty()):
+	if !avaliable_paints.is_empty():
 		selected_index = (selected_index - 1 + avaliable_paints.size()) % avaliable_paints.size()
 		selected_paint = avaliable_paints[selected_index]
 	$"../TextureRect/PlayerHealthBar".queue_redraw()

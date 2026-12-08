@@ -25,6 +25,7 @@ func add_point() -> void:
 
 func unlock_next_level_door() -> void:
 	get_node(door_path).unlock()
+	get_node(door_path).show_arrow()
 	$UI/Label.visible = true
 
 func next_level() -> void:

@@ -6,7 +6,6 @@ signal input_method_changed()
 enum InputMethod { KEYBOARD_MOUSE, CONTROLLER, TOUCH, UNKNOWN }
 
 @export var aim_origin: Node3D
-## Velocidade de giro da mira no modo "sem mouse" (graus por segundo)
 @export var keyboard_aim_speed_deg: float = 150.0
 var _aim_line: AimLine
 var _aim_vector: Vector2 = Vector2.ZERO
@@ -20,14 +19,11 @@ func _input(event: InputEvent) -> void:
 	var new_method: InputMethod = _get_input_method_from_event(event)
 	if new_method == InputMethod.UNKNOWN:
 		return
-	# Toque no celular (e mouse→touch no editor) também gera mouse sintético.
-	# Se sair de TOUCH por causa disso, a HUD some e o joystick para de receber o arraste.
 	if input_method == InputMethod.TOUCH and event is InputEventMouse:
 		return
 	input_method = new_method
 
 func _get_input_method_from_event(event: InputEvent) -> InputMethod:
-	# No PC o projeto emula toque a partir do mouse; isso não deve ligar a HUD mobile.
 	if _is_touch_event(event) and is_running_on_mobile():
 		return InputMethod.TOUCH
 	if _is_keyboard_mouse_event(event):
@@ -58,8 +54,6 @@ func _process_keyboard_aim(delta: float) -> void:
 	if Input.is_physical_key_pressed(KEY_LEFT):
 		turn -= 1.0
 
-	# Seta direita = sentido horário (visto de cima). No Godot, rotation.y positivo
-	# gira no sentido anti-horário, por isso o sinal de menos.
 	var step: float = turn * deg_to_rad(keyboard_aim_speed_deg) * delta
 	_cached_aim_rotation = wrapf(_cached_aim_rotation - step, -PI, PI)
 	_aim_vector = Vector2(-sin(_cached_aim_rotation), -cos(_cached_aim_rotation))
@@ -89,8 +83,6 @@ func get_aim_rotation() -> float:
 func is_shooting() -> bool:
 	if not Input.is_action_pressed("shoot"):
 		return false
-	# "shoot" inclui o botão esquerdo do mouse. No celular o toque vira clique,
-	# então trocar tinta / arrastar o joystick também disparava o tiro.
 	if not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
 		return true
 	var hovered: Control = get_viewport().gui_get_hovered_control()
@@ -168,7 +160,6 @@ func _set_input_method(value: InputMethod) -> void:
 
 
 func _get_default_input_method() -> InputMethod:
-	##return InputMethod.TOUCH
 	if is_running_on_mobile():
 		return InputMethod.TOUCH
 	if _has_connected_controller():
