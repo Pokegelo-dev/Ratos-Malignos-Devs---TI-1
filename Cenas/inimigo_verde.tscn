@@ -6,6 +6,7 @@
 [ext_resource type="ArrayMesh" uid="uid://bk4xri2h5qy0u" path="res://Assets/InimigoVerde.res" id="3_t4fmb"]
 [ext_resource type="ArrayMesh" uid="uid://0n651upojqeb" path="res://Assets/ProtecaoVerde.res" id="4_6a5rm"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="4_11h0g"]
+[ext_resource type="AudioStream" path="res://WetSplat11.wav" id="splat11_snd"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 
@@ -45,5 +46,8 @@ metadata/_custom_type_script = "uid://bkaax71n3lxy1"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HurtBox" unique_id=903715264]
 transform = Transform3D(1.5, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_d8llj")
+
+[node name="ShootSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("splat11_snd")
 
 [connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]

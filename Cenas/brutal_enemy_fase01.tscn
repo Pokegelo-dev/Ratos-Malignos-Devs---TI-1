@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://b8pgtrpw4w81s" path="res://Scripts/health_component.gd" id="4_rkvlb"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="5_dmnch"]
 [ext_resource type="Texture2D" uid="uid://dx22doop71rmg" path="res://InimigosFase1_RedEnemyPainting.png" id="5_fl5k8"]
+[ext_resource type="AudioStream" path="res://WetSplat11.wav" id="splat11_snd"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8llj"]
 radius = 0.3461914
@@ -528,5 +529,8 @@ light_color = Color(3.047, 3.047, 3.047, 1)
 light_energy = 16.0
 spot_range = 4.391302
 spot_angle = 9.104529
+
+[node name="ShootSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("splat11_snd")
 
 [connection signal="damage_received" from="HurtBox" to="." method="_on_hurt_box_damage_received"]

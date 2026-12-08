@@ -91,6 +91,7 @@ func _try_shoot() -> void:
 	fire_current_cooldown = fire_cooldown
 	var bullet: Bullet = Factory.create_bullet(projectile_scene)
 	_position_bullet(bullet)
+	$ShootSound.play()
 
 func _get_configuration_warnings() -> PackedStringArray:
 	var warnings: PackedStringArray = PackedStringArray()

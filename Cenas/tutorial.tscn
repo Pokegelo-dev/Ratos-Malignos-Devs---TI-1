@@ -13,6 +13,7 @@
 [ext_resource type="ArrayMesh" uid="uid://dpj866ue5wfa4" path="res://Assets/InimigoAzul.res" id="10_mdvqx"]
 [ext_resource type="Script" uid="uid://35w0vw4yhktf" path="res://Scripts/player_shooter.gd" id="10_ow8iq"]
 [ext_resource type="ArrayMesh" uid="uid://cxvkvjnfb573o" path="res://Assets/ProtecaoAzul.res" id="11_5n7x1"]
+[ext_resource type="AudioStream" uid="uid://k7skuxgsvn4k" path="res://WetSplat2.wav" id="11_c2dk3"]
 [ext_resource type="PackedScene" uid="uid://cw6br4nc4b4l4" path="res://Cenas/bala_branca.tscn" id="11_x2ki4"]
 [ext_resource type="Texture2D" uid="uid://bj2bdmts0dwis" path="res://player_characterTexture.png" id="12_51f8p"]
 [ext_resource type="Script" uid="uid://bkaax71n3lxy1" path="res://Scripts/hurtbox.gd" id="13_cvpui"]
@@ -854,6 +855,9 @@ script = ExtResource("10_ow8iq")
 selected_paint = 4
 health_component = NodePath("../PlayerHealthComponent")
 bullet_scene = ExtResource("11_x2ki4")
+
+[node name="ShootSound" type="AudioStreamPlayer" parent="Node3D2/Pintor/PlayerShooter" unique_id=1815312502]
+stream = ExtResource("11_c2dk3")
 
 [node name="player" type="Node3D" parent="Node3D2/Pintor" unique_id=6062003]
 transform = Transform3D(-1.545, 0, -2.332885e-07, 0, 1.545, 0, 2.332885e-07, 0, -1.545, 0, -0.88825697, 0)
